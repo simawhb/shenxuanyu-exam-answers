@@ -1,0 +1,109 @@
+=== 第 47 页 ===
+
+一、单选题
+
+1. 在平行四边形 $ABCD$ 中，$E$ 是 $BC$ 上的点，且 $BE:EC = 2:1$，$AE$ 交 $BD$ 于 $F$，则 $\overrightarrow{AF} =$ （A）  
+A. $\frac{3}{4}\overrightarrow{AB} + \frac{2}{3}\overrightarrow{AD}$  
+B. $\frac{2}{3}\overrightarrow{AB} + \frac{3}{4}\overrightarrow{AD}$  
+C. $\frac{2}{3}\overrightarrow{AB} + \frac{2}{3}\overrightarrow{AD}$  
+D. $\frac{4}{3}\overrightarrow{AB} + \frac{1}{3}\overrightarrow{AD}$  
+
+2. 已知 $\sin\alpha + \cos\beta = \frac{1}{3}$，$\sin\alpha - \sin\beta = \frac{1}{3}$，则 $\cos(\alpha + \beta)$ 的值为（C）  
+A. $-\frac{13}{72}$  
+B. $\frac{11}{72}$  
+C. $\frac{19}{72}$  
+D. $-\frac{19}{72}$  
+
+3. 已知 $\tan\left(\theta + \frac{\pi}{6}\right) = \frac{\sqrt{3}}{3}$，则 $\sin\left(\frac{7\pi}{6} - \theta\right) =$ （B）  
+A. $\frac{1}{3}$  
+B. $\frac{1}{2}$  
+C. $\frac{\sqrt{3}}{2}$  
+D. $-\frac{2\sqrt{2}}{3}$  
+
+4. 已知 $a = (1,2)$，$|b - a| = |b + a|$，$|2a - b| = |b - 2a|$，则 $|b|$ = （B）  
+A. $\sqrt{5}$  
+B. 5  
+C. 2  
+D. 10  
+
+5. 在 $\triangle ABC$ 中，设 $\overrightarrow{AD} = \lambda \overrightarrow{AB} + \mu \overrightarrow{AC}$，那么动点 $D$ 的轨迹必经过 $\triangle ABC$ 的（D）  
+A. 垂心  
+B. 外心  
+C. 内心  
+D. 重心  
+
+6. 在 $\triangle ABC$ 中，$D$ 为 $BC$ 的中点，若 $|\overrightarrow{AB}| = 2\sqrt{2}$，$|\overrightarrow{AC}| = 2\sqrt{5}$，$\angle BAC = 45^\circ$，则 $|\overrightarrow{AD}|$ = （C）  
+A. $\frac{1}{2}$  
+B. $\frac{5}{2}$  
+C. $\frac{5}{4}$  
+D. $\frac{5}{8}$  
+
+7. 已知 $\triangle ABC$ 的外接圆半径为 2，若 $A = \frac{\pi}{3}$，则 $|\overrightarrow{AB}|$ 的最大值为（B）  
+A. $5 + 6\sqrt{3}$  
+B. $6 + 5\sqrt{3}$  
+C. $7 + 4\sqrt{3}$  
+D. $4 + 7\sqrt{3}$  
+
+8. 已知 $\alpha$，$\beta$ 为锐角，角 $\alpha$，$\beta$ 的始边均为 $x$ 轴正半轴，终边关于 $y$ 轴对称。  
+A. 若 $\alpha + \beta = \pi$，则 $\alpha = \frac{\pi}{3}$  
+B. 若 $\sin\alpha = \frac{3}{5}$，则 $\cos\beta = \frac{3}{5}$  
+
+二、多选题  
+
+9. 已知函数 $f(x) = A\sin(\omega x + \varphi)\left(A > 0,\omega > 0,0 < \varphi < \frac{\pi}{2}\right)$ 的部分图像如图所示。若将函数 $f(x)$ 的图像纵坐标不变，横坐标缩短到原来的 $\frac{1}{2}$，再向右平移 $\frac{\pi}{6}$ 个单位长度，得到函数 $g(x)$ 的图像，则下列命题正确的是（C）  
+A. 函数 $g(x)$ 的最小正周期为 $4\pi$  
+B. 函数 $g(x)$ 的解析式为 $g(x) = 2\sin\left(2x - \frac{\pi}{6}\right)$  
+C. 若 $\tan\left(\varphi + \frac{\pi}{4}\right) = \frac{1}{3}$，则 $\tan\varphi = 2$  
+D. 若 $\sin\beta \cdot \cos\alpha = \frac{1}{2\sqrt{5}}$，则 $\sin 2\alpha = \frac{1}{3}$  
+
+10. 已知点 $A$，$B$，$C$ 分别是 $\triangle ABC$ 三个内角 $A$，$B$，$C$ 的对边，则下列命题中正确的是（B）  
+A. 若 $\triangle ABC$ 是锐角三角形，则 $\cos A < \sin B$  
+B. 若 $\triangle ABC$ 是边长为 1 的正三角形，则 $\overrightarrow{AB} \cdot \overrightarrow{BC} = -\frac{1}{2}$  
+C. 若 $\frac{a}{b} = \frac{5}{6}$，$b = \sqrt{2}$，$c = 2$，则 $\triangle ABC$ 有二解  
+D. 若 $\cos A\cos B = \sin A\sin B$，则 $\triangle ABC$ 是等腰直角三角形  
+
+11. 已知向量 $\vec{a}$，$\vec{b}$，$\vec{c}$ 是两两不共线的向量，且 $(\vec{a} - 3\vec{b}) \parallel (\vec{b} + 5\vec{c})$，$(2\vec{a} + 3\vec{c}) \parallel (\vec{a} - 2\vec{b})$，则 $\vec{a}$，$\vec{b}$，$\vec{c}$ 满足（B）  
+A. $\vec{a} = \vec{b} + \vec{c}$  
+B. $\vec{a} = 2\vec{b} + 3\vec{c}$  
+C. $\vec{a} = 3\vec{b} + 2\vec{c}$  
+D. $\vec{a} = \vec{b} - \vec{c}$  
+
+12. 已知向量 $\vec{a}$，$\vec{b}$ 满足：$|\vec{a}| = 6$，$|\vec{b}| = 3$，设 $\vec{a}$ 在 $\vec{b}$ 上的投影向量为 $\vec{c}$，则 $|\vec{a} - \vec{b}|$ 的最小值为（C）  
+A. $3\sqrt{3}$  
+B. $6\sqrt{2}$  
+C. $3\sqrt{5}$  
+D. $6\sqrt{3}$  
+
+13. $\triangle ABC$ 的内角 $A$，$B$，$C$ 所对边分别为 $a$，$b$，$c$，已知 $\sin a + \cos a = \sin b + \cos b$，$c^2 - a^2 - b^2 = 16$，则 $\triangle ABC$ 的面积为（C）  
+A. $4\sqrt{3}$  
+B. $8\sqrt{3}$  
+C. $16\sqrt{3}$  
+D. $32\sqrt{3}$  
+
+三、填空题  
+
+14. 函数 $f(x)$ 的定义域为 $[0, \frac{5\pi}{12}] \cup [\frac{11\pi}{12}, \pi]$，其图像如图所示。  
+- 函数 $f(x)$ 的最小正周期为 $4\pi$  
+- 函数 $f(x)$ 的解析式为 $f(x) = 2\sin\left(2x - \frac{\pi}{6}\right)$  
+- $f\left(\frac{\pi}{3}\right)$ 是函数 $f(x)$ 图像的一个对称中心  
+
+15. 设 $m = \frac{1}{2}$，$\tan\left(\varphi + \frac{\pi}{4}\right) = \frac{1}{3}$，则 $\tan\varphi = 2$  
+
+16. 若 $\sin\beta \cdot \cos\alpha = \frac{1}{2\sqrt{5}}$，则 $\sin 2\alpha = \frac{1}{3}$  
+
+17. 已知 $\triangle ABC$ 是边长为 1 的正三角形，则 $\overrightarrow{AB} \cdot \overrightarrow{BC} = -\frac{1}{2}$  
+
+18. 若 $\frac{a}{b} = \frac{5}{6}$，$b = \sqrt{2}$，$c = 2$，则 $\triangle ABC$ 有二解  
+
+19. 若 $\cos A\cos B = \sin A\sin B$，则 $\triangle ABC$ 是等腰直角三角形  
+
+20. 已知向量 $\vec{a}$，$\vec{b}$，$\vec{c}$ 是两两不共线的向量，且 $(\vec{a} - 3\vec{b}) \parallel (\vec{b} + 5\vec{c})$，$(2\vec{a} + 3\vec{c}) \parallel (\vec{a} - 2\vec{b})$，则 $\vec{a} = 2\vec{b} + 3\vec{c}$  
+
+21. 已知向量 $\vec{a}$，$\vec{b}$ 满足：$|\vec{a}| = 6$，$|\vec{b}| = 3$，设 $\vec{a}$ 在 $\vec{b}$ 上的投影向量为 $\vec{c}$，则 $|\vec{a} - \vec{b}|$ 的最小值为 $3\sqrt{5}$  
+
+22. $\triangle ABC$ 的内角 $A$，$B$，$C$ 所对边分别为 $a$，$b$，$c$，已知 $\sin a + \cos a = \sin b + \cos b$，$c^2 - a^2 - b^2 = 16$，则 $\triangle ABC$ 的面积为 $16\sqrt{3}$  
+
+---
+
+**扫描全能王**  
+3亿人都在用的扫描App

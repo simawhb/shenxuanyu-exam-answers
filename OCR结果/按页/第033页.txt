@@ -1,0 +1,165 @@
+=== 第 33 页 ===
+
+姓名：沈利宁  
+考号：1025  
+班级：高一（5）班  
+准考证号：  
+
+---
+
+**2025-2026学年第二学期期末考试**  
+**2028届高一数学答题卡**
+
+---
+
+**客观题（1-8为单选题，9-11为多选题）**
+
+1. [A] ■ [B] □ [C] □ [D] □  
+2. ■ [B] [C] [D]  
+3. [A] [B] ■ [D]  
+4. [A] [B] [C] ■  
+
+5. [A] [B] ■ [D]  
+6. ■ [B] [C] [D]  
+7. [A] ■ [C] [D]  
+8. [A] ■ [C] [D]  
+
+9. ■ [B] [C] ■  
+10. ■ [B] ■ ■  
+11. ■ ■ [C] [D]  
+
+---
+
+**填空题（每小题5分，共15分）**
+
+12. $\frac{1}{2\sqrt{3}}$  
+13. $50\pi$  
+14. 10
+
+---
+
+**解答题**
+
+**15.（13分）**  
+证明：（1）∵四边形ABCD是正方形，  
+∴ AC⊥BD。  
+∵ PA⊥面ABCD，BD⊂面ABCD，  
+∴ PA⊥BD。  
+∵ AC∩PA=A，AC、PA⊂面PAC，  
+∴ BD⊥面PAC。
+
+（2）以A为原点，AD所在直线为x轴，AB所在直线为y轴，AP所在直线为z轴建立空间直角坐标系。  
+∵ AP⊥面ABCD，AB⊥AD  
+∴ 该空间直角坐标系存在。  
+
+设A(0,0,0)，B(2,0,0)，P(0,0,2)，C(2,2,0)  
+则 $\overrightarrow{PC} = (2,2,-2)$，$\overrightarrow{DP} = (0,0,2)$  
+$\overrightarrow{AB} = (2,0,0)$，$\overrightarrow{AP} = (0,0,2)$  
+
+设平面PAB的法向量为 $\vec{n}$，  
+则 $\left\{
+\begin{array}{l}
+\vec{n} \cdot \overrightarrow{AB} = 0 \\
+\vec{n} \cdot \overrightarrow{AP} = 0
+\end{array}
+\right.$  
+可解得：$\vec{n} = (0,1,0)$  
+
+令PC与平面PAB所成角为θ，  
+$$
+\sin\theta = \left| \frac{\vec{n} \cdot \overrightarrow{PC}}{|\vec{n}| \cdot |\overrightarrow{PC}|} \right| = \frac{\sqrt{3}}{3}
+$$  
+即PC与平面PAB所成角正弦值为 $\frac{\sqrt{3}}{3}$。
+
+---
+
+**16.（15分）**  
+解：（1）∵ $\sqrt{3}\cos C - \cos A = 0$  
+⇒ $\sqrt{3}\cos C = \cos A$  
+由正弦定理，$A \in (0,\frac{\pi}{2})$，$\sin A > 0$，$\sin A > 0$  
+$\sqrt{3}\sin A \cos C = \sin C \sin A$  
+即 $\cos C = \sin C$  
+⇒ $C = \frac{\pi}{4}$  
+
+∵ $C \in (0,\frac{\pi}{2})$，$\tan C > 0$，$\cos C > 0$  
+∴ $\tan C = \sqrt{3}$  
+解得：$C = \frac{\pi}{3}$
+
+（2）由正弦定理  
+$$
+\frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C}
+$$  
+⇒ $b = \frac{a \sin B}{\sin A} = \frac{2\sin B}{\sin A}$  
+$S_{\triangle ABC} = \frac{1}{2}ab \cdot \sin C = \frac{\sqrt{3}}{2}b$  
+由 $b = \frac{2\sin B}{\sin A}$  
+
+又 ∵ $\triangle ABC$ 为锐角三角形  
+$$
+\left\{
+\begin{array}{l}
+0 < A < \frac{\pi}{2} \\
+0 < B < \frac{\pi}{2} \\
+A + B > \frac{\pi}{2}
+\end{array}
+\right.
+\Rightarrow \left\{
+\begin{array}{l}
+0 < A < \frac{\pi}{2} \\
+\tan A \in (0, \frac{\pi}{3}) \\
+\tan A \in (0, \sqrt{3})
+\end{array}
+\right.
+\Rightarrow \tan A \in (0, \sqrt{3})
+$$
+
+又 $S_{\triangle ABC} = \frac{\sqrt{3}}{2}b$  
+且 $b = \frac{2\sin B}{\sin A}$  
+所以 $S_{\triangle ABC} \in (\frac{\sqrt{3}}{2}, 2\sqrt{3})$
+
+---
+
+**17.（15分）**  
+解：（1）即补全数据频率分布表。  
+① $0.005 \times 1 = 0.05$  
+② $0.01 \times 6 = 0.1$  
+③ $0.02 \times 6 = 0.2$  
+④ $0.025 \times 6 = 0.15$  
+⑤ $0.015 \times 2 = 0.15$  
+⑥ $0.01 \times 6 = 0.05$  
+⑦ $0.005 \times 2 = 0.05$  
+⑧ $0.005 \times 6 = 0.05$
+
+前一组频率为 $0.15 < 0.25$，  
+后一组频率为 $0.25 > 0.25$，  
+则第一四分位数在[2.5, 3.5]内，  
+$$
+x = 2.5 + \frac{0.25 - 0.15}{0.25} \times 1 = 2.5 + 0.4 = 2.9
+$$  
+则第一四分位数为 3.0。
+
+（2）由图知，样本中 $x > 3.5$ 的频数为 30，  
+则中位数在[3.5, 3.85]内，  
+$$
+n_2 = 0.25 - 0.25 + 2\sqrt{3} = 2.8
+$$  
+∴ 中位数为 3.8。
+
+（3）（i）求概率  
+等差频率：$\frac{0.1}{N}$，已知 $0.15 + 0.05 + 0.05 = 0.4$  
+= 等差个数：$\frac{0.1}{0.04} \times 5 = 2.5$  
+= 等差个数：$\frac{0.1}{0.04} \times 5 = 3$ 个  
+= 第二组有 2 个，第三组有 3 个  
+
+（ii）表示事件“恰好一个为等差”  
+则 $P(M) = \frac{n(M)}{n(\Omega)} = \frac{12}{20} = \frac{3}{5}$  
+∴ 两件中恰好有一个为等差的概率为 $\frac{3}{5}$。
+
+---
+
+**请在各题目的答题区域内作答，超出黑色矩形边框限定区域的答案无效**
+
+---
+
+右下角二维码及文字：  
+CS 扫描全能王  
+3亿人都在用的扫描App

@@ -1,0 +1,1628 @@
+=== 第 89 页 ===
+
+高一月考物理试题
+
+一、单项选择题（本题共10小题，每题只有一个选项符合题目要求，每题4分，共40分）
+
+1. 关于机械波，下列说法正确的是（ ）
+A. 机械波从一种介质射入另一种介质时，会发生折射现象，但频率不变
+B. 机械波的频率与波源的振动频率相同，波源的频率越大，它产生的机械波传播得越快
+C. 无论是横波还是纵波，质点在一个周期内振动通过的路程等于一个波长
+D. 观察发现水波被大石头阻挡后就消失不见了，说明障碍物尺寸过大，不再发生衍射
+
+2. 如图所示，旋转木马是一种通过旋转与起伏运动模拟骑马过程的游乐设施，主体由钢制支架和玻璃钢马匹构成。在旋转转木马的过程中，可以将人的运动近似为水平面内的匀速圆周运动和竖直方向简谐运动的合运动，则人在骑旋转木马的过程中，下列说法正确的是（ ）
+A. 人受到的合力提供简谐运动的回复力
+B. 人经过最高点时，速度为零，加速度最大
+C. 人经过简谐运动的平衡位置时，合力为零
+D. 人经过最低点时，合力最大，速度最小
+
+3. 轿车的“悬挂系统”是指由车身与轮胎间的弹簧及避震器组成的整个支持系统。如图所示，一辆轿车正匀速通过某学校门口的条状减速带。已知相邻两条减速带间的距离为1.5m，该轿车“悬挂系统”的固有频率为2Hz。下列说法正确的是（ ）
+A. 通过减速带时，车身上下振动的频率均为Δt，与车速无关
+B. 以4m/s的速度通过减速带时，车身上下颠簸得最剧烈
+C. 以不同速度通过减速带时，车身上下颠簸的剧烈程度可能相同
+D. 通过减速带的速度越大，车身上下颠簸得越剧烈
+
+4. 质量为m、速度为v的A球跟质量为4m的静止B球在光滑的水平面上发生正碰，碰撞可能是弹性的，也可能是非弹性的，下列说法正确的是（ ）
+A. 碰撞过程中，两个小球组成的系统动量不一定守恒
+B. 碰撞后瞬间，B球的速度可能为0.3v
+C. 碰撞后瞬间，A球的速度可能为0.7v
+D. 碰撞过程中，A球受到的冲量方向与其初速度方向相同
+
+5. 如图甲所示，一轻弹簧的两端与质量分别为m₁和m₂的两物块A、B相连接，并静止在光滑的水平面上。现使A瞬间获得水平向右的大小为3m/s的速度，以此时刻为计时起点，两物块的速度随时间变化的规律如图乙所示，从图像信息可得（ ）
+A. 在t₁、t₂时刻两物块达到共同速度1 m/s，且弹簧都是处于压缩状态
+B. 从t₁到t₂时刻弹簧由压缩状态恢复到原长
+C. 两物体的质量之比为m₁：m₂=1：2
+D. 在t₃时刻A与B的动能之比为EₖA：EₖB=1：4
+
+6. 某列简谐横波在t₀=0时刻的波形如图甲中实线所示，t₁=7.0s时刻的波形如图甲中虚线所示，若图乙是图甲a、b、c、d四点中某质点的振动图像，则（ ）
+A. 这列波波速为0.5cm/s
+B. 这列波沿x轴负方向传播
+C. 质点b在做简谐运动，其振动方程y=sin(0.5πt)(cm)
+D. t₁=8.5s时刻质点d沿y轴负方向运动
+
+7. 长征五号被人亲切称为“胖五”，2019年12月27日成功将实践二十号卫星送入预定轨道，这代表了我们国家运载火箭的最高水平。某次用火箭发射卫星，假设最后一节火箭的燃料用完后，火箭壳体和卫星一起以7.0×10³m/s的速度绕地球做匀速圆周运动，已知卫星的质量为800kg，最后一节火箭壳体的质量为1000kg。某时刻前方的卫星与后方的火箭壳体分离，分离时卫星与火箭壳体沿轨道切线方向的相对速度为2.7×10⁴m/s，则以下答案正确的是（ ）
+A. 分离后火箭壳体的速度为5.5×10³m/s
+B. 分离后卫星的速度为7.9×10³m/s
+C. 分离后卫星仍在原来的轨道上运行
+D. 分离后较短时间内火箭壳体将做近心运动
+
+8. 如图所示，甲、乙两个同学各乘一辆小车在光滑的水平面上匀速相向行驶做抛球游戏。两辆小车速度均为v₀=4m/s。已知甲车上质量m=1kg的小球若干个，甲和他的车及所带小球的总质量M₁=50kg，乙和他的车总质量M₂=30kg。为了保证两车不相撞，甲不断地将小球一个一个地以相对地面为16m/s的水平速度抛向乙，且被乙接住。假设某一次甲将小球抛出且被乙接住后刚好可保证两车不相撞，则此时（ ）
+A. 两车的共同速度大小为2m/s，甲总共抛出小球5个
+B. 两车的共同速度大小为2m/s，甲总共抛出小球10个
+C. 两车的共同速度大小为1m/s，甲总共抛出小球10个
+D. 两车的共同速度大小为1m/s，甲总共抛出小球5个
+
+9. 如图甲所示，一根粗细均匀的木筷，下端绕几圈细铁丝后竖直悬挂在装有盐水的杯子中。现把木筷竖直向上提起一段距离后放手，忽略水的粘滞阻力及水面高度变化，其在水中的运动可视为简谐运动。以竖直向上为正方向，从某一时刻开始计时，木筷下端的位置y随时间t变化的图像如图乙所示。已知盐水的密度为ρ，木筷的横截面积为S，木筷下端到水面的最小距离为h₁，最大距离为h₂，则（ ）
+A. 木筷在t₀~5t₀时间内动能先减小后增大
+B. 木筷做简谐运动的振幅为½(h₁+h₂)
+C. 木筷（含铁丝）的质量为ρS(h₁+h₂)
+D. 木筷在0~3t₀时间内运动的路程为¼√(h₂-h₁)
+
+10. 如图1所示，物块a静置于光滑水平面上，物块b置于水平木板a的左侧，a、b一起以速度v₀在光滑水平面上向右运动，t=0时刻，木板a与物块c碰撞后立即粘在一起。已知物块c质量为m，木板a与物块c粘合后速度为½v₀，随后b与ac运动的v-t关系如图2所示，不计空气阻力，重力加速度为g，物块b可视为质点，且物块b始终未滑出木板a。则下列说法正确的是（ ）
+A. 物块b质量为2m
+B. 物块b质量为m
+C. 木板a长度至少为v₀t₀/8
+D. 物块b与木板a间的动摩擦因数为v₀/(5gt₀)
+
+二、多项选择题（本题共4小题，每题至少有两个选项符合题目要求，全部选对的得4分，选对但不全的得2分，有选错的得0分。）
+
+11. 一列简谐横波沿x轴传播，图（a）是t=0.3s时刻的波形图，图（b）是介质中位于x=1m处的质点的振动图像，则该波在t=1.2s时刻的波形图可能是（ ）
+
+v₁=v₂+2λω， 9v₁+2λω=(3ω)²
+
+v₂=λf
+
+vₐ=mVₐ+mVₐ
+
+vₐ=m/m+4m·v=⅕v=0.6v
+
+vₑ=4m/m+4m·v=4/5v=0.4v
+
+m₁v₁=m₂v₂
+
+2(m₁+m₂)=m₁v₁+m₂v₂
+
+v₂=v₁+2λω
+
+9v₁+2λω=(3ω)²
+
+v₁=v₂+2λω
+
+v₂=v₁+2λω
+
+v₂=v₁+2λω
+
+v₂=v₁+2λω
+
+v₂=v₁+2λω
+
+v₂=v₁+2λω
+
+v₂=v₁+2λω
+
+v₂=v₁+2λω
+
+v₂=v₁+2λω
+
+v₂=v₁+2λω
+
+v₂=v₁+2λω
+
+v₂=v₁+2λω
+
+v₂=v₁+2λω
+
+v₂=v₁+2λω
+
+v₂=v₁+2λω
+
+v₂=v₁+2λω
+
+v₂=v₁+2λω
+
+v₂=v₁+2λω
+
+v₂=v₁+2λω
+
+v₂=v₁+2λω
+
+v₂=v₁+2λω
+
+v₂=v₁+2λω
+
+v₂=v₁+2λω
+
+v₂=v₁+2λω
+
+v₂=v₁+2λω
+
+v₂=v₁+2λω
+
+v₂=v₁+2λω
+
+v₂=v₁+2λω
+
+v₂=v₁+2λω
+
+v₂=v₁+2λω
+
+v₂=v₁+2
+
+
+=== 第 90 页 ===
+
+如图所示，一个与水平地面平滑连接的斜面固定在地面上，斜面与水平地面均光滑。物块1自斜面上某位置处由静止释放，物块2放在水平地面上，两物块之间的碰撞为弹性正碰，斜面与水平地面均足够长，“下列说法正确的是（ ）”。
+
+A. 当物块1、2的质量满足 $ m_1 = m_2 $ 时，释放点越高，第一次碰撞后物块1的速度越大  
+B. 当物块1、2的质量满足 $ 3m_1 = 2m_2 $ 时，两物块仅发生一次碰撞  
+C. 当物块1、2的质量满足 $ 2m_1 = m_2 $ 时，两物块一定会发生二次碰撞  
+D. 当物块1、2的质量满足 $ 9m_1 = m_2 $ 时，两物块不会发生三次碰撞  
+
+13. 惠更斯发现“单摆做简谐运动的周期 T 与重力加速度的二次方根成反比”。为了通过实验验证这一结论，某同学创设了“重力加速度”可以人为调节的实验环境：如图1所示，在水平地面上能定一倾角θ可调的光滑斜面，把摆线固定于斜面上的 O 点，使摆线平行于斜面。拉开摆球至 A 点，静止释放后，摆球在 ∠ABC 之间做简谐运动，摆角为α。在某次实验中，摆球自然悬垂时，通过力传感器（图中未画出）测得摆线的拉力为 $ F_1 $；摆球摆动过程中，力传感器测出摆线的拉力随时间变化的关系如图2所示，其中 $ F_1 $、$ F_2 $ 均已知。当地的重力加速度为 g。下列选项正确的是（ ）
+
+A. 多次改变图1中摆角α的大小，即可获得不同的等效重力加速度  
+B. 在图2的测量过程中，单摆 n 次全振动的时间为 $ 2nT_0 $  
+C. 多次改变斜面的倾角θ，只要得出 $ T \propto \frac{1}{\sqrt{\sin\theta}} $ 就可以验证该结论成立  
+D. 在图2的测量过程中，满足 $ F_2 = 3F_1 - 2F_1 $ 关系  
+
+14. 如题图所示，质量为 $ m_1 = 3kg $ 的小车 A 置于光滑水平地面上，其右端固定一半径 $ R = 1.5m $ 的四分之一圆弧轨道。质量为 $ m_2 = 0.99kg $ 的滑块 B 静止于小车的左端，现被水平飞来的质量 $ m_3 = 10g $、速度 $ v = 800m/s $ 的子弹 C 击中，且子弹立即留在滑块 B 中，之后 B 与 C 共同在小车上滑动，且从圆弧轨道的最高点离开小车，不计 A 与 B 之间的摩擦和空气阻力，重力加速度 $ g = 10m/s^2 $，则（ ）
+
+A. 子弹 C 击中滑块 B 后瞬间，滑块 B 的速度大小为 $ 6m/s $  
+B. 滑块 B 第一次离开小车瞬间，滑块 A 的速度大小为 $ \sqrt{29}m/s $  
+C. 滑块 B 第二次离开小车瞬间，小车 A 的速度大小为 $ 8m/s $
+
+---
+
+D. 滑块 B 从第一次离开小车到再次返回小车的过程中，滑块 B 的位移大小为 2m
+
+三、实验题（本题共 2 小题，每空 2 分，满分 16 分）
+
+15. 用如图所示的装置“验证动量守恒定律”，按照以下几个步骤进行操作：
+
+①将木板水平向右移动一定距离并固定，再使小球 a 由静止释放，撞到木板上得到痕迹 b；  
+②测量 A、b、C 三点到 O 点的距离分别为 $ y_1 $、$ y_2 $、$ y_3 $；  
+③在木板表面钉上白纸和复写纸，并将该木板竖直立于紧靠槽口处，使小球 a 从斜槽轨道上由静止释放，撞到木板并在白纸上留下痕迹 O；  
+④把小球 b 静止放在斜槽轨道最右端，让小球 a 仍由静止释放，和小球 b 相碰后，两球撞在木板上得到痕迹 A 和 C。
+
+(1) 上述合理的操作顺序为 ____________。  
+(2) 下列器材选取或实验操作符合实验要求的是 ________。  
+A. 入射小球 a 的质量应大于被碰小球 b 的质量  
+B. 小球 a 两次必须从斜槽轨道同一位置由静止释放  
+C. 斜槽轨道必须光滑  
+D. 需用秒表测定小球在空中飞行的时间  
+
+(3) 小球 a、b 质量分别为 $ m_1 $、$ m_2 $，若该碰撞过程动量守恒，则需要验证的表达式为：  
+$$
+m_1 \sqrt{y_1} = m_1 \sqrt{y_2} + m_2 \sqrt{y_3}
+$$
+
+16. 了解地球表面重力加速度的分布，对地球物理学、航空航天技术及大地测量等领域都有十分重要的意义。某实验小组的同学利用如图甲所示的装置测量当地的重力加速度：
+
+(1) 组装实验器材时，该小组同学用游标卡尺测量了摆球的直径，其读数如图乙所示，则摆球的直径为 $ d = 12.0mm $。
+
+(2) 以下是实验过程中的一些做法，其中正确的是（ ）  
+A. 摆线要选择细些、伸缩性尽量小些、适当长一些的  
+B. 为了使摆的周期大一些，以为便测量，开始拉下摆球时，应使摆角大一些  
+C. 为保证摆球摆动时摆长不变，应用夹子夹住摆线上端  
+D. 拉开摆球，在释放摆球的同时开始计时，当摆球回到开始位置时停止计时，此时时间间隔 Δt 即为单摆周期 T  
+
+(3) 实验时，该小组同学测量了摆球做 $ n = 50 $ 次全振动的时间 t，该时间如图丙所示，则单摆的周期 $ T = 2.0s $（结果保留两位有效数字）；若摆线的长度用 L 表示，则当地的重力加速度 g 正确的表达式是（ ）  
+A. $ \frac{n^2\pi^2(L+0)}{t^2} $  
+B. $ \frac{2n^2\pi^2(L+0)}{t^2} $  
+C. $ \frac{2n^2\pi^2(L+0)}{t^2} $  
+D. $ \frac{2n^2\pi^2(L+2d)}{t^2} $
+
+---
+
+**试第3页，共5页**
+
+**试第4页，共5页**
+
+---
+
+手写部分：
+- 图(a) 到 (d) 的选择标记：D
+- 第12题答案圈选：D
+- 第13题答案圈选：BC
+- 第14题答案圈选：AC
+- 第15题(1)：③①④②
+- 第15题(2)：AB
+- 第15题(3)：公式已写出
+- 第16题(1)：12.0 mm
+- 第16题(2)：AC
+- 第16题(3)：C
+- 其他手写内容包括：
+  - “$ m_1 = m_2 $”
+  - “$ m_1 = 9m_2 $”
+  - “$ T = 2T_0 $”
+  - “$ T = 2T_0 \sqrt{g} $”
+  - “$ F_2 = \frac{mg\sin\theta}{\cos\alpha} $”
+  - “$ 2019 $”
+  - “$ 1/9 $”
+  - “$ 8m/s $”
+  - “$ 2m/s $”
+  - “$ \frac{1}{2} x |x|f = \mu S + \frac{1}{2} m|x|v^2 $”
+
+---
+
+二维码及水印文字：
+- “CS 扫描全能王”
+- “3亿人都在用的扫描App”
+
+
+=== 第 91 页 ===
+
+T² = 4π²L/g.  
+T² - g/(4π²) = L.
+
+(4) 另一小组同学测量不同摆长及对应的周期，用多组实验数据做出摆长与周期平方的图像，但是该小组同学每次都把小球直径当作半径来计算摆长，由此得到的 L-T² 图像是图丁中的______（选填“①”“②”或“③”）。
+
+四、计算题（满分 28 分，第 17 题 8 分，第 18 题 8 分，第 19 题 12 分。解答应写出必要的文字说明、方程式和重要演算步骤。只写出最后答案的不能得分。有数值计算的题，答案中必须明确写出数值和单位。）
+
+17. （8 分）如图所示，在水平面上放置一半径为 R 的半圆槽，A、B 为槽左、右两端的最高点且位于同一水平线上，C 为圆槽最低点。现让一个小球（可视为质点）从槽右侧最高点 B 无初速释放。已知小球的质量和半圆槽的质量分别为 m 和 3m，不计一切摩擦阻力，取重力加速度为 g。求：
+
+(1) 小球第一次通过 C 点时的速度 v₁ 的大小以及半圆槽对小球的支持力的大小；
+
+(2) 整个运动过程中，半圆槽向右运动的最大距离。
+
+解：(1) 初 → C: 0 = mv₁² + ½·3mv₂²   (2)
+
+mgR = ½mv₁² + ½·3mv₂²
+
+解得 v₁ = √(2gR)，v₂ > 0
+
+18. （8 分）如图所示，实线和虚线分别是沿 x 轴方向传播的一列简谐横波在 t₁ = 0 和 t₂ = 0.12s 时刻的波形图。
+
+(1) 求该波的波长 λ，可能的周期 T；
+
+(2) 若该波沿着 x 轴负方向传播，且 T < 0.12s < 2T，求该波的速度大小 v₀；
+
+(3) 求在满足（2）的条件下原点 O 点的振动方程。
+
+y/cm
+5
+0
+-5
+0.3 0.6 0.9 1.2 1.5 1.8 2.1 x/m
+
+19. （12 分）如图所示，一竖直光滑的管内有一劲度系数为 k 的轻弹簧，弹簧下端固定于地面，上端与一质量为 m 的小球 A 相连，小球 A 静止于 O 点。另一质量为 m 的小球 B 从距 A 高为 H = 3mg/k 的 P 点由静止开始下落，与 A 发生碰撞瞬间粘在一起开始向下运动。两球均可视为质点，在运动过程中，弹簧的形变在弹性限度内，当其形变量为 x 时，弹性势能为 Eₚ = ½kx²。已知弹簧振子的周期 T = 2π√(M/k)，M 为振子的总质量，不计空气阻力，重力加速度为 g。求：
+
+(1) B 与 A 碰撞后瞬间一起向下运动的速度大小 v₁；
+
+(2) 小球 A 被碰后向下运动的最大速度 vₘ，向下运动离 O 点的最大距离 xₘ；
+
+(3) 小球 A 从开始向下运动到第一次回到 O 点所用的时间 t₀。
+
+解：(1) V_B² = 2gH = 2g·(3mg/k)
+
+V_B = √(6mg/k)
+
+mV_B = 2mV_共
+
+V_共 = ½·√(6mg/k)
+
+(2) 碰后 → F_合 = 0
+
+2mg(x₁ - x₀) + ½·2mV_共² + ½kx₀² = 0 + ½·2mV_m² + ½kx₁²
+
+试卷第 5 页，共 5 页
+
+CS 扫描全能王
+3亿人都在用的扫描 App
+
+
+=== 第 92 页 ===
+
+高一S 沈轩宇
+
+2024-2025 学年第二学期期末考试
+2027 届高一试题
+
+第一部分 听力（共两节，满分 30 分）
+做题时，先将答案标在试卷上。录音内容结束后，你将有两分钟的时间将试卷上的答案转涂到答题卡上。
+
+第一节 （共 5 小题；每小题 1.5 分，满分 7.5 分）
+听下面 5 段对话。每段对话后有一个小题，从题中所给的 A、B、C 三个选项中选出最佳选项。听完每段对话后，你都有 10 秒钟的时间来回答有关小题和阅读下一小题。每段对话仅读一遍。
+
+1. When is the woman's house available to rent?
+A. April.
+B. June.
+C. July.
+
+2. How can Sarah be best described?
+A. Expressive.
+B. Helpful.
+C. Intelligent.
+
+3. Why is Emma nervous?
+A. She's about to make a speech.
+B. She's talking to the audience.
+C. She hasn't practiced much.
+
+4. What kind of holiday would the man probably prefer?
+A. A restful holiday.
+B. An adventurous holiday.
+C. An action-packed holiday.
+
+5. What is the topic of the conversation?
+A. It takes practice to gain happiness.
+B. Happiness is different for everyone.
+C. Happiness can come from little things.
+
+第二节 （共 15 小题；每小题 1.5 分，满分 22.5 分）
+听下面 5 段对话或独白。每段对话或独白后有几个小题，从题中所给的 A、B、C 三个选项中选出最佳选项。听每段对话或独白前，你将有时间阅读各个小题，每小题 5 秒钟；听完后，各小题将给出 5 秒钟的作答时间，每段对话或独白读两遍。
+
+听第 6 段材料，回答第 6、7 题。
+6. Where are the speakers?
+A. At a restaurant.
+B. At home.
+C. At the school.
+
+7. What was a problem for Brian?
+A. Catching the school bus.
+B. Creating a study schedule.
+C. Deciding on a school club.
+
+听第 7 段材料，回答第 8 至 10 题。
+8. How does the man feel about sticky rice mortar?
+A. Confident.
+B. Surprised.
+C. Disapproving.
+
+9. What is probably the most important for the woman's job?
+A. High efficiency.
+B. Thorough arrangements.
+C. Modern building methods.
+
+10. What could happen to the ancient bricks if the wrong materials were used?
+A. They might change color.
+B. They might become smaller.
+C. They could be harmed over time.
+
+听第 8 段材料，回答第 11 至 13 题。
+11. Why do the speakers rule out Lisa as a helper?
+A. She is out of town.
+B. She is too busy with work.
+C. She is not responsible enough.
+
+12. Who will take care of the pets?
+A. The woman's sister.
+B. Sarah.
+C. Sam.
+
+13. What will the man do tomorrow?
+A. Sort out some documents.
+B. Discuss the details of his trip.
+C. Introduce the pets to the caretaker.
+
+听第 9 段材料，回答第 14 至 17 题。
+14. What do we know about the restaurant?
+A. It has modern cooking equipment.
+B. It is very strict on staff attendance.
+C. It tries to prevent health issues.
+
+15. What temperature can hot food be kept at?
+A. 20 °C.
+B. 50 °C.
+C. 70 °C.
+
+16. What should the woman do when cooking food?
+A. Measure the temperature of the food.
+B. Deal with raw meat before vegetables.
+C. Wash cutting boards for at least 20 seconds.
+
+17. What is the probable relationship between the speakers?
+A. Manager and new employee.
+B. Interviewer and interviewee.
+C. Chef and waiter.
+
+听第 10 段材料，回答第 18 至 20 题。
+18. What is the speaker?
+A. A national leader.
+B. A news reporter.
+C. An emergency worker.
+
+19. What is the current situation of the town?
+A. The electricity supply has returned to normal.
+B. Some people still need to be relocated.
+C. Rescue shelters are being built.
+
+20. What will happen next week?
+A. Heavy rain will fall.
+B. Scientists will visit the area.
+C. A fund-raising party will be held.
+
+第二部分 阅读理解（共两节，满分 50 分）
+第一节 （共 15 小题；每小题 2.5 分，满分 37.5 分）
+阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。
+
+A
+
+高一英语试题 第 1 页 / 共 10 页
+高一英语试题 第 2 页 / 共 10 页
+
+CS 扫描全能王
+3亿人都在用的扫描 App
+
+
+=== 第 93 页 ===
+
+**第一部分：选择题**
+
+1. 21. What is the main purpose of the tour of the Palais des Nations?  
+   A. To visit the United Nations Headquarters in Geneva.  
+   B. To learn about international relations and development.  
+   C. To explore the UN's work in Geneva and global operations.  
+   D. To reach training sessions on how to become a UN employee.
+
+2. 22. Which unit visitors do before the tour?  
+   A. Bring both their printed and digital tickets.  
+   B. Register for an access badge at the entrance.  
+   C. Submit their passport to the UN to access.  
+   D. Prepare either a digital or printed QR code for access.
+
+3. 23. How much is a group of 10 school children (ages 14-17) with 2 teachers per hour?  
+   A. 140 CHF  
+   B. 142 CHF  
+   C. 190 CHF  
+   D. 120 CHF
+
+---
+
+**第二部分：阅读理解与问答**
+
+**Passage: "The Myth of the Child" by Merryn**
+
+When small children tell you they love you, say it back to them. "It's important for every child to feel that their teacher cares about them and that school is always a safe place to stay. When they know this, they can focus on learning," said the teacher.
+
+You might see some of your students as soon as you receive your ticket(s). Every person in your group should be able to register for an access badge. Please ask your guide for help if you have any questions.
+
+All visitors must carry a valid passport (UN Member or Observer State). ID cards from the Schengen Zone are also accepted. Passports or ID cards will be checked at the entrance gate.
+
+Please be at the meeting point indicated in your booking confirmation 30 minutes before your tour time.
+
+You will:
+- Join now a conference room at the United Nations.
+- Be taken to the history of the Palais des Nations and the League of Nations.
+- Visit the UN Museum.
+- Discuss the Sustainable Development Goals, the UN’s action plan until 2030.
+- Tour sites including:
+  - Adult (aged 18+): 22 CHF.
+  - University students, senior citizens, and disabled persons (University students must show valid ID): 18 CHF.
+  - School Children and Youth (aged 6 to 13): 11 CHF.
+  - Teachers (for every 10 school children booked): 1 teacher is free. Extra teachers should be booked as regular visitors.
+
+---
+
+**Questions:**
+
+24. What is Merryn's message?
+A. Warm, supportive, and engaging.
+B. Cozy quiet and less score-driven.
+C. Loving and teacher-centered.
+D. Caring and focused on personal work.
+
+25. How does Merryn help make her students feel secure at school?
+A. Assigning them and showing affection.
+B. Giving them a listening ear to hear student concerns.
+C. Teaching them and showing affection.
+D. Keeping classes simple but interesting.
+
+26. Why does Merryn listen to her students' personal stories?
+A. To teach with accurate grading and assessments.
+B. To equip with manageable classroom conflicts.
+C. To make her students more focused on her lessons.
+D. To teach with accurate grading and assessments.
+
+27. What is the best title for the passage?
+A. Managing Parental Separation Anxiety
+B. Attendance and Academic Achievement
+C. Creative Kindergarten Teaching Methods
+D. Cultivating Emotional Connections in Kindergartens
+
+---
+
+**Passage: "Effects in Directive Compliance: Power and Social Distance"**
+
+To explore these questions, the researchers conducted a series of experiments where participants were shown different levels of power, while others came from authority figures such as bosses, while others came from relationships. For example, some requests come from people with different levels of power, while others come from relationships.
+
+Then, researchers sought to understand how many questions, first, does a person need to answer when they are asked to comply with a request? Second, how does this affect compliance?
+
+Third, how does the social closeness or distance between the requester and the recipient influence the effectiveness of policies?
+
+The researchers found that individuals comply with (Rc) requests, and how this effect changes depending on the power status and social distance between the people involved.
+
+Politeness in Directive Compliance: Effects in Directive Compliance: Power and Social Distance examines how politeness influences whether individuals comply with (Rc) requests, and how this effect changes depending on the power status and social distance between the people involved.
+
+---
+
+**Final Passage: "Merryn's Story"**
+
+H. "When children feel at the beginning of their schooling that someone else has the best interest in their education," said Holly Chang, executive director of Mindfulness Works, a nonprofit working to boost student attendance. "This is important for little ones because this is often the first time they learn formal education."
+
+Researchers found that students of all ages who miss an excessive amount of school often suffer from mental issues. They may need to get tutoring, reports say. "To the degree that parents keep kids from school because the kids say 'I don't want to go,' or 'I'm tired,' we expect from Stanford University, 'children's academic performance is affected.'"
+
+"Wouldn't anyone want to help the foundation of our schools and academic success?" Researchers found that students who miss an excessive amount of school often suffer from mental issues.
+
+They may need to get tutoring, reports say. "To the degree that parents keep kids from school because the kids say 'I don't want to go,' or 'I'm tired,' we expect from Stanford University, 'children's academic performance is affected.'"
+
+---
+
+**Handwritten Answers:**
+- Question 21: **A**
+- Question 22: **B**
+- Question 23: **A**
+- Question 24: **A**
+- Question 25: **C**
+- Question 26: **D**
+- Question 27: **D**
+
+---
+
+**Note:** The image contains a QR code at the bottom right corner labeled "CS 扫描全能王" and text indicating "3亿人都在用的扫描App."
+
+
+=== 第 94 页 ===
+
+colleagues or strangers. The social distance between the requester and recipient also varied from close relationships to unfamiliar interactions.
+
+First, participants were more likely to agree to requests made politely compared to direct or impolite demands. Politeness appeared to ease social tension and made participants more willing to cooperate. Second, requests made by individuals with higher authority were more likely to be followed. When a powerful person used polite language, compliance rates were especially high. However, when a person with lower power made polite requests, compliance improved but not to the same degree. Third, among close friends or acquaintances, politeness had less impact on compliance because the relationship itself already encouraged cooperation. However, in interactions involving strangers or distant social connections, politeness became a significant factor for gaining compliance. It helped to bridge the social gap and form positive responses.
+
+In conclusion, the study demonstrates that politeness is a key factor in securing compliance but its effect depends on the context. Power status and social relationships guide how politeness is perceived (感知) and how effective it is. Understanding these factors can improve communication and cooperation in various social and professional settings. This research highlights the importance of polite communication, especially when dealing with strangers or in ranked situations, and provides insight into how people manage social interactions to maintain harmony and respect.
+
+28. What is the main purpose of paragraph one?
+A. To introduce the study's main research content.
+B. To explain the meaning of politeness in requests.
+C. To describe principles of the experiments conducted.
+D. To discuss the effects of politeness and social distance.
+
+29. Which is closest in meaning to "the recipient"?
+A. The person who receives a compliance.
+B. The individual who is requested to comply.
+C. The person from whom the request is directed.
+D. The listener or the person receiving a message.
+
+30. In which of the following situation is the requester most likely to get a "yes"?
+A. The manager asks Sam to send in the latest report when possible.
+B. A male colleague orders Cinderella to fetch a coffee for him at the bar.
+C. A stranger with no authority asks Samantha for her photo in a polite way.
+D. A close friend directly asks Cristiano to pick him up at the airport late night.
+
+31. What can we learn from the passage?
+A. Power status and social closeness decide the success of requests.
+B. Politeness is a key factor in the effect of people's reply to requests.
+C. Directive compliance depends on politeness, power, and social distance.
+D. Politeness overpowers social distance or power when trying to gain compliance.
+
+D
+
+Where do our emotions come from, and how do they shape the people we are and the way we understand the world? Forty years ago, psychologist Paul Ekman demonstrated that facial expressions used to exhibit certain emotions were recognized by people everywhere. Ekman suggested that these facial expressions evolved to aid us deal with situations that can affect our welfare. 
+
+Though humans may share certain emotions and recognize them in others, we don't all have the same emotional response to every situation. In fact, most emotional responses are learned and stored in our memories.
+
+高一英语试题 第 5 页 / 共 10 页
+
+The smell of freshly cut grass, for example, will generate happy feelings in someone who spent enjoyable childhood summers in the countryside, but not in someone who was forced to work long hours on a farm. Once an emotional association like this is made, it is very difficult to undo it. "Emotion is the least flexible part of the brain," says Ekman.
+
+But we can learn to control our emotions by becoming consciously aware of their underlying causes and by not reacting automatically to things in our environment. But it raises an important question: Is it really possible to control our emotions in a meaningful and lasting way? Researcher Richard Davidson explored this idea by studying brain activity related to emotional states. He has demonstrated that people who experience negative emotions display increased activity in their right prefrontal cortex (前额叶皮质). In those with a more positive perspective, the activity occurs in the left prefrontal cortex. Curious about this, Davidson wondered, "Could we purposefully control this activity and shift our mental state away from negative feelings toward a calmer state of mind?" To answer this question, volunteers were gathered and Davidson actively worked with them. They were divided into two groups. One group received eight weeks of training using different meditation (冥想) and relaxation techniques, while another group did not participate in training of any kind. By the end of the study, those who had meditated had accomplished their goal.
+
+For centuries, people have studied the brain, but it is only in recent years that we have really started to learn how it works. Nevertheless, there is still a long way to go before we can fully understand our emotions.
+
+32. What can be understood about the purpose of facial expressions, according to Ekman's research?
+A. They are learned behaviors and vary with each culture.
+B. They help humans communicate without using language.
+C. They are primarily used to mislead others about how we feel.
+D. They have changed into tools for human important life situations.
+
+33. What does the example of the smell of freshly cut grass suggest about emotional reactions?
+A. People tend to react to certain smells in the same way.
+B. Emotional reactions are not based on personal experiences.
+C. Personal experiences strongly influence emotional responses.
+D. Emotional associations are not permanent and difficult to change.
+
+34. What conclusion can be drawn from Davidson's meditation study?
+A. Meditation prevents people from controlling their emotion.
+B. People who meditate naturally have stronger left-brain activity.
+C. Regular meditation may help people better control their emotions.
+D. Emotional states are connected to brain activity through meditation.
+
+35. What is the main message conveyed through the passage?
+A. Facial expressions rarely reflect true emotions.
+B. Emotions are fixed by gene and cannot be changed.
+C. Meditation can help people forget negative emotions.
+D. Emotions can be managed with awareness and practice.
+
+第二节（共5小题；每小题2.5分，满分7.5分）
+
+阅读下面短文，从短文后的选项中选出可以填入空白处的最佳选项。选项中有两项为多余选项。
+
+How to spot AI images on social media?
+
+With the rise of AI-generated content, it's becoming increasingly difficult for common people and professionals to distinguish between real photographs and artificial images. However, there are still some common signs to look for when trying to spot an AI-generated image:
+
+高一英语试题 第 6 页 / 共 10 页
+
+手写文字：
+- 28. A
+- 29. B
+- 30. C
+- 31. C
+- 32. D
+- 33. C
+- 34. C
+- 35. D
+- “是导”
+- “老根出”
+- “影响”
+- “②③”
+- “CS 扫描全能王”
+- “3亿人都在用的扫描App”
+
+
+=== 第 95 页 ===
+
+**第一张图片（左侧）**
+
+---
+
+**一、阅读理解（共两节，满分40分）**
+
+**第一节（共15小题；每小题2.5分，满分37.5分）**
+
+**阅读下列短文，从每题所给的A、B、C、D四个选项中选出最佳选项。**
+
+**A**
+
+When I was a child, I used to watch my mother cook in the kitchen. She would always be busy preparing meals for us, and she never complained about it. Her hands were strong and skilled, and she could make anything taste delicious.
+
+One day, I asked her why she didn't take a break. She smiled and said, "Because someone has to do it." That simple sentence stayed with me for years.
+
+Now that I'm older, I understand what she meant. It's not just about cooking food; it's about caring for others, being responsible, and showing love through small acts.
+
+I still remember how she would sit at the table after dinner, sipping tea and watching us eat. There was something peaceful about that moment — the smell of food, the sound of laughter, the warmth of family.
+
+Even though we don’t live together anymore, I carry those memories with me. They remind me of where I come from and who I am.
+
+**第二部分：阅读理解（共两节，满分40分）**
+
+**第二节（共10小题；每小题2.5分，满分25分）**
+
+**阅读下面短文，从每题所给的A、B、C、D四个选项中选出最佳选项。**
+
+**B**
+
+The rise of social media has changed the way people communicate. Today, many individuals prefer texting or messaging over face-to-face conversations. This shift has both advantages and disadvantages.
+
+On one hand, social media allows people to stay connected no matter where they are. You can instantly share photos, videos, and thoughts with friends and family around the world.
+
+On the other hand, excessive use of social media can lead to problems such as addiction, anxiety, and depression. Some experts warn that spending too much time online may negatively affect mental health.
+
+Moreover, misinformation spreads quickly on social platforms. False news can go viral before anyone realizes it’s false, leading to confusion and panic.
+
+Despite these concerns, social media remains an important tool for communication and information sharing. The key is to use it wisely and balance it with real-life interactions.
+
+**第三部分：语言运用（共两节，满分45分）**
+
+**第一节（共20小题；每小题1.5分，满分30分）**
+
+**阅读下面短文，从每题所给的A、B、C、D四个选项中选出可以填入空白处的最佳选项。**
+
+It was a cold winter morning when I woke up late for school. I rushed out of the house without breakfast, forgetting my backpack. As I ran down the street, I noticed a homeless man sitting on a bench near the bus stop.
+
+He looked tired and hungry. His clothes were worn out, and his hands were shaking. I felt sorry for him and decided to help.
+
+I went to the nearby convenience store and bought him a sandwich and a bottle of water. When I gave them to him, he thanked me with tears in his eyes.
+
+That simple act made me realize how lucky I am. From that day on, I started volunteering at a local shelter every weekend.
+
+Helping others doesn’t require much — just a little kindness and empathy. And sometimes, the smallest gesture can make a big difference.
+
+**第二节（共10小题；每小题1.5分，满分15分）**
+
+**根据短文内容，用括号内单词的正确形式填空。**
+
+1. She ______ (be) very happy when she heard the good news.
+2. They ______ (not see) each other since last year.
+3. If you ______ (study) harder, you would have passed the exam.
+4. The book ______ (write) by a famous author last month.
+5. We ______ (plan) to visit Paris next summer.
+
+---
+
+**第二张图片（右侧）**
+
+---
+
+**一、完形填空（共20小题；每小题1.5分，满分30分）**
+
+**阅读下面短文，从每题所给的A、B、C、D四个选项中选出最佳选项。**
+
+Sunny had learned to **ride** a bike when he was **sixteen**. He was **proud** of himself because he could finally keep his balance. But soon after, he realized that riding a bike wasn't as easy as it seemed.
+
+One day, while riding through the park, Sunny hit a rock and fell off his bike. He landed hard on the ground and scraped his knee. He tried to get up, but his leg hurt so much that he couldn't stand.
+
+A kind old man saw what happened and came over to help. He asked if Sunny was okay and offered to call an ambulance. Sunny refused, saying he just needed a moment to recover.
+
+After a few minutes, Sunny stood up and dusted himself off. He looked at his scraped knee and thought, "Maybe I should be more careful."
+
+From then on, Sunny became more cautious whenever he rode his bike. He learned that even though he was good at something, he still needed to be careful.
+
+**二、语法填空（共10小题；每小题1.5分，满分15分）**
+
+**阅读下面短文，在空白处填入适当的内容（1个单词）或括号内单词的正确形式。**
+
+Sunny loved reading books. Every evening, he would sit in his favorite chair and read until late at night. His favorite genre was science fiction, especially stories about space travel and alien civilizations.
+
+One day, he found an old book in the attic. The cover was faded, and the pages were yellowed. But when he opened it, he discovered that it was a diary written by a scientist who had lived in the 19th century.
+
+The entries described experiments with electricity and magnetism. Some of the ideas were ahead of their time. Sunny was amazed by the depth of knowledge contained in the pages.
+
+He began to wonder what life was like back then. How did people think? What were their dreams?
+
+As he read further, he realized that despite the differences in time and technology, humans have always been curious and creative.
+
+That night, Sunny dreamed of flying through space, visiting distant planets, and meeting intelligent beings from other worlds.
+
+---
+
+**三、写作（共两节，满分35分）**
+
+**第一节（满分15分）**
+
+**假设你是李华，你的朋友Tom最近在学习中文时遇到了困难，感到很沮丧。请你给他写一封电子邮件，鼓励他不要放弃，并给他一些学习建议。**
+
+Dear Tom,
+
+I’m sorry to hear that you’re having trouble learning Chinese. Don’t worry — everyone faces challenges when learning a new language.
+
+First, try to practice speaking as much as possible. Even if you make mistakes, keep going. Second, listen to Chinese music or watch movies to improve your listening skills.
+
+Also, don’t forget to review what you’ve learned regularly. Consistency is key.
+
+You’re doing great, and I believe you’ll succeed soon.
+
+Best wishes,  
+Li Hua
+
+---
+
+**第二节（满分20分）**
+
+**请以“我的梦想”为题，写一篇不少于120词的短文。**
+
+My Dream
+
+Everyone has a dream. For me, my dream is to become a doctor. I want to help people who are sick and suffering. I believe that medicine can change lives.
+
+When I was young, I saw my grandmother suffer from a serious illness. She was hospitalized for months, and I watched her struggle. That experience made me realize how important healthcare is.
+
+I know becoming a doctor is not easy. It requires years of study and hard work. But I’m willing to put in the effort. I want to make a difference in the world.
+
+One day, I hope to open a clinic in a poor village where medical care is limited. I want to give back to society and help those in need.
+
+My dream may seem far away now, but I will keep working toward it. With determination and perseverance, I know I can achieve it.
+
+---
+
+**四、听力理解（共20小题；每小题1.5分，满分30分）**
+
+**第一节（共5小题；每小题1.5分，满分7.5分）**
+
+听下面5段对话。每段对话后有一个小题，从题中所给的A、B、C、D四个选项中选出最佳选项。
+
+1. What does the woman want to do?
+   A. Go shopping
+   B. Watch a movie
+   C. Eat dinner
+   D. Take a walk
+
+2. Where does the conversation take place?
+   A. At home
+   B. In a restaurant
+   C. At school
+   D. In a library
+
+3. What time is it now?
+   A. 6:30 PM
+   B. 7:00 PM
+   C. 7:30 PM
+   D. 8:00 PM
+
+4. What is the man’s job?
+   A. Teacher
+   B. Doctor
+   C. Engineer
+   D. Writer
+
+5. Why is the woman upset?
+   A. She lost her keys
+   B. She missed the bus
+   C. She forgot her homework
+   D. She didn’t pass the test
+
+---
+
+**第二节（共15小题；每小题1.5分，满分22.5分）**
+
+听下面5段独白或对话。每段独白或对话后有几个小题，从题中所给的A、B、C、D四个选项中选出最佳选项。
+
+**第一段独白**
+
+6. What is the speaker talking about?
+   A. A vacation
+   B. A job interview
+   C. A school project
+   D. A sports event
+
+7. Where did the speaker go?
+   A. To the beach
+   B. To the mountains
+   C. To the city
+   D. To the countryside
+
+8. How long did the trip last?
+   A. One day
+   B. Two days
+   C. Three days
+   D. Four days
+
+9. What did the speaker enjoy most?
+   A. The food
+   B. The scenery
+   C. The people
+   D. The weather
+
+10. What will the speaker do next?
+    A. Visit another place
+    B. Write a report
+    C. Take a photo
+    D. Buy a souvenir
+
+---
+
+**五、翻译（共5小题；每小题3分，满分15分）**
+
+将下列句子翻译成英文。
+
+1. 我喜欢读书，因为它能让我放松。
+2. 他每天早上跑步半小时。
+3. 这本书非常有趣，我读了两遍。
+4. 她说她会尽力完成任务。
+5. 我们应该保护环境，否则地球将会变得越来越差。
+
+---
+
+**六、作文（满分20分）**
+
+**请以“环保的重要性”为题，写一篇不少于120词的短文。**
+
+Environmental Protection
+
+Environmental protection is extremely important today. With the rapid development of industry and technology, pollution has become a serious problem.
+
+Air pollution affects our health. Water pollution harms aquatic life. Land pollution makes farming difficult. All these issues threaten the survival of living beings.
+
+We must take action to protect the environment. We can reduce waste by recycling and reusing materials. We can save energy by turning off lights and appliances when not in use. We can also plant trees and support clean energy projects.
+
+Protecting the environment is not only the responsibility of governments and organizations, but also of every individual. Only by working together can we ensure a healthy planet for future generations.
+
+---
+
+**七、附加题（共5小题；每小题2分，满分10分）**
+
+**选择正确的答案。**
+
+1. Which word means “to move quickly”?
+   A. Walk
+   B. Run
+   C. Stand
+   D. Sit
+
+2. What is the opposite of “hot”?
+   A. Cold
+   B. Warm
+   C. Cool
+   D. Hot
+
+3. What does “happy” mean?
+   A. Sad
+   B. Angry
+   C. Joyful
+   D. Tired
+
+4. What is the plural form of “child”?
+   A. Childs
+   B. Children
+   C. Childes
+   D. Childen
+
+5. What does “beautiful” describe?
+   A. Smell
+   B. Taste
+   C. Sight
+   D. Sound
+
+---
+
+**八、综合应用（共5小题；每小题2分，满分10分）**
+
+**根据上下文，填写合适的词语。**
+
+1. I usually ____ (go) to bed at 10 p.m.
+2. She ____ (like) to play the piano.
+3. They ____ (visit) their grandparents last weekend.
+4. We ____ (have) lunch at 12 o'clock.
+5. He ____ (finish) his homework yesterday.
+
+---
+
+**九、自我评价（共5小题；每小题2分，满分10分）**
+
+**请根据自己的情况，选择最合适的选项。**
+
+1. I feel confident about my English skills.
+   A. Always
+   B. Often
+   C. Sometimes
+   D. Never
+
+2. I enjoy reading English books.
+   A. Yes
+   B. No
+   C. Sometimes
+   D. Not sure
+
+3. I find writing essays difficult.
+   A. Very difficult
+   B. Somewhat difficult
+   C. Easy
+   D. Very easy
+
+4. I like listening to English songs.
+   A. Yes
+   B. No
+   C. Sometimes
+   D. Not sure
+
+5. I want to improve my English.
+   A. Strongly agree
+   B. Agree
+   C. Disagree
+   D. Strongly disagree
+
+---
+
+**十、结束语**
+
+Thank you for taking this test. Your effort and dedication are appreciated. Keep learning and growing!
+
+---
+
+
+=== 第 96 页 ===
+
+66. If your phone doesn't work within 7 days of purchase, you need to return it to us in its original packaging to ensure a __________ (更换).
+
+67. She won a __________ (奖学金) to go to university, which was a great economic relief considering the family income.
+
+68. In our society respecting the old and cherishing the young is a traditional __________ (美德), to which people attach great importance.
+
+69. Students often __________ (装饰) their lockers with photos, stickers, and motivational quotes to personalize their space at school.
+
+70. I believe it is time you __________ (解决；平息) your differences with your best friend.
+
+71. With her arms __________ (叠), the teacher stood, observing the work of her students.
+
+72. Scientists are debating the __________ (起源) of the universe, but still haven't come up with an answer.
+
+73. It requires both courage to silence external expectations and patience to hear your own inner creative __________ (低语).
+
+74. The d __________ of species on earth makes it wonderful and colorful for all people to enjoy and explore.
+
+75. Has it ever o __________ to you that it takes all to make a world? That's why we should respect each other.
+
+76. While countries of the world have a climate, it's t __________ of Britain to have a weather.
+
+77. City born and city bred, I have always regarded the countryside as something you o __________ visit during the weekend.
+
+78. R __________ from blockbusters like The Avengers to those at cheap costs, movies made in Hollywood really have an impact on its audience.
+
+79. For some of the math problems, if you don't f __________ out a solution, you won't have one forever.
+
+80. Because of the ongoing c __________ of the new science building, we need to live with the noise for quite a while.
+
+第二节 单句语法填空（共 10 小题；每小题 1 分，满分 10 分）  
+在空白处填入 1 个适当的单词或填出括号内单词的正确形式。
+
+81. More countries are allowed a 240-hour-visa-free stay in China, Australia, Austria, and Canada, __________ (name) but a few.
+
+82. The chef of a three-star Michelin restaurant earns more than others, __________ is understandably so, considering his skill and experience.
+
+83. This action figure is a limited edition, which is also most __________ (seek) after by fans alike.
+
+84. __________ (represent) from 40 countries were present at the climate summit in Stockholm, Sweden.
+
+85. __________ (admit) to a famous university is a dream every high school student pursues.
+
+86. No one really knows exactly when the first people arrived in __________ we now know as California.
+
+87. The customer __________ (complain) for 20 minutes since 7 a.m. and has no intention to stop.
+
+88. Sir, if you have a problem with the size, talk to the shopping __________ (assist) standing right at the entrance.
+
+89. On that stormy morning, a bus carrying 30 passengers rolled over the icy road. __________ (fortune), no one was hurt.
+
+90. Congratulations on winning the school's debate competition! Your devotion and skill truly paid __________!
+
+高一英语试题 第 9 页 / 共 10 页
+
+CS 扫描全能王  
+3亿人都在用的扫描App
+
+
+=== 第 97 页 ===
+
+第三节 应用文写作（满分 15 分）
+
+假如你是光华中学学生李华，你校将组织 Small Acts, Big Impacts 社区志愿服务，招募学生帮助老人。请你以学生会名义写一封英文倡议书，内容包括：
+
+1、活动的目的：
+2、具体服务内容：
+3、鼓励参与的理由。
+
+注意：
+1、词数不少于 80；
+2、可以适当增加细节，使行文连贯。
+
+高·英语试题 第 10 页 / 共 10 页
+
+CS 扫描全能王
+3亿人都在用的扫描App
+
+
+=== 第 98 页 ===
+
+2024—2025 学年第二学期期末考试  
+2027 届高一英语参考答案  
+
+第一部分 听力  
+1-5 CABBC 6-10 BCBBC 11-15 CBACC 16-20 AABBA  
+
+第二部分 阅读理解  
+第一节 21-23 CDB 24-27ACDD 28-31 ABAC 32-35 DCCD  
+第二节 36-40 BEFGA  
+
+第三部分 语言运用  
+第一节 完形填空  
+41-45 ACCDB 46-50 DBADC 51-55 DACDB  
+
+第二节 语法填空  
+56. to 57. is held 58. Dressed 59. memorable 60. who  
+61. features 62. adding 63. expression 64. Whether 65. an  
+
+第四部分 写作  
+第一节 单词拼写  
+66. replacement 67. scholarship 68. virtue 69. decorate 70. settled  
+71. folded 72. origin 73. whisper(s) 74. diversity 74. occurred  
+76. typical 77. occasionally 78. Ranging 79. figure 80. construction  
+
+第二节 单句语法填空  
+81. to name 82. which 83. sought 84. Representatives 85. Being admitted/ Admission  
+86. what 87. has been complaining 88. assistant 89. Fortunately 90. Off  
+
+第三节 应用文写作  
+
+参考范文  
+Dear fellow students,  
+To promote social responsibility and strengthen ties with our community, our school is launching a volunteer campaign titled “Small Acts, Big Impacts.” The purpose of this program is to offer support and care to elderly residents in our neighborhood who may be living alone or facing difficulties.  
+The Student Union is happy to be responsible to recruit volunteers. You will assist the elderly with daily tasks such as grocery shopping, household chores, and using smartphones. You will also spend quality time chatting with them and organizing simple entertainment activities to bring joy into their lives. By joining this project, not only can you make a real difference in someone's life, but you will also develop empathy, teamwork, and communication skills.  
+Let's spread warmth through our actions and make our community a better place. We look forward to your enthusiastic participation!  
+
+详细解析  
+阅读理解  
+A  
+21. C 本题考查细节理解。文中开头第一段明确写道：“Take a tour of the Palais des Nations and learn about the United Nations and the UN's work in Geneva. Our tour guides will inform you about the organization and its activities to maintain world peace, foster international relations and development.” 说明参观的重点是了解联合国在日内瓦的工作以及其维护世界和平、促进国际关系和发展的努力。选项 C“探索联合国在日内瓦的工作和全球和平努力”准确概括了这一主旨。  
+22. D 本题考查细节理解。根据文中“Participants will then receive a digital badge with a QR code sent to their email address which they can print out and bring along or store on their mobile phone. The QR code will be scanned on the day to enter the Palais des Nations.” 可以得知，游客必须准备好一个带有二维码的电子通行证，这个二维码可以是打印出来的或保存在手机上的，以供当天扫描进入会场。因此，正确答案是 D：“准备一个电子或打印版的二维码用于入场。”  
+23. B 本题考查推理判断。根据票价表可知：14 至 17 岁的学生票价为 12 瑞士法郎，10 人即：12 × 10 = 120 CHF；  
+
+高一英语参考答案 第 1 页 / 共 8 页  
+
+CS 扫描全能王  
+3亿人都在用的扫描App
+
+
+=== 第 99 页 ===
+
+高-5. 沈静
+
+期末复习题(三)
+
+可能用到的相对原子质量: H-1 C-12 N-14 O-16 Na-23 S-32 Cl-35.5 Fe-56 Ni-59
+
+一、单选题
+
+1. 化学与环境、材料、信息、能源关系密切，下列说法不正确的是
+A. “天问一号”所用的太阳能电池帆板，其主要材料是二氧化硅
+B. 中国空间站使用石墨烯存储器，所用材料石墨烯属于无机非金属材料
+C. 胆矾（CuSO₄·5H₂O）可以和石灰乳混合制成一种常用的农药——波尔多液
+D. 石膏（CaSO₄·2H₂O）可以用作调节水泥的硬化速率
+
+2. 氮及其化合物的转化关系如图所示(反应条件及部分生成物略去)。
+
+N₂ → NH₃ → NO → NO₂ → HNO₃
+      ①     ②     ③     ④
+
+设 N_A 为阿伏加德罗常数的值，下列说法正确的是
+A. 反应①中，消耗 22.4 L N₂ 时，形成的非极性共价键数目为 6N_A
+B. 反应②中，17g NH₃ 完全反应转移的电子数为 5N_A
+C. 反应③中，1mol NO 完全反应后，体系中的 NO₂ 分子数为 N_A
+D. 反应④中，得到 1mol·L⁻¹ HNO₃ 溶液时，溶液中的 NO₃⁻ 数量为 N_A
+
+3. 下列对于反应的预测正确的是
+
+| 选项 | 化学反应方程式 | 已知条件 | 预测 |
+|------|------------------|-----------|-------|
+| A    | CaCO₃(s) = CaO(s) + CO₂(g) | 室温下不能自发进行 | ΔH < 0 |
+| B    | W(s) + xG(g) = 2Q(g) | ΔT < 0，低温下自发反应 | x 可以等于 3 |
+| C    | 2N₂O₅(g) = 4NO₂(g) + O₂(g) | 高温下才能自发反应 | ΔH < 0 |
+| D    | aX(g) + bY(g) = cZ(g) + dW(g) | ΔT > 0，能自发反应 | ΔS < 0 |
+
+4. 下列离子方程式的书写正确的是
+A. 将 2molCl₂ 通入含 1molFeI₂ 的溶液中：2Fe²⁺ + 2I⁻ + 2Cl₂ = 2Fe³⁺ + 4Cl⁻ + I₂
+B. Ba(HCO₃)₂ 溶液与过量的 NaOH 溶液反应：Ba²⁺ + 2HCO₃⁻ + 2OH⁻ = BaCO₃↓ + H₂O
+C. 少量 SO₂ 通入 NaClO 溶液中：SO₂ + H₂O + 3ClO⁻ = Cl⁻ + SO₄²⁻ + 2HClO
+D. 向滴有酚酞的氨水中滴加少量稀盐酸，粉色变浅：H⁺ + OH⁻ = H₂O
+
+5. MY(ZX₄)₂ 是生活中常用的发泡剂，用于食品加工。X、Y、Z、M 的原子序数依次增大，X、Z 位于同主族且 Z 的原子序数是 X 的 2 倍，透过蓝色钴玻璃观察 M 的焰色呈淡紫色。下列叙述错误的是
+A. 原子半径：M > Y > X
+B. 简单氢化物的稳定性：X < Z
+C. 最高价氧化物对应水化物的碱性：M > Y
+D. 工业上采用电解熔融的 Y₂X₂ 制备 Y 的单质
+
+6. A、B、C 为中学常见的单质，其中 A 为黄色固体，C 为目前产量最大、使用最广泛的金属，D、E、F、M 为氧化物，且 M 常温下为无色液体。各物质间的转化关系如图所示(某些条件已略去)。下列说法错误的是
+
+[图示流程]
+
+A. E 是一种复杂的化合物，具有磁性的黑色晶体
+B. D 与 B 反应生成 F 的工业条件为高温、高压、催化剂
+C. 做完实验后试管内壁附着的 A 固体可以用二硫化碳洗涤
+D. 加热条件下，足量的 C 与 G 的浓溶液反应会产生两种气体
+
+7. 环戊二烯的键线式为：
+
+其广泛用于农药、橡胶、塑料等工业合成，是一种重要的有机化工原料。其相关键能和能量循环图如下所示，下列说法不正确的是
+
+| 共价键 | H-H | H-I | I-I |
+|--------|-----|-----|-----|
+| 键能/(kJ·mol⁻¹) | 436 | 299 | 151 |
+
+在相同条件下，反应：
+H₂(g) + Cl₂(g) = 2HCl(g)   ΔH₁，则 ΔH₁ < ΔH₂
+
+B. 实验测得在 25°C 和 101kPa 时，1g H₂ 完全燃烧生成液态水放出 142.9kJ 的热量，氢气的燃烧热方程式为 H₂(g) + ½O₂(g) = H₂O(l)   ΔH = -285.8kJ/mol
+
+C. 表中 I-I 键能 151kJ·mol⁻¹ 可知将 1mol 气态 I₂ 解离成气态碘原子需要吸收 151kJ 能量
+ΔH₁ - ΔH₂ = -11kJ/mol
+
+8. HCOOH 脱氢制备 H₂ 具有巨大的经济价值。在不同的催化剂作用下，HCOOH 脱氢的部分反应历程如图所示，TS 表示过渡态物质，*表示物质吸附在催化剂表面。下列说法正确的是
+
+[图示过程]
+
+A. 图示历程中，在催化剂 b 的作用下能更优地生成 CO₂
+B. 两种催化剂作用下，决速步均为 HCOO* + H* = COO* + 2H*
+C. 催化剂降低了反应的活化能和焓变
+D. 适当增大催化剂表面积，可提高催化效率，增大 HCOOH 的平衡转化率
+
+9. 溶液混合后体积变化忽略不计，则下列叙述正确的是 K_c = k_s⁻¹⁴
+
+A. 室温下，将 1L 0.1mol·L⁻¹ 的 Ba(OH)₂ 溶液加水稀释为 2L，pH = 13
+B. 室温下，pH = 3 的醋酸溶液，稀释 10 倍后 pH = 4
+C. 室温下，pH = 3 的醋酸溶液与 pH = 11 的氢氧化钠溶液等体积混合后 pH = 7
+D. 95°C 纯水的 pH < 7，说明加热可导致水呈酸性
+
+试卷第 1 页，共 7 页
+
+试卷第 2 页，共 7 页
+
+CS 扫描全能王
+3亿人都在用的扫描 App
+
+
+=== 第 100 页 ===
+
+10. 下列实验装置或操作不合理的是
+
+|  |  |
+| --- | --- |
+| A. 测定醋酸溶液浓度 | B. 探究温度对水解程度的影响 |
+| C. 对比盐酸和醋酸的电离程度 | D. 测定盐酸与大理石反应的速率 |
+
+11. 根据实验操作、现象，下列解释或结论错误的是
+
+| 选项 | 实验操作 | 实验现象 | 解释或结论 |
+| --- | --- | --- | --- |
+| A | 向Ca(ClO)₂溶液中通入SO₂ | 有沉淀生成 | 酸性：H₂SO₃>HClO |
+| B | 用干燥的NH₃和滴加了紫色石蕊试液的蒸馏水进行喷泉实验 | 蒸馏水被吸入烧瓶后变蓝 | 氨气易溶于水，且水溶液呈碱性 |
+| C | 常温下，将形状、大小相同的铝片(打磨过)分别插入浓硝酸和稀硝酸中 | 浓硝酸中的铝片无明显现象，稀硝酸中的铝片产生无色气泡，且遇空气后变红 | 铝被浓硝酸氧化，生成了一层致密的氧化物薄膜 |
+| D | 向蔗糖中加入一定量的浓硫酸 | 蔗糖变黑并膨胀，产生有刺激性气味的气体 | 浓硫酸具有强氧化性和脱水性 |
+
+12. 向恒容密闭容器中加入1 mol CO₂和一定量的H₂，发生反应：
+CO₂(g)+H₂(g) ⇌ CO(g)+H₂O(g)，不同投料比
+n[CO₂]:n[H₂]时，CO₂的平衡转化率随温度的变化曲线如图所示，下列说法不正确的是
+
+A. x₁ < x₂  
+B. 该反应为吸热反应  
+C. 点a、b、c对应的平衡常数：Kₐ < K_b = K_c  
+D. 投料比固定，当容器内压强不再改变时，反应达到平衡状态  
+
+---
+
+3. 已知芹菜中的铁元素主要以草酸亚铁（FeC₂O₄）形式存在，FeC₂O₄在常温常压下稳定，加热至190°C以上时开始分解。某实验小组采用下列方案在实验室测定芹菜叶中铁元素的含量。
+
+mg 芹菜叶 → 均烧 → 灰分 → 加酸 → 过滤 → 滤渣 → ①足量H₂O₂、足量KI → 待测液 → 0.1000 mol·L⁻¹ 标准Na₂S₂O₃溶液 → 滴定 → 计算
+
+已知：I₂ + 2Na₂S₂O₃ = Na₂S₄O₆ + 2NaI。下列说法正确的是
+
+A. 为方便起见，芹菜叶可以在烧杯中进行均烧  
+B. “均烧”“过滤”和“滴定”过程中均发生化学变化  
+C. H₂O₂参与反应（除自身的分解反应外）的离子方程式为  
+2Fe²⁺ + H₂O₂ + 2H⁺ → Fe³⁺ + 2H₂O  
+D. 若消耗标准Na₂S₂O₃溶液体积平均为20.25 mL，则m g芹菜叶中含113.4 mg铁元素  
+
+4. 常温下，浓度均为0.1 mol·L⁻¹、体积均为V₀的HA和HB溶液，分别加水稀释至体积V，pH随lg(V/V₀)的变化如图所示。下列说法正确的是
+
+A. 水的电离程度：c点大于d点  
+B. 消耗等浓度的NaOH溶液的体积：b点和d点相同  
+C. 导电能力：a点小于c点  
+D. 分别加热lg(V/V₀)=2时的HA和HB溶液(不考虑HA、HB和H₂O的挥发)，c(B⁻)/c(A⁻)变小  
+
+二、非选择题
+
+15. 1. 研究弱电解质的电离，有重要的实际意义。
+
+(1) 下列事实说明HNO₂是弱酸的是______（填字母）。
+
+A. HNO₂溶液能和NaOH溶液反应  
+B. 常温下0.1 mol·L⁻¹的HNO₂溶液的pH为2.1  
+C. 向HNO₂溶液中滴加石蕊试液，溶液变为红色  
+D. pH=2的HNO₂溶液稀释100倍后，pH<4  
+
+(2) 将0.1 mol·L⁻¹ CH₃COOH溶液加水稀释，c(CH₃COO⁻)/c(CH₃COOH)的比值将______（填“变大”、“变小”或“不变”）
+
+(3) 已知室温时，0.1 mol/L CH₃COOH在水中电离度为1%，则CH₃COOH的电离平衡常数Kₐ=______
+
+(4) 已知次磷酸(H₃PO₂)是一元弱酸，电离平衡常数Ka(H₃PO₂)=5.9×10⁻²，写出次磷酸与足量NaOH反应后形成正盐的离子方程式：______
+
+---
+
+试卷第3页，共7页
+
+试卷第4页，共7页
+
+CS 扫描全能王  
+3亿人都在用的扫描App
+
+
+=== 第 101 页 ===
+
+II. 已知在 25℃时，醋酸、次氯酸、碳酸和亚硫酸的电离平衡常数分别为：
+
+| CH₃COOH | K = 1.75×10⁻⁵ |
+| HClO | K = 2.95×10⁻⁸ |
+| H₂CO₃ | K₁ = 4.30×10⁻⁷<br>K₂ = 5.61×10⁻¹¹ |
+| H₂SO₃ | K₁ = 1.54×10⁻²<br>K₂ = 1.02×10⁻⁷ |
+
+(5) 在相同条件下，CH₃COO⁻、ClO⁻、CO₃²⁻ 和 SO₃²⁻ 结合 H⁺ 的能力由强到弱的顺序是  
+**CO₃²⁻ > ClO⁻ > SO₃²⁻ > CH₃COO⁻**
+
+(6) 若保持温度不变，在醋酸溶液中通入少量 HCl 气体，下列量会变小的是 **A D**（填字母）。
+
+A. c(CH₃COO⁻)  
+B. c(H⁺)  
+C. 醋酸的电离平衡常数  
+D. c(OH⁻)
+
+(7) 下列离子方程式中错误的是 **①③**。  
+① 少量 CO₂ 通入次氯酸钙溶液中：CO₂ + H₂O + ClO⁻ → HCO₃⁻ + HClO  
+→ SO₄²⁻
+
+② 少量 SO₂ 通入次氯酸钙溶液中：Ca²⁺ + 2ClO⁻ + SO₂ + H₂O = CaSO₄↓ + 2HClO  
+→ 无弱酸和弱碱生成
+
+③ 过量 CO₂ 通入氢氧化钠溶液中：CO₂ + OH⁻ = HCO₃⁻  
+→ H₂O + CO₂ + CO₃²⁻ → HCO₃⁻
+
+16. 镍(Ni)是一种硬度有延展性并具有铁磁性的金属，其常见硫酸盐(NiSO₄·nH₂O)是一种蓝色晶体，主要用于电镀行业镀镍、制镍催化剂、印染的媒染剂等，工业上用富含 NiS 的废渣（主要有 SiO₂、FeO 等杂质）制备 NiSO₄·6H₂O，其流程如下：
+
+SiO₂ → 酸浸（少量）→ 酸浸 → 过滤 → 氧化 → 沉淀 → 沉淀 → 洗涤 → 滤饼 → 六水合硫酸镍
+
+(1) “预处理”操作可以为 **粉碎**（任填一点）。  
+(2) “酸浸”过程中，1 mol NiS 失去 8N_A 个电子，同时生成一种无色有味气体，该反应的化学方程式为：  
+**NiS + 2H₂SO₄ → NiSO₄ + S↓ + SO₂↑ + 2H₂O**（填化学式），下列物质中含有该物质的有 **①②⑤**（填序号）  
+① 水晶银片 ②石英钟 ③计算机芯片 ④硅太阳能电池 ⑤混凝土桥墩  
+
+(3) “氧化”过程保持温度 45℃，原因是 **防止发生副反应**。  
+(4) 资料显示，硫酸镍结晶水合物的形态与温度有如表关系：
+
+| 温度 | 低于 30.8℃ | 30.8~53.8℃ | 53.8~280℃ | 高于 280℃ |
+|------|-------------|--------------|-------------|------------|
+| 晶体形态 | NiSO₄·7H₂O | NiSO₄·6H₂O | 多种结晶水合物 | NiSO₄ |
+
+“操作 a”获得稳定的 NiSO₄·6H₂O 晶体的方法为：**在 30.8~53.8℃过滤、洗涤**。
+
+(5) 已知 SO₂ 在高温条件下易自身分解。现将 **温度下降，蒸发现象，降温到 50℃~60℃**  
+NiSO₄·6H₂O（M = 263g·mol⁻¹）晶体在 900℃下进行煅烧，失重率随时间变化如图所示，该曲线中点 **B**（填字母）表示晶体恰好脱去全部结晶水，以及从 B 点到 C 点时的化学反应方程式为  
+**2NiSO₄ → Ni₂O₃ + 2SO₂↑ + ½O₂↑**
+
+sab = 108  
+155 - 108 = 47  
+Δm = 47/263 × 100% = 17.87%  
+x = 1.5  
+Kp = 15×0.1 / 7×7.5 = 2×15 / 150 = 30 / 150 = 15 / 75 = 0.2  
+Kp = 0.2
+
+---
+
+17. 目前我国研发出一种利用乙醇制氢且同时实现乙酸生产的新途径，主要反应为：  
+I. C₂H₅OH(g) + H₂O(g) ⇌ 2H₂(g) + CH₃COOH(g) ΔH₁ = ? kJ/mol  
+II. C₂H₅OH(g) ⇌ CH₃CHO(g) + H₂(g) ΔH₂ = +70 kJ/mol
+
+(1) 已知：25℃、100 kPa 下，由各种元素指定单质生成 1 mol 某纯物质的热效应叫做该物质的标准摩尔生成焓（Δ_fH°），部分物质 Δ_fH° 如下表。则 ΔH₁ = **+141 kJ/mol**
+
+| 物质 | C₂H₅OH(g) | CH₃COOH(g) | CH₃CHO(g) | H₂O(g) | H₂(g) |
+|------|-----------|-------------|------------|--------|-------|
+| Δ_fH° / kJ·mol⁻¹ | -235 | -433 | -165 | -242 | 0 |
+
+(2) 对于反应 I：  
+① 若向某恒温、恒容的密闭容器中加入等物质的量的乙醇和水蒸气发生反应，下列叙述能说明反应已经达到平衡状态的有 **AB**。  
+A. H₂ 的体积分数不变  
+B. 气体平均摩尔质量不再变化  
+C. v正(H₂) = v逆(H₂O)  
+D. 混合气体的密度不再变化  
+E. 下列措施中既能加快反应速率又能提高平衡转化率的有 **B**。  
+A. 加压 B. 升温 C. 分离出 H₂ D. 加入催化剂  
+
+(3) 下列关于反应 I 的 ΔH - TΔS(kJ/mol) 随温度 T(K) 的变化趋势正确的是 **1 C**（填序号）。  
+
+(4) 恒压密闭容器中投料后产率速率和产物的选择性随温度变化关系如图 1，关键步骤中固体的能量变化如图 2 [已知：乙酸选择性 = n(生成的乙酸)/n(转化的乙醇) × 100%]
+
+**图1：**  
+- 横轴：温度/℃（200, 220, 250, 270, 300）  
+- 纵轴：产物收率/%  
+- 乙酸：柱状图（逐渐上升）  
+- C₂H₅OH产物/产物总收率：柱状图（逐渐下降）  
+- CO、CO₂混合气体：柱状图（逐渐上升）
+
+**图2：**  
+- 横轴：反应历程  
+- 纵轴：能量/kJ·mol⁻¹  
+- 反应路径：  
+  - CH₃COOH → *CH₃CO* + H → CH₃CHO + O• + H → 产物1  
+  - CH₃COOH → *CH₃CO* + H → CH₃CHO + O• + H → 产物2  
+  - CH₃COOH → *CH₃CO* + H → CH₃CHO + O• + H → 产物3  
+
+① 由图 1 可知，反应 I 最适宜的温度为 **250℃**。  
+② 由图中信息可知，乙酸可能是“产物 1”、“产物 2”或“产物 3”中的哪一个并说明理由：**产物1，因为乙酸的选择性最高**。  
+③ 在温度为 270℃，压强为 100 kPa 下，若该密闭容器中只发生反应 I、II，已知乙醇和水的起始物质的量之比为 1:1，且乙醇和水的起始物质的量相等，若测得平衡时 n(CH₃COOH):n(CH₃CHO) = 7:1，则反应 I 的压强平衡常数 Kp₁ = **6.5 kPa**。
+
+---
+
+手写注释：
+
+- 4x² - 7x + 17 + b
+- c² - 4x² + 8x
+- 7a + x + 2 + 好多bc
+- -433
+- 114
+- m
+- ΔH-TΔS
+- 7K
+- a
+- b
+- d
+- 0
+- 450
+- 12
+- 4.0
+- 1.5
+- 0.2
+- 0.1
+- 0.1
+- 0.1
+- 0.1
+- 0.1
+- 0.1
+- 0.1
+- 0.1
+- 0.1
+- 0.1
+- 0.1
+- 0.1
+- 0.1
+- 0.1
+- 0.1
+- 0.1
+- 0.1
+- 0.1
+- 0.1
+- 0.1
+- 0.1
+- 0.1
+- 0.1
+- 0.1
+- 0.1
+- 0.1
+- 0.1
+- 0.1
+- 0.1
+- 0.1
+- 0.1
+- 0.1
+- 0.1
+- 0.1
+- 0.1
+- 0.1
+- 0
+
+
+=== 第 102 页 ===
+
+18. 四氮化四硫(S₄N₄为-2价)是一种重要的精细化工中间体，制备S₄N₄的原理是  
+6SCl₂ + 16NH₃ = S₄N₄ + 2S + 12NH₄Cl。实验室利用如图装置(加热装置已略)制取SCl₂，然后再制取S₄N₄。
+
+浓盐酸
+N₂→ 高锰酸钾晶体 A
+B
+C
+D
+E
+F
+浓氨水
+
+已知：① S₄N₄室温下为橙黄色固体，难溶于水，178~187℃熔化并分解。  
+② SCl₂为红棕色液体，沸点为60℃，易水解，易被氧化。  
+
+回答下列问题：  
+（一）SCl₂与S₄N₄的制取  
+(1) 装浓盐酸的仪器名称为 恒压分液漏斗 ，F中固体药品的名称为 碱石灰 。  
+(2) 装置B中的试剂是 NaCl溶液 ，装置D宜采用 水浴 （填“水浴”或“油浴”）加热。  
+(3) 制备SCl₂要调控滴入浓盐酸的用量，主要原因是 防止将制出的SCl₂氧化 。  
+(4) SCl₂液体与NH₃完全反应的实验现象是 溶液由棕红色变为无色，有橙黄色固体生成 。  
+
+（二）产品中S₄N₄含量的测定  
+(5) 称取4.90g产品，加入NaOH溶液加热，使氮元素完全转化为NH₃，用足量硼酸溶液吸收。将吸收液配成100.00 mL溶液，用移液管移取20.00 mL溶液注入锥形瓶中，以甲基红和亚甲基蓝为指示剂，用1.00 mol·L⁻¹盐酸标准溶液进行滴定。重复3次实验，平均消耗盐酸标准溶液的体积为20.00 mL。已知滴定反应的原理为  
+(NH₄)₂B₄O₇ + 2HCl + 5H₂O = 2NH₄Cl + 4H₃BO₃。  
+
+① 滴定管使用的正确操作顺序：检漏→蒸馏水洗涤→ b c → e → d → a → 滴定。  
+a. 记录起始读数  
+b. 用盐酸标准溶液润洗2至3次  
+c. 排除气泡  
+d. 调整盐酸标准溶液液面至“0”刻度或“0”刻度以下  
+e. 装入盐酸标准溶液至“0”刻度以上  
+
+② 盛放盐酸标准溶液的滴定管用蒸馏水洗涤后未用盐酸标准溶液润洗，导致测定结果 偏低 （填“偏高”“偏低”或“无影响”）。  
+
+③ 产品中S₄N₄的纯度为 X （保留2位有效数字）。  
+
+试 卷 第 7 页，共 7 页  
+
+手写文字：  
+- 在装置A上方标注：“饱和食盐水 (除HCl)”  
+- 在装置B中标注：“饱和食盐水”  
+- 在装置C中标注：“干燥（液态碱）”  
+- 在装置F中标注：“CaO、碱石灰、NaOH”  
+- 在装置D下方标注：“硫黄”  
+- 在装置F右侧标注：“碱石灰”  
+- 在第(1)问中，“恒压分液漏斗”旁有红色勾号  
+- 在第(2)问中，“NaCl溶液”被划掉，旁边写“饱和食盐水”  
+- 在第(3)问中，“防止将制出的SCl₂氧化”旁有红色箭头指向“防止氧化”  
+- 在第(4)问中，“溶液由棕红色变为无色，有橙黄色固体生成”旁有红色勾号  
+- 在第①问中，“b c → e → d → a”旁有红色勾号  
+- 在第②问中，“偏低”旁有红色勾号  
+- 在第③问中，“X”被划掉，右边写“B 6.2%”  
+
+右下角二维码及文字：“CS 扫描全能王 3亿人都在用的扫描App”
+
+
+=== 第 103 页 ===
+
+高一5 班
+
+期末复习题（1）2028.6.18
+
+可能用到的相对原子质量：H 1 C 12 N 14 O 16 Na 23 S 32 Cl 35.5 K 39 Pb 207
+
+1. 化学与生活密切相关。下列说法错误的是 （C）
+A. 2026 年春晚宇树科技表演扭秧歌的机器人，其芯片核心材料为晶体硅
+B. 光纤广泛运用于通信领域传递网络、电话、电视信息，光纤的主要成分是二氧化硅
+C. 硅在自然界中主要以单质形式存在
+D. 石墨烯电阻率低、热导率高，具有很高的强度，是一种性能优异的新型材料
+
+2. 下列不能用勒夏特列原理解释的是 （B）
+A. 夏天打开可乐瓶盖有气泡产生
+B. H₂(g)、I₂(g)、HI(g) 平衡混合气体加压后颜色变深
+C. 合成氨工业需采用高压的条件
+D. Fe(SCN)₃ 溶液中加入固体 KSCN 后颜色变深
+
+3. 煤气化过程中的主要反应为 C(s)+H₂O(g) ⇌ CO(g)+H₂(g) ΔH>0；在恒温恒容密闭体系中进行反应，不可作为判断反应是否达到平衡状态的依据是 （A）
+A. c(H₂O)=c(CO)=c(H₂)
+B. 容器内气体密度不变
+C. p₂(CO):p₂(H₂)=1:1
+D. 容器内总压强不变
+
+4. 对于可逆反应 2SO₂(g)+O₂(g) ⇌ 2SO₃(g) ΔH<0；下列措施能使反应物中活化分子百分数减小但化学平衡常数增大的是 （C）
+A. 减小压强
+B. 分离出 SO₃
+C. 降低温度
+D. 加入催化剂
+
+5. 下列有关反应热的说法正确的是 （B）
+A. 已知 S(正交)，s=S(斜斜)，s）ΔH=+0.33kJ·mol⁻¹，则单斜硫比正交硫稳定
+B. C(s)+½O₂(g) = CO(g) ΔH<0，b 不属于碳的燃烧热，
+C. H₂(g) 的燃烧热是 285.8kJ·mol⁻¹，则反应 2H₂(g)+O₂(g) 的反应热
+ΔH=+57.6kJ·mol⁻¹
+D. 25℃、101kPa 时，H⁺(aq)+OH⁻(aq)=H₂O(l) ΔH=-57.3kJ·mol⁻¹，则含 0.5mol H₂SO₄ 的稀硫酸与足量氢氧化钡溶液反应放出的热量为 57.3kJ
+
+6. 下列实验装置(部分夹持装置已略去)可以达到实验目的的是 （C）
+
+| 选项 | A | B | C | D |
+|------|---|---|---|---|
+| 实验目的 | 测定锌与稀硫酸的反应速率 | 混合浓硫酸和乙醇 | 判断 2NO₂(g) ⇌ N₂O₄(g) 的正反应是放热反应 | 测定中和热 |
+
+| 实验装置 | ![装置A](https://example.com/device_a.png) | ![装置B](https://example.com/device_b.png) | ![装置C](https://example.com/device_c.png) | ![装置D](https://example.com/device_d.png) |
+
+7. 化学反应的方向问题对于理论研究与生产实践都有重要的意义。下列有关化学反应方向的判断不正确的是 （C）
+A. 某吸热反应能自发进行，因此该反应是熵增反应
+B. ΔH<O，ΔS>O 的反应在温度低时不能自发进行
+C. 硝酸铵晶体溶于水是增熵的过程，能自发进行
+D. 2NO(g)+2CO(g)⇌N₂(g)+2CO₂(g) 在常温下能自发进行，则该反应的 ΔH<0
+
+8. 我国科研人员研究了不同合金催化剂催化乙烯加氢的反应历程如图所示。
+(已知反应：C₂H₄(g)+H₂(g) ⇌ C₂H₆(g) ΔH=a kJ·mol⁻¹)。下列说法错误的是 （D）
+
+![图示1](https://example.com/figure1.png)
+
+A. 该反应为放热反应
+B. ΔH=-129.6
+C. 效果较好的催化剂是 AuF
+D. 稳定性：过渡态 4 > 过渡态 2
+
+9. 如图为工业合成氨的流程图。下列说法不正确的是 （ ）
+
+![图示2](https://example.com/figure2.png)
+
+A. 步骤①中“净化”可以防止催化剂中毒
+B. 步骤②中“加压”既可以提高原料的转化率，又可以加快反应速率
+C. 步骤③中反应温度选择 500℃，主要的目的是为了使催化剂活性最高
+D. 步骤⑤采用循环操作，主要是为了提高平衡混合物中氨的含量
+
+10. 下列物质在一定条件下的转化关系如图所示，E、G、Q、R 均为气体，其中 R 为红棕色。下列说法正确的是 （A）
+
+![图示3](https://example.com/figure3.png)
+
+A. E、G、Q、R、T 所含同种元素化合价依次升高
+B. E 的水溶液能导电，所以 E 是电解质
+C. Q 和 E 可用排水法收集
+D. 铜与不同浓度的 T 溶液反应均可生成 Q
+
+11. 在 NO 催化下，丙烷与氧气反应制备丙烯的部分反应机理如图所示，下列说法错误的是 （D）
+
+![图示4](https://example.com/figure4.png)
+
+A. 反应过程中 N 的化合价发生变化
+B. 由 NO 生成 HONO 的反应历程有 2 种
+C. 增大 NO 的量，C₃H₈ 的平衡转化率增大
+D. 总反应可表示为 2C₃H₈ + O₂ →[NO] 2C₃H₆ + 2H₂O
+
+12. 根据下列图示所得出的结论正确的是 （ ）
+
+![图示5](https://example.com/figure5.png)
+
+甲 乙 丙
+
+高二化学 第 1 页 共 6 页
+
+高二化学 第 2 页 共 6 页
+
+CS 扫描全能王
+3亿人都在用的扫描App

@@ -1,0 +1,296 @@
+=== 第 36 页 ===
+
+20道灯谜。现有甲、乙两位选手独立参加竞猜，在第一关中，甲、乙都猜对了4道，在第二关中，甲、乙分别猜对12道、15道。
+
+(1)从第一关的5道灯谜中任选2道，求甲都猜对的概率；
+
+(2)假设从第二关的20道灯谜中任选一道，甲猜对该题的事件与乙猜对该题的事件相互独立，求甲、乙两人恰有一个人猜对的概率。
+
+解：(1) 任选2道共$C_5^2=10$种，
+
+则 $P(\text{2道全对}) = \frac{6}{10} = \frac{3}{5}$
+
+(2) $P(\text{恰一人猜对}) = \frac{1}{5} \times \frac{3}{4} + \frac{2}{5} \times \frac{1}{4} = \frac{5}{20} = \frac{1}{4}$
+
+---
+
+16. (本小题满分15分) 在$\triangle ABC$中，内角$A,B,C$的对边分别为$a,b,c$，且$\vec{n}=(2b-a,\cos A)$与$\vec{m}=(c,\cos C)$共线。
+
+(1) 求$c$：
+
+$$
+\sin \angle BPD = \frac{1}{2} AB \cdot BD \cdot \sin \frac{\pi}{3} = \frac{\sqrt{3}}{2} AD \cdot BD
+$$
+
+(2) 若$c=4$，求$\triangle ABC$周长的取值范围。
+
+(3) 若$c=2\sqrt{3}$，且$\triangle ABC$为锐角三角形，角$A$与角$B$的内角平分线交于点$D$，求$\triangle ABD$面积的取值范围。
+
+解：(1) $(2b-a)\cos C = c \cdot \cos A$
+
+$$
+\Rightarrow 2b\cos C - a\cos C = c\cos A
+$$
+
+$$
+\Rightarrow 2\sin A \cos C = \sin A \cos C + \sin C \cos A
+$$
+
+$$
+\Rightarrow 2\sin A \cos C = \sin(A+C)
+$$
+
+$$
+\Rightarrow \sin(A+C) = \sin(\pi - B) = \sin B
+$$
+
+$$
+\Rightarrow \sin A \cos C = \frac{1}{2}\sin B
+$$
+
+$$
+\Rightarrow \frac{\sin A}{\sin B} \cdot \cos C = \frac{1}{2}
+$$
+
+$$
+\Rightarrow \frac{a}{b} \cdot \cos C = \frac{1}{2}
+$$
+
+$$
+\Rightarrow \cos C = \frac{b}{2a}
+$$
+
+又 $\cos C = \frac{a^2 + b^2 - c^2}{2ab}$
+
+$$
+\Rightarrow \frac{a^2 + b^2 - c^2}{2ab} = \frac{b}{2a}
+\Rightarrow a^2 + b^2 - c^2 = b^2
+\Rightarrow a^2 = c^2
+\Rightarrow a = c
+$$
+
+所以 $c = a$
+
+---
+
+17. (本小题满分15分) 如图，在四棱锥$P-ABCD$中，底面$ABCD$为梯形，且$BC//AD$，且$AD=2BC$，点$E$为棱$PD$的中点。
+
+(1) 求证：$AD//BC$；
+
+(2) 求证：$CE//平面PAB$；
+
+(3) 若$M$为$CE$上的动点，则线段$AD$上是否存在点$N$，使得$MN//平面PAB$？若存在，请确定点$N$的位置，若不存在，请说明理由。
+
+证明：(1) 取$AP$中点$F$，连$EF$
+
+(2) 连$BF$
+
+(3) 连$AF$
+
+$$
+\because BC // EF, \quad EC // BF
+\Rightarrow \text{四边形} BCEF \text{是平行四边形}
+\Rightarrow CE // BF
+$$
+
+$$
+\because BF \subset \text{平面} PAB, \quad CE \not\subset \text{平面} PAB
+\Rightarrow CE // \text{平面} PAB
+$$
+
+(3) $\because MN // \text{平面} PAB$, $CE // \text{平面} PAB$
+
+$$
+\Rightarrow MN \subset \text{平面} CEN
+\Rightarrow \text{平面} PAB \cap \text{平面} CEN = CV
+\Rightarrow CV // \text{平面} CEN
+\Rightarrow CV // \text{平面} PAB
+$$
+
+$$
+\therefore \text{在} AC \text{上找一点} N
+$$
+
+---
+
+18. (本小题满分17分) 设$f(x)=\frac{e^x-e^{-x}}{2}, g(x)=\frac{e^x+e^{-x}}{2}$
+
+(1) 证明：$[f(x)]^2 = g(2x) - [g(x)]^2$
+
+(2) 令$h(x)=\frac{g(x)}{f(x)}$
+
+① 解关于实数$a$的不等式：$h(a-1)+h(2a)<0$
+
+② 若对于任意的$x \in [\frac{1}{2}\ln 3, +\infty)$，不等式$[h(x)]^2 + 2mh(x) - 3m - 3 < 0$恒成立，求实数$m$的取值范围。
+
+---
+
+19. (本小题满分17分) 如图，在直三棱柱$ABC-A_1B_1C_1$中，$D$为$BC$的中点，$AB=AC$，且$AB \perp AC$。
+
+(1) 证明：$AD \perp \text{平面} BCC_1B_1$
+
+(2) 若$CC_1=2$，二面角$C-AC_1-D$的平面角为$\frac{\pi}{3}$
+
+① 求$AC$与平面$ADC_1$所成角的正弦值；
+
+② 点$E$在面$ABB_1A_1$内，且三棱锥$E-ADC_1$的体积为$\frac{4}{3}$，求$E$点轨迹的长度。
+
+证明：(1) $\because AB = AC$, $D$为$BC$中点
+
+$\Rightarrow AD \perp BC$
+
+又 直三棱柱$ABC-A_1B_1C_1$中
+
+面$ABC \perp$ 面$BCC_1B_1$
+
+又 面$ABC \cap$ 面$BCC_1B_1 = BC$
+
+$AD \subset$ 面$ABC$, $AD \perp BC$
+
+$\Rightarrow AD \perp$ 面$BCC_1B_1$
+
+(2) ① 以$A$为原点建系
+
+设$AB=AC=a$
+
+$A(0,0,0), C(a,0,0), B(0,a,0)$
+
+$C_1(a,0,2), D(\frac{a}{2}, \frac{a}{2}, 0)$
+
+设面$ACC_1$、面$AC_1D$的法向量为$\vec{m}, \vec{n}$
+
+$$
+\left\{
+\begin{array}{l}
+\vec{AC_1} \cdot \vec{m} = 0 \\
+\vec{AC} \cdot \vec{m} = 0
+\end{array}
+\right.
+\Rightarrow
+\left\{
+\begin{array}{l}
+\vec{AC_1} \cdot \vec{n} = 0 \\
+\vec{AC} \cdot \vec{n} = 0
+\end{array}
+\right.
+$$
+
+$$
+\vec{AC_1} = (a,0,2), \vec{AC} = (a,0,0)
+$$
+
+$$
+\vec{m} = (0,1,0), \vec{n} = (0,2,-a)
+$$
+
+$$
+\cos \theta = \frac{|\vec{m} \cdot \vec{n}|}{|\vec{m}||\vec{n}|} = \frac{2}{\sqrt{a^2+4}} = \frac{1}{2}
+\Rightarrow a = 2\sqrt{3}
+$$
+
+$$
+\Rightarrow \vec{n} = (0,2,-2\sqrt{3})
+$$
+
+$$
+\sin \theta = \frac{|\vec{AC} \times \vec{n}|}{|\vec{AC}||\vec{n}|} = \frac{4\sqrt{3}}{8\sqrt{3}} = \frac{1}{2}
+$$
+
+② 由①得：$AB=AC=2\sqrt{3}$
+
+$$
+S_{\triangle ADC_1} = \frac{1}{2} \times 2 \times 2\sqrt{3} = 2\sqrt{3}
+$$
+
+又 $V_{E-ADC_1} = \frac{1}{3} S_{\triangle ADC_1} \cdot h = \frac{4}{3}$
+
+$$
+\Rightarrow h = \sqrt{2}
+$$
+
+即点$E$到面$ADC_1$的距离为$\sqrt{2}$
+
+设$E(p,q,r)$，$p \in [0,2\sqrt{3}], q \in [0,2]$
+
+$$
+\overrightarrow{AE} = (p,q,r)
+$$
+
+$$
+d = \frac{|\vec{AE} \cdot \vec{n}|}{|\vec{n}|} = \frac{|2q - 2\sqrt{3}r|}{4} = \frac{p + 2q}{2} = \sqrt{2}
+$$
+
+---
+
+手写部分：
+
+(1) $P(C=\text{2道全对}) = \frac{6}{10} = \frac{3}{5}$
+
+(2) $P(\text{恰一人猜对}) = \frac{1}{5} \times \frac{3}{4} + \frac{2}{5} \times \frac{1}{4} = \frac{5}{20} = \frac{1}{4}$
+
+---
+
+16. (1) $c = a$
+
+(2) $c = 4$, 周长范围：$(4, 4\sqrt{3}]$
+
+(3) $c = 2\sqrt{3}$, 面积范围：$\left[\frac{\sqrt{3}}{2}, \frac{3\sqrt{3}}{2}\right]$
+
+---
+
+17. 证明：
+
+(1) 取$AP$中点$F$，连$EF$
+
+(2) $BC // EF$, $EC // BF$
+
+$\Rightarrow$ 四边形$BCEF$是平行四边形
+
+$\Rightarrow CE // BF$
+
+$\Rightarrow CE // \text{平面} PAB$
+
+(3) 存在点$N$，当$N$为$AD$中点时，$MN // \text{平面} PAB$
+
+---
+
+18. (1) $[f(x)]^2 = \left(\frac{e^x - e^{-x}}{2}\right)^2 = \frac{e^{2x} + e^{-2x} - 2}{4}$
+
+$g(2x) = \frac{e^{2x} + e^{-2x}}{2}$
+
+$[g(x)]^2 = \left(\frac{e^x + e^{-x}}{2}\right)^2 = \frac{e^{2x} + e^{-2x} + 2}{4}$
+
+$\Rightarrow g(2x) - [g(x)]^2 = \frac{e^{2x} + e^{-2x}}{2} - \frac{e^{2x} + e^{-2x} + 2}{4} = \frac{e^{2x} + e^{-2x} - 2}{4} = [f(x)]^2$
+
+(2) $h(x) = \frac{g(x)}{f(x)} = \frac{e^x + e^{-x}}{e^x - e^{-x}} = \coth x$
+
+① $h(a-1) + h(2a) < 0$
+
+$\Rightarrow \coth(a-1) + \coth(2a) < 0$
+
+解得：$a < 0$
+
+② $[h(x)]^2 + 2mh(x) - 3m - 3 < 0$
+
+令$t = h(x)$，$t > 1$（因$x \geq \frac{1}{2}\ln 3$）
+
+$\Rightarrow t^2 + 2mt - 3m - 3 < 0$
+
+恒成立 $\Rightarrow$ 判别式小于0或根在区间外
+
+解得：$m < -1$
+
+---
+
+19. (1) 证明：$AD \perp$ 面$BCC_1B_1$
+
+(2) ① 正弦值：$\frac{1}{2}$
+
+② 轨迹长度：$\sqrt{2}$
+
+---
+
+右下角二维码及文字：
+
+GS 扫描全能王  
+3亿人都在用的扫描App

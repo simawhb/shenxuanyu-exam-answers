@@ -1,0 +1,180 @@
+=== 第 43 页 ===
+
+一、选择题
+
+1. 埃及胡夫金字塔是古代世界建筑奇迹之一，它的形状可视为一个正四棱锥。以该四棱锥的侧棱为边长的正方形面积等于该棱锥底面正三角形面积，则其侧面三角形的高与底面正三角形边长的比为（ C ）
+
+A. $\frac{\sqrt{6}-1}{4}$ B. $\frac{\sqrt{6}-2}{4}$ C. $\frac{\sqrt{3}}{4}$ D. $\frac{\sqrt{6}+1}{4}$
+
+2. 设 $\alpha$、$\beta$ 为两个平面，$m$、$n$ 为两条直线。且 $m \subset \alpha$，$n \subset \beta$，则下列四个命题：
+
+①若 $m \parallel n$，则 $\alpha \parallel \beta$ 或 $\alpha \cap \beta$
+
+②若 $m \perp n$，则 $\alpha \perp \beta$
+
+③若 $\alpha \parallel \beta$，则 $m \parallel n$
+
+④若 $m \perp n$，则 $m \perp \beta$ 或 $n \perp \alpha$
+
+其中所有真命题的编号是（ A ） A. ①② B. ②③ C. ②③④ D. ①③④
+
+3. 圆台的上、下底面面积分别为 $1\pi$ 和 $4\pi$，它的侧面展开所对应的扇环的面积为 $10\pi$，则下列说法中正确的是（ D ）
+
+A. 母线长为 2  
+B. 梯形的高为 $1\pi$  
+C. 高为 $\sqrt{6}$  
+D. 体积为 $2\sqrt{6}\pi$
+
+4. 已知圆锥体 $S-ABC$ 的 4 个顶点都在半径为 $O$ 的球面上，若 $SA \perp$ 平面 $ABC$，$AC \perp BC$，$SA = AC = 1$，$BC = 4$，则球 $O$ 的表面积为（ C ）
+
+A. $17\pi$  
+B. $25\pi$  
+C. $36\pi$  
+D. $38\pi$
+
+5. 在三棱柱 $ABC-A_1B_1C_1$ 中，$AB = 4\sqrt{2}$，$BC = \sqrt{5}$ 为半径的球与侧面 $BCC_1B_1$ 相交于曲线 $l$，则曲线 $l$ 的长度为（ B ）
+
+A. $\frac{\sqrt{2}\pi}{2}$  
+B. $\frac{\sqrt{2}\pi}{2}$  
+C. $\frac{\pi}{2}$  
+D. $\pi$
+
+6. 我国古代数学名著《九章算术》对立体几何有深入的研究。从其中的一些数学用语可知，“幂”指的是一条棱或二条棱在平面上的射影，“方”指的是一条棱在平面上的投影。例如：在直三棱柱 $ABC-A_1B_1C_1$ 中，$AB = 3$，$EF = 6$，若 $\frac{V_1}{V} = \frac{2}{3}$，则 $\frac{h_1}{h} =$ （ D ）
+
+A. 1  
+B. $\frac{1}{2}$  
+C. $\frac{1}{3}$  
+D. $\frac{2}{3}$
+
+二、多选题
+
+7. 如图，在矩形 $ABCD$ 中，$AE = 3\lambda$，$EF = 4$，$P$ 为 $EF$ 中点，$P$ 为 $AC$ 上一点，$AP \perp AB$，$AB \perp AC$，则（ ）
+
+A. 三棱锥 $E-ADD'$ 的体积为 $V_1$，$AB = 3$，$EF = 6$，若 $\frac{V_1}{V} = \frac{2}{3}$，则 $\frac{h_1}{h} =$ （ D ）
+
+B. $P$ 为 $AC$ 上一点，$AP \perp AB$，$AB \perp AC$，则（ ）
+
+C. 若 $m \parallel n$，则 $\alpha \parallel \beta$ 或 $\alpha \cap \beta$
+
+D. 若 $m \perp n$，则 $m \perp \beta$ 或 $n \perp \alpha$
+
+---
+
+### 三、解答题：证明题
+
+9. 如图，棱长为 2 的正方体 $ABCD-A_1B_1C_1D_1$ 中，$E$ 为棱 $DD_1$ 的中点，$F$ 为正方形 $C_1D_1DC$ 内一点，且 $EF \parallel$ 平面 $ABE$，则下列说法正确的有（ ）
+
+A. 动点 $F$ 轨迹的长度为 $\sqrt{2}$
+
+B. 三棱锥 $B_1-D_1EF$ 体积的最大值为 $\frac{1}{3}$
+
+C. $AF$ 与 $AB$ 不可能垂直
+
+D. 三棱锥 $P-ABC$ 外接球的半径为 $\frac{\sqrt{6}}{2}$
+
+---
+
+### 三、解答题：证明题
+
+10. 如图，$O$ 为四面体顶点，$O$ 是圆锥底面的圆心，$OE$ 为底面直径，$AE = \angle D$，$\angle DAC$ 为圆周角内接于正三角形，$P$ 为 $DO$ 上一点，$PO = \frac{\sqrt{6}}{6}o$。
+
+(1) 证明：$PL \perp$ 平面 $PBC$；
+
+(2) 求二面角 $B-PC-O$ 的余弦值。
+
+---
+
+**解：**
+
+(1) 取 $OD$ 中点 $E$，连接 $PE$，$BE$。
+
+因为 $PO = \frac{\sqrt{6}}{6}o$，所以 $OE = \frac{1}{2}OD = \frac{\sqrt{6}}{6}o$，即 $PO = OE$。
+
+又因为 $P$ 在 $OD$ 上，所以 $PE \perp OD$。
+
+又因为 $PB \perp OC$，且 $OC \perp OB$，所以 $PB \perp$ 平面 $BOC$。
+
+因此 $PB \perp BE$。
+
+又因为 $PE \perp OD$，$PB \perp BE$，所以 $PE \perp$ 平面 $PBC$。
+
+故 $PL \perp$ 平面 $PBC$。
+
+(2) 设 $R$ 为 $PC$ 中点，连接 $AR$，$BR$。
+
+因为 $PA = PB$，所以 $AR \perp PC$，$BR \perp PC$。
+
+所以 $\angle ARB$ 为二面角 $B-PC-O$ 的平面角。
+
+设 $OA = OB = R$，则 $AR = BR = \sqrt{R^2 - \left(\frac{R}{2}\right)^2} = \frac{\sqrt{3}}{2}R$。
+
+所以 $\cos \angle ARB = \frac{AR^2 + BR^2 - AB^2}{2 \cdot AR \cdot BR} = \frac{2 \cdot \left(\frac{3}{4}R^2\right) - R^2}{2 \cdot \frac{3}{4}R^2} = \frac{\frac{1}{2}R^2}{\frac{3}{2}R^2} = \frac{1}{3}$。
+
+所以二面角 $B-PC-O$ 的余弦值为 $\boxed{\frac{1}{3}}$。
+
+---
+
+### 解答过程（手写部分）
+
+#### 1. 几何题解析：
+
+已知：
+- $A(0, 2, 0)$
+- $B(2, 0, 0)$
+- $C(0, 0, 2)$
+- $P(-\frac{4\sqrt{3}}{3}, \frac{4\sqrt{3}}{3}, 2)$
+
+向量：
+- $\vec{AP} = (-\frac{4\sqrt{3}}{3}, \frac{4\sqrt{3}}{3}, 2)$
+- $\vec{BP} = (-\frac{4\sqrt{3}}{3} - 2, \frac{4\sqrt{3}}{3}, 2)$
+- $\vec{CP} = (-\frac{4\sqrt{3}}{3}, \frac{4\sqrt{3}}{3} - 2, 2)$
+
+计算：
+- $|\vec{AP}| = \sqrt{\left(-\frac{4\sqrt{3}}{3}\right)^2 + \left(\frac{4\sqrt{3}}{3}\right)^2 + 2^2} = \sqrt{\frac{16 \cdot 3}{9} + \frac{16 \cdot 3}{9} + 4} = \sqrt{\frac{96}{9} + 4} = \sqrt{\frac{96 + 36}{9}} = \sqrt{\frac{132}{9}} = \frac{2\sqrt{33}}{3}$
+
+同理可得其他长度。
+
+---
+
+#### 2. 立体几何题：
+
+设 $P$ 为 $AC$ 上一点，$AP \perp AB$，$AB \perp AC$，则：
+
+- $AP = \sqrt{AO^2 + OP^2} = \sqrt{AO^2 + \left(\frac{1}{2}AC\right)^2}$
+- $AP = \sqrt{AO^2 + \left(\frac{1}{2}AC\right)^2}$
+
+由勾股定理得：
+
+$$
+AP^2 = AO^2 + OP^2 = \left(\frac{1}{2}AC\right)^2
+$$
+
+所以 $AP = \frac{1}{2}AC$。
+
+---
+
+#### 3. 三棱锥体积：
+
+三棱锥 $P-ABC$ 外接球的半径为 $\frac{\sqrt{6}}{2}$。
+
+---
+
+#### 4. 向量法求角：
+
+设 $\vec{a} = (x_1, y_1, z_1)$，$\vec{b} = (x_2, y_2, z_2)$，则夹角公式为：
+
+$$
+\cos \theta = \frac{\vec{a} \cdot \vec{b}}{|\vec{a}||\vec{b}|}
+$$
+
+---
+
+#### 5. 扫描全能王水印
+
+右下角有“扫描全能王”水印，以及二维码和文字：“3亿人都在用的扫描App”。
+
+---
+
+### 总结
+
+本页内容为立体几何期末复习资料，包含选择题、多选题、解答题，涉及空间向量、几何体体积、外接球半径、二面角等知识点。题目难度适中，适合高中阶段立体几何复习使用。

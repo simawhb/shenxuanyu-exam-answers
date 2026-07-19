@@ -1,0 +1,92 @@
+=== 第 109 页 ===
+
+18. 常温下, pH 均为 2、体积均为 $V_{0}$ 的 HA、HB、HC 溶液, 分别加水稀释至体积为 $V$, 溶液 pH 随 $\lg \frac{V}{V_{0}}$ 的变化关系如图所示。下列叙述错误的是
+
+A. 溶液的导电能力: a 点 > b 点 = c 点  
+B. HC 的电离度: a 点 < b 点  
+C. 当 $\lg \frac{V}{V_{0}}=4$ 时, 三种溶液同时升高温度, $\frac{c(A^{-})}{c(C^{-})}$ 增大  
+D. 反应 HB + NaCl = NaB + HC 可以发生  
+
+19. 常温下, $0.1\mathrm{mol}\cdot\mathrm{L}^{-1}$ 盐酸分别滴入 $20\mathrm{mL}\ 0.1\mathrm{mol}\cdot\mathrm{L}^{-1}$ BOH 溶液和 $20\mathrm{mL}\ 0.1\mathrm{mol}\cdot\mathrm{L}^{-1}$ NaOH 溶液中, 测得溶液的 $\mathrm{pOH}[\mathrm{pOH}=-\lg c(\mathrm{OH}^{-})]$ 随滴入盐酸体积变化的图像如图所示。下列说法不正确的是
+
+A. 常温下, BOH 的电离常数 $K_{b}$ 约为 $1.0\times10^{-11}$  
+B. 水的电离程度: d > c > a > b  
+C. c 点: $c(B^{+}) - c(\mathrm{BOH}) = c(H^{+}) - c(\mathrm{OH}^{-})$  
+D. b、d 点溶液混合后为酸性  
+
+20. 一定条件下, CO₂ 加氢合成 CH₃OH 涉及的主要反应如下:
+
+反应Ⅰ: $\mathrm{CO}_{2}(g)+3\mathrm{H}_{2}(g)=\mathrm{CH}_{3}\mathrm{OH}(g)+\mathrm{H}_{2}\mathrm{O}(g)\quad \Delta H=-49\mathrm{kJ}\cdot\mathrm{mol}^{-1}\ K_{1}$  
+反应Ⅱ: $\mathrm{CO}_{2}(g)+\mathrm{H}_{2}(g)=\mathrm{CO}(g)+\mathrm{H}_{2}\mathrm{O}(g)\quad \Delta H=+41\mathrm{kJ}\cdot\mathrm{mol}^{-1}\ K_{2}$
+
+在 $2.0\mathrm{L}$ 恒容密闭容器中通入 $1\mathrm{mol}\ \mathrm{CO}_{2}(g)$、$3\mathrm{mol}\ \mathrm{H}_{2}(g)$ 的混合反应物, 发生上述反应, 两种含碳产物的选择性[CO 的选择性 = $\frac{n(\mathrm{CO})}{\text{所有含碳产物的物质的量}}\times100\%$]及 CO₂ 的平衡转化率随温度的变化如图所示。
+
+下列说法正确的是
+
+A. 对于反应 I, 如果增大容器体积, 正反应速率减小, 逆反应速率增大  
+B. 温度为 $250^\circ\mathrm{C}$ 时, $K_{2}=6.76K_{1}$  
+C. 温度为 $300^\circ\mathrm{C}$ 时, 平衡体系中 $n(\mathrm{H}_{2}\mathrm{O})=0.3\mathrm{mol}$  
+D. 曲线丙随温度升高, 先减小后增大的原因是在 $150\sim250^\circ\mathrm{C}$ 之间, 以反应Ⅱ为主; 在 $250\sim400^\circ\mathrm{C}$ 之间, 以反应Ⅰ为主  
+
+二、非选择题
+
+21. 现有下列物质:  
+①纯 H₂SO₄、②KHSO₄ 固体、③盐酸、④氢氧化铁胶体、⑤冰醋酸、⑥熔融 MgCl₂、⑦石墨、⑧蔗糖溶液、⑨Ba(OH)₂ 固体、⑩氨水。
+
+(1) 上述状态下可导电的物质是 ③⑥⑦⑨⑩ (填序号, 下同), 属于电解质的是 ①②④⑤⑨  
+(2) $0.1\mathrm{mol/L}$ 的 ①②⑤⑨溶液中水电离出的氢离子浓度由大到小关系: ⑤>⑨>②>①  
+(3) 常温下, 将同体积 pH=10 的 ⑨的溶液, 分别用浓的盐酸中和, 消耗的盐酸的量: ⑨<⑩  
+(4) 体积为 $V_{a}$、pH=10 的 ⑨溶液, 与体积为 $V_{b}$、pH=3 的盐酸溶液混合后, pH 等于 5, 则 $V_{a}:V_{b}=$
+
+$$
+\begin{aligned}
+& \log \left(\frac{V_{a}}{V_{b}}\right) = \log V_{a} - \log V_{b} = \log \left(\frac{10^{-10} \times V_{a}}{10^{-3} \times V_{b}}\right) = \log \left(\frac{V_{a}}{V_{b}} \times 10^{-7}\right) \\
+& = \log \left(\frac{V_{a}}{V_{b}}\right) - 7 = -5 \Rightarrow \log \left(\frac{V_{a}}{V_{b}}\right) = 2 \Rightarrow \frac{V_{a}}{V_{b}} = 100
+\end{aligned}
+$$
+
+则 $V_{a}:V_{b}=$ 9:1
+
+II. 查阅资料可知, 常温下, 部分弱电解质的电离常数如表:
+
+| 弱电解质 | $\mathrm{NH}_{3}\cdot\mathrm{H}_{2}\mathrm{O}$ | $\mathrm{HClO}$ | $\mathrm{H}_{2}\mathrm{CO}_{3}$ | $\mathrm{H}_{2}\mathrm{SO}_{3}$ | $\mathrm{H}_{2}\mathrm{S}$ |
+|----------|--------------------------------------------|-----------------|-------------------------------|-------------------------------|---------------------------|
+| 电离常数 | $K_{b}=1.8\times10^{-5}$                  | $K_{a}=4.0\times10^{-8}$ | $K_{a1}=4.3\times10^{-7}$   | $K_{a1}=1.5\times10^{-2}$   | $K_{a1}=1.1\times10^{-7}$ |
+|          |                                            |                 | $K_{a2}=4.7\times10^{-11}$  | $K_{a2}=6.0\times10^{-8}$   | $K_{a2}=1.3\times10^{-13}$ |
+
+(5) $\mathrm{NH}_{3}$ 是二元弱碱, 在水中的电离与 $\mathrm{NH}_{3}$ 相似, 写出 $\mathrm{NH}_{3}\cdot\mathrm{H}_{2}\mathrm{O}$ 的第一步电离方程式: $\mathrm{NH}_{3}\cdot\mathrm{H}_{2}\mathrm{O} \rightleftharpoons \mathrm{NH}_{4}^{+} + \mathrm{OH}^{-}$  
+(6) $\mathrm{ClO}^{-}, \mathrm{HCO}_{3}^{-}, \mathrm{SO}_{3}^{2-}, \mathrm{S}^{2-}$ 结合 $\mathrm{H}^{+}$ 的能力由强到弱的顺序为: $\mathrm{S}^{2-} > \mathrm{SO}_{3}^{2-} > \mathrm{CO}_{3}^{2-} > \mathrm{ClO}^{-}$  
+(7) 若某水的浓度为 $2.0\mathrm{mol/L}$ 溶液中的 $c(\mathrm{OH}^{-}) = 6\times10^{-5}\mathrm{mol/L}$, 将 $\mathrm{SO}_{2}$ 通入该溶液中, 当 $c(\mathrm{H}^{+})$ 为 $10^{-4}\mathrm{mol/L}$ 时, 溶液中的 $\frac{c(\mathrm{SO}_{3}^{2-})}{c(\mathrm{HSO}_{3}^{-})} = 0.6$
+
+22. $(\mathrm{NH}_{4})_{x}\mathrm{Ce}(\mathrm{NO}_{3})_{y}$ (硝酸铈铵) 为橙红色结晶性粉末, 易溶于水和乙醇, 几乎不溶于浓硝酸, 可用作分析试剂。某小组在实验室模拟制备硝酸铈铵并测定其纯度。
+
+(1) 由 $\mathrm{NH}_{4}\mathrm{HCO}_{3}$ 溶液与 $\mathrm{CeCl}_{3}$ 反应制备 $\mathrm{Ce}(\mathrm{CO}_{3})_{3}$, 装置如图 1 所示:
+
+① 装置 C 中盛放浓氨水的实验仪器名称为 恒压滴液漏斗  
+② 实验时, "a"、"b"、"c"三个烧瓶的打开顺序为 c、a、b  
+③ 向 $\mathrm{NH}_{4}\mathrm{HCO}_{3}$ 溶液中逐滴加入 $\mathrm{CeCl}_{3}$ 溶液, 可得 $\mathrm{Ce}(\mathrm{CO}_{3})_{3}$ 固体, 反应的离子方程式为:
+$$
+\mathrm{Ce}^{3+} + 3\mathrm{HCO}_{3}^{-} = \mathrm{Ce}(\mathrm{CO}_{3})_{3}\downarrow + 3\mathrm{H}^{+} + 3\mathrm{CO}_{2}\uparrow
+$$
+④ 该实验装置存在的一处缺陷为 没有尾气处理装置
+
+(2) 由 $\mathrm{Ce}(\mathrm{CO}_{3})_{3}$ 制 $(\mathrm{NH}_{4})_{x}\mathrm{Ce}(\mathrm{NO}_{3})_{y}$, 流程如图 2 所示:
+
+$$
+\mathrm{Ce}(\mathrm{CO}_{3})_{3} \xrightarrow{\text{溶解}} \xrightarrow{\text{硝酸}} \xrightarrow{\text{双氧水, 氨水}} \xrightarrow{\text{氧化沉淀}} \mathrm{Ce}(\mathrm{OH})_{4} \xrightarrow{\text{加热变化}} \xrightarrow{\text{硝酸铵}} \xrightarrow{\text{转化}} \xrightarrow{\text{过滤}} \xrightarrow{\text{洗涤}} \xrightarrow{\text{干燥}} \text{产品}
+$$
+
+① “氧化沉淀”时, 加热的温度不宜过高, 原因是 高温会使氧化剂 H₂O₂ 分解  
+② 洗涤产品的试剂是 硝酸铵溶液  
+
+(3) 测定产品纯度
+
+① 准确称取 $a\ \mathrm{g}$ 硝酸铈铵样品, 加水溶解, 配成 $100\ \mathrm{mL}$ 溶液。量取 $20.00\ \mathrm{mL}$ 溶液, 移入 $250\ \mathrm{mL}$ 锥形瓶中, 加入适量硫酸和磷酸, 再加入 $2$ 滴邻二氮菲指示剂, 用 $c\ \mathrm{mol}\cdot\mathrm{L}^{-1}$ 硫酸亚铁铵标准溶液 $V\ \mathrm{mL}$ 标准溶液滴定至终点(滴定过程中 $\mathrm{Ce}^{4+}$ 被 $\mathrm{Fe}^{2+}$ 还原为 $\mathrm{Ce}^{3+}$, 无其它反应), 消耗标准溶液 $V\ \mathrm{mL}$, 若 $(\mathrm{NH}_{4})_{x}\mathrm{Ce}(\mathrm{NO}_{3})_{y}$ 的摩尔质量为 $M\ \mathrm{g}\cdot\mathrm{mol}^{-1}$, 则产品中 $(\mathrm{NH}_{4})_{x}\mathrm{Ce}(\mathrm{NO}_{3})_{y}$ 的质量分数为 $\frac{M\cdot c\cdot V}{2.5M}$ (写最简表达式)。
+
+② 下列操作可能会使测定结果偏高的是 A、B (填标号)。  
+A. 滴定前锥形瓶未干燥  
+B. 滴定管未用标准溶液润洗  
+C. 滴定终点读数时俯视  
+D. 滴定前滴定管尖嘴部分有气泡, 滴定后气泡消失  
+
+试券第 6 页, 共 8 页

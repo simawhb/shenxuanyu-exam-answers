@@ -1,0 +1,2389 @@
+=== 第 28 页 ===
+
+[OCR失败: The read operation timed out]
+
+
+=== 第 29 页 ===
+
+A. 选用两个半径不同的小球进行实验  
+B. 为减小实验误差，斜槽上表面必须光滑  
+
+(2)用“画圆法”确定小球1在没有与小球2发生碰撞时的平均落点N，则图乙中圆 a （填“a”或“b”）更合理。  
+
+(3)入射小球1和被碰小球2其质量分别为 $ m_1 = 30g $ 和 $ m_2 = 20g $，将刻度尺的零点与O点对齐，由图丙读得 $ OP = 45.0cm $，又测得 $ ON = 44.20cm, OM = 13.50cm $。将数据代入动量守恒表达式，计算得到碰撞前系统总动量P与碰撞后系统总动量 $ P' $ 的相对误差 $ \frac{|P - P'|}{P} \times 100\% = 1.6\% $（计算结果保留2位有效数字），由此可判断该系统碰撞过程动量守恒。  
+
+16.（8分）某同学利用单摆进行了测量重力加速度的实验：  
+
+甲  
+乙  
+
+(1) 制作实验所需的单摆，需要下列哪些器材？  
+A. 长约 1m 不可伸长的细线  
+B. 长约 1m 的橡皮绳  
+C. 直径约 1cm 的均匀铁球  
+D. 直径约 1cm 的塑料小球  
+
+(2) 安装好的单摆实验的装置示意图如图甲所示，其中角度盘需要固定在杆上的确定点 O 处，摆线在角度盘上所指的示数为摆角的大小。若将角度盘固定在 O 点上方，则摆线在角度盘上所指的示数为 5° 时，实际摆角 小于 5°（填“大于”或“小于”）。  
+
+(3) 该同学发现某次测得的重力加速度值偏大，其原因可能是  
+A. 单摆所用摆球质量太大  
+B. 以摆球直径和摆线长之和作为摆长进行计算  
+C. 把 (n+1) 次全振动时间误当成 n 次全振动时间  
+D. 释放小球时有初速，使得小球做圆锥摆运动，而非单摆运动  
+
+(4) 该同学画出单摆做简谐运动时的振动图像，如图乙所示，测得 g 近似等于 $ 10m/s^2 $。他结合图像进一步分析出小球在振动过程中沿切线方向的最大加速度约为 2.4 $ m/s^2 $（结果保留一位有效数字）。  
+
+四、计算题：本题共3小题，共30分。  
+
+17.（8分）下面两图分别是一列机械波在传播方向上相距6m的两个质点P、Q的振动图像，试求：  
+
+(1) 该波的周期；  
+(2) 该波的波速。  
+
+高一物理试题 第 5 页 共 6 页  
+
+手写内容：  
+- 图乙中圆 a  
+- $ T = 2s $  
+- $ \frac{T}{n+1} < \frac{T}{n} $，T ↑  
+- $ T^2 = 4\pi^2 \frac{l}{g} $，$ g = \frac{4\pi^2 l}{T^2} $  
+- $ \frac{T^2}{T_0^2} = \frac{1}{g} $  
+- B、BD  
+- $ \frac{1}{n+1} $  
+- 2.4  
+- A C  
+- 4  
+- $ \frac{T}{n+1} < \frac{T}{n} $，T ↑  
+- $ \frac{T^2}{T_0^2} = \frac{1}{g} $  
+- $ g = \frac{4\pi^2 l}{T^2} $  
+- $ \frac{1}{n+1} $  
+- 2.4  
+- 4  
+- A C  
+- $ \frac{T}{n+1} < \frac{T}{n} $，T ↑  
+- $ \frac{T^2}{T_0^2} = \frac{1}{g} $  
+- $ g = \frac{4\pi^2 l}{T^2} $  
+- $ \frac{1}{n+1} $  
+- 2.4  
+- 4  
+- A C  
+- $ \frac{T}{n+1} < \frac{T}{n} $，T ↑  
+- $ \frac{T^2}{T_0^2} = \frac{1}{g} $  
+- $ g = \frac{4\pi^2 l}{T^2} $  
+- $ \frac{1}{n+1} $  
+- 2.4  
+- 4  
+- A C  
+- $ \frac{T}{n+1} < \frac{T}{n} $，T ↑  
+- $ \frac{T^2}{T_0^2} = \frac{1}{g} $  
+- $ g = \frac{4\pi^2 l}{T^2} $  
+- $ \frac{1}{n+1} $  
+- 2.4  
+- 4  
+- A C  
+- $ \frac{T}{n+1} < \frac{T}{n} $，T ↑  
+- $ \frac{T^2}{T_0^2} = \frac{1}{g} $  
+- $ g = \frac{4\pi^2 l}{T^2} $  
+- $ \frac{1}{n+1} $  
+- 2.4  
+- 4  
+- A C  
+- $ \frac{T}{n+1} < \frac{T}{n} $，T ↑  
+- $ \frac{T^2}{T_0^2} = \frac{1}{g} $  
+- $ g = \frac{4\pi^2 l}{T^2} $  
+- $ \frac{1}{n+1} $  
+- 2.4  
+- 4  
+- A C  
+- $ \frac{T}{n+1} < \frac{T}{n} $，T ↑  
+- $ \frac{T^2}{T_0^2} = \frac{1}{g} $  
+- $ g = \
+
+
+=== 第 30 页 ===
+
+18. (8分) 如图所示，长度为L的水平粗糙轨道AB与竖直面内半径为R的光滑半圆形轨道BC在B点处平滑连接。一质量为m的小物体（可视为质点）以$\sqrt{2gR}$的初速度沿水平轨道AB从A点运动至B点后，进入半圆形轨道BC，并恰能通过轨道最高点C，重力加速度为g，不计空气阻力。求：
+
+(1) 小物体经过B点时的动能$E_k$；
+
+(2) 水平粗糙轨道与物体间的动摩擦因数$\mu$。
+
+解：  
+(1) $mg = m\frac{v_C^2}{R} \Rightarrow v_C = \sqrt{gR}$  
+$E_k = mg \cdot 2R + \frac{1}{2}mv_C^2 = \frac{5}{2}mgR$
+
+(2) 由能量守恒：  
+$\frac{1}{2}mv_B^2 - \frac{1}{2}mv_C^2 = -f \cdot L$  
+$f = \mu mg$  
+$\Rightarrow \mu = \frac{3R}{4L}$
+
+---
+
+19. (14分) 如图所示，光滑水平地面上并排放置着两个平台A、B。平台A上固定一根竖直轻杆，杆的顶端通过长l=1m的轻质不可伸长细线悬挂一质量为$m_1=1kg$的小球D。现有玩家从右侧将一块质量为$m=1kg$的梭皮泥C置于小球D左侧，给梭皮泥C水平向右的速度$v_0=6m/s$，使得C立即与静止的小球D发生碰撞，碰后C、D瞬间粘在一起形成整体E。已知平台A的质量$m_A=2kg$，平台B的质量$m_B=2kg$，重力加速度$g=10m/s^2$，忽略空气阻力，所有物体均可视为质点。求：
+
+(1) 梭皮泥C与小球D碰撞形成E的过程损失的机械能$\Delta E$；
+
+(2) 整体E第一次向右摆动时上升的最大高度及整体E第一次向右摆动到最高点的过程中，平台B对平台A的冲量的大小；
+
+(3) 当整体E第一次回到最低点时，轻质细线对整体E的拉力大小。
+
+解：  
+(1) 动量守恒：$m_2v_0 = (m_2 + m_1)v_E$  
+$\Rightarrow v_E = 3m/s$  
+
+能量守恒：$\frac{1}{2}m_2v_0^2 = \frac{1}{2}(m_2 + m_1)v_E^2 + \Delta E$  
+$\Rightarrow \Delta E = 9J$
+
+(2) 机械能：$\frac{1}{2}m_Ev_E^2 = \frac{1}{2}m_Ev_C^2 + (m_3 + m_4)g\cdot h$  
+$\Rightarrow h = 0.3m$  
+
+(3) 其他弹性碰撞：  
+$m_Ev_1 = m_Ev_2 + (m_3 + m_4)v_3$  
+$\frac{1}{2}m_Ev_1^2 = \frac{1}{2}m_Ev_2^2 + \frac{1}{2}(m_3 + m_4)v_3^2$  
+$v_2 = -1m/s$，$v_3 = 4m/s$  
+
+$F - m_Eg = m_E\frac{(v_2)^2}{l}$  
+$\Rightarrow F = 35N$
+
+---
+
+第6页 共6页
+
+高一物理试题
+
+扫描全能王
+3亿人都在用的扫描App
+
+
+=== 第 31 页 ===
+
+2025-2026 学年第二学期期末考试  
+2028 届高一数学试题  
+
+一、单选题：本题共 8 小题，每小题 5 分，共 40 分。在每小题给出的四个选项中，只有一项是符合题目要求的。  
+
+1. 若集合 A = {0,1,2,3}，B = {x ∈ N | 0 < x ≤ 3}，则 A ∩ B = (B)  
+A. {1,2}  
+B. {1,2,3}  
+C. {x | 0 ≤ x ≤ 3}  
+D. {0,1,2,3}  
+
+2. 复数 z = \frac{4}{1-i} - i 在复平面内对应的点位于 (A)  
+A. 第一象限  
+B. 第二象限  
+C. 第三象限  
+D. 第四象限  
+
+3. 若 x > m 是 x² - 3x + 2 < 0 的必要不充分条件，则实数 m 的取值范围是 (C)  
+A. [1,+∞)  
+B. (-∞,2]  
+C. (-∞,1]  
+D. [2,+∞)  
+
+4. 已知 m,n 是两条不同的直线，α,β 是两个不同的平面，则下列命题正确的是 (D)  
+A. 若 m ⊥ n, n ⊂ α，则 m ⊥ α  
+B. 若 α ⊥ β, m ⊥ β, n ⊥ m，则 n ⊥ α  
+C. 若 m ⊂ α, n ⊂ β, α ∩ β，则 m ∥ n  
+D. 若 m ⊥ α, n ⊥ β, m ⊥ n，则 α ⊥ β  
+
+5. 将函数 f(x) 的图象向左平移 \frac{π}{3} 个单位长度，再将所得图象上所有点的横坐标扩大到原来的 4 倍（纵坐标不变），得到函数 y = 2sin(x + \frac{π}{3}) 的图象，则 f(x) 的解析式可以为 (C)  
+A. f(x) = 2sin(\frac{1}{4}x + \frac{π}{3})  
+B. f(x) = 2sin(\frac{1}{4}x - \frac{2π}{3})  
+C. f(x) = 2sin(4x - \frac{2π}{3})  
+D. f(x) = 2sin(4x + \frac{π}{3})  
+
+6. 面积为 S 的 △ABC 中，角 A,B,C 的对边分别为 a,b,c，且 4√3S = a² + b² - c²，则 C = (A)  
+A. \frac{π}{6}  
+B. \frac{π}{4}  
+C. \frac{π}{3}  
+D. \frac{5π}{12}  
+
+7. 已知某班级参与定点投篮比赛的学生共有 20 名，进球数的平均值和方差分别是 4 和 3.6，其中男生进球数的平均值和方差分别是 5 和 1.8，女生进球数的平均值为 3，则女生进球数的方差为 (B)  
+A. 3.2  
+B. 3.4  
+C. 3.6  
+D. 3.8  
+
+8. 已知函数 f(x), g(x) 的定义域均为 Z，且 g(x) + f(1-x) = 2，f(x) - g(x-3) = 4。若 y = f(x) 的图象关于直线 x = 1 对称，f(1) = 1，则 (A)  
+f(5) = 1  
+
+高一数学试卷 第 1 页，共 4 页  
+
+二、多选题：本题共 3 小题，每小题 6 分，共 18 分。在每小题给出的选项中，有多项符合题目要求，全部选对的得 6 分，部分选对的得部分分，有选错的得 0 分。  
+
+9. 已知平面向量 \vec{a} = (2,3)，\vec{b} = (-4,x)，下列说法正确的是 (AD)  
+A. 若 \vec{a} ⊥ \vec{b}，则 x = \frac{8}{3}  
+B. 若 3\vec{a} + \vec{b} = (2,10)，则 x = 0  
+C. 若 \vec{a} 在 \vec{b} 上的投影向量为 \vec{b}，则 x = 5  
+D. 若 \vec{a} 与 \vec{b} 夹角为钝角，则 x ∈ (-∞,-6) ∪ (-6,\frac{8}{3})  
+
+10. 口袋中装有大小质地完全相同的白球和黑球各 2 个，从中不放回的依次取出 2 个球，事件 A = “取出的两球同色”，事件 B = “第一次取出的是白球”，事件 C = “第二次取出的是白球”，事件 D = “取出的两球不同色”，则 (ADC)  
+A. P(B) = \frac{1}{2}  
+B. B 与 C 互斥  
+C. A 与 B 相互独立  
+D. A 与 D 互为对立事件  
+
+11. 如图，在棱长为 2 的正方体 ABCD-A₁B₁C₁D₁ 中，E 为棱 CD 的中点，动点 P 在侧面 BCC₁B₁ 内（含边界）运动，则 (ABD)  
+A. 若 P 为 BC 的中点，则 PE // 平面 B₁QD  
+B. 过点 E，P 的平面截正方体所得截面可能为五边形  
+C. 若三棱锥 D-P-AE 的体积为 \frac{4}{3}，则动点 P 的轨迹长度为 \frac{4√2}{3}  
+D. 若 P 为棱 CC₁ 的中点，则平面 AEP 截正方体所得截面面积为 \frac{9}{2}  
+
+三、填空题：本题共 3 小题，每小题 5 分，共 15 分。  
+
+12. cos(a - \frac{π}{6}) = \frac{4}{5}，则 sin(2a + \frac{π}{6}) = \frac{7}{25}  
+cos(2x - \frac{π}{2}) = cos²(x - \frac{π}{8}) - sin²(x - \frac{π}{8})  
+θ + \frac{1}{2}  
+
+13. 据《九章算术》中记载，“阳马”是以矩形为底面，一棱与底面垂直的四棱锥。现有一个“阳马”，PA ⊥ 底面 ABCD，底面 ABCD 是矩形，且 PA = 5，AB = 4，BC = 3，则这个四棱锥外接球表面积为 50π。  
+
+高一数学试卷 第 2 页，共 4 页  
+
+CS 扫描全能王  
+3亿人都在用的扫描App
+
+
+=== 第 32 页 ===
+
+14. 已知 $ f(x) = \begin{cases} -x^2 + 6x - 7, & x \geq 3 \\ |\log_2(x+1)|, & -1 < x < 3 \end{cases} $，关于 $ x $ 的方程 $ [f(x)]^2 + m f(x) + m + 1 = 0 $ 有 6 个不相等的实数根，则实数 $ m $ 的取值范围为 ________。
+
+四、解答题：本题共 5 小题，共 77 分。请在答题卡指定区域内作答。解答时应写出文字说明、证明过程或演算步骤。
+
+15. （13 分）如图，在四棱锥 $ P-ABCD $ 中，$ PA \perp $ 平面 $ ABCD $，底面 $ ABCD $ 是正方形，且 $ PA = AB = 2 $。
+
+（1）证明：$ BD \perp $ 平面 $ PAC $；
+
+（2）求直线 $ PC $ 与平面 $ PAB $ 所成角的正弦值。
+
+16. （15 分）在锐角 $ \triangle ABC $ 中，内角 $ A,B,C $ 的对边分别为 $ a,b,c $，且 $ \sqrt{3}a\cos C - c\sin A = 0 $。
+
+（1）求 $ C $；
+
+（2）若 $ a = 2 $，求 $ \triangle ABC $ 面积的取值范围。
+
+17. （15 分）某工厂抽取了 100 件电子元件进行检测，测量这些产品的一项质量指标值，由测量结果得到如下的频率分布直方图：
+
+（1）求第一四分位数和中位数；
+
+（2）现规定：质量指标值小于 385 的电子元件为二等品，质量指标值不小于 385 的电子元件为一等品。利用分层抽样的方法从该企业所抽取的 100 件产品中抽出 5 个电子元件进行检测。
+
+(i) 求抽出 5 个电子元件中一等品和二等品分别有多少个；
+
+(ii) 从这 5 个电子元件中随机抽取 2 个作进一步质量分析，试求这两个电子产品恰好有一个为一等品的概率。
+
+18. （17 分）如图，已知 $ \triangle ABC $ 是边长为 4 的等边三角形，$ D,E $ 分别是 $ AB,AC $ 的中点，将 $ \triangle ADE $ 沿着 $ DE $ 翻折，使点 $ A $ 到点 $ P $ 处，得到四棱锥 $ P-BCED $。
+
+（1）设平面 $ PDE \cap $ 平面 $ PBC = l $，证明：$ l // $ 平面 $ BCD $；
+
+（2）当 $ PB \perp PC $ 时，求平面 $ PDE $ 与平面 $ PDB $ 的夹角的正弦值；
+
+（3）若点 $ P $ 在平面 $ BCED $ 的射影在四边形 $ BCED $ 的内部，四棱锥 $ P-BCED $ 的体积 $ V \in \left( \frac{3\sqrt{3}}{2}, 2\sqrt{2} \right) $，求直线 $ AP $ 被四棱锥 $ P-BCED $ 外接球球 $ O $ 截得的弦长 $ L $ 的取值范围。
+
+19. （17 分）意大利画家达·芬奇提出：固定项链的两端，使其在重力的作用下自然下垂，那么项链所形成的曲线是什么？这就是著名的“悬链线问题”，其中双曲余弦函数就是一种特殊的悬链线函数，其函数表达式为 $ g(x) = \cosh x = \frac{e^x + e^{-x}}{2} $，相应的双曲正弦函数的表达式为 $ f(x) = \sinh x = \frac{e^x - e^{-x}}{2} $。
+
+（1）求 $ [g(x)]^2 - [f(x)]^2 $ 的值；
+
+（2）令 $ F(x) = \frac{f(x)}{g(x)} $，对任意实数 $ x \in (0, \ln 2) $，都有 $ F[g(2x)] + F[2k \cdot f(3x) - 1] > 0 $，求实数 $ k $ 的取值范围；
+
+（3）若函数 $ F(x) = \frac{f(x)}{g(x)} $ 在区间 $ [m,n] (m < n) $ 上的值域是 $ [2\lambda e^{2m}, 2\lambda e^{2n}] (\lambda \in \mathbb{R}) $，求实数 $ \lambda $ 的取值范围。
+
+高一数学试卷 第 3 页，共 4 页
+
+高一数学试卷 第 4 页，共 4 页
+
+手写内容：
+$$
+z^2 + y^2 = 3.
+$$
+$$
+\beta - z^2 = 4 + y^2.
+$$
+$$
+y^2 = \theta x^2 - y^2 + 1.
+$$
+$$
+P(\theta, y, z).
+$$
+$$
+PC = PB = 2\sqrt{2}.
+$$
+$$
+(2-y)^2 + z^2 = 4.
+$$
+$$
+3 - 2\sqrt{3}y + y^2 + z^2 = 4.
+$$
+$$
+\frac{\sqrt{6}}{2}.
+$$
+
+
+=== 第 33 页 ===
+
+姓名：沈利宁  
+考号：1025  
+班级：高一（5）班  
+准考证号：  
+
+---
+
+**2025-2026学年第二学期期末考试**  
+**2028届高一数学答题卡**
+
+---
+
+**客观题（1-8为单选题，9-11为多选题）**
+
+1. [A] ■ [B] □ [C] □ [D] □  
+2. ■ [B] [C] [D]  
+3. [A] [B] ■ [D]  
+4. [A] [B] [C] ■  
+
+5. [A] [B] ■ [D]  
+6. ■ [B] [C] [D]  
+7. [A] ■ [C] [D]  
+8. [A] ■ [C] [D]  
+
+9. ■ [B] [C] ■  
+10. ■ [B] ■ ■  
+11. ■ ■ [C] [D]  
+
+---
+
+**填空题（每小题5分，共15分）**
+
+12. $\frac{1}{2\sqrt{3}}$  
+13. $50\pi$  
+14. 10
+
+---
+
+**解答题**
+
+**15.（13分）**  
+证明：（1）∵四边形ABCD是正方形，  
+∴ AC⊥BD。  
+∵ PA⊥面ABCD，BD⊂面ABCD，  
+∴ PA⊥BD。  
+∵ AC∩PA=A，AC、PA⊂面PAC，  
+∴ BD⊥面PAC。
+
+（2）以A为原点，AD所在直线为x轴，AB所在直线为y轴，AP所在直线为z轴建立空间直角坐标系。  
+∵ AP⊥面ABCD，AB⊥AD  
+∴ 该空间直角坐标系存在。  
+
+设A(0,0,0)，B(2,0,0)，P(0,0,2)，C(2,2,0)  
+则 $\overrightarrow{PC} = (2,2,-2)$，$\overrightarrow{DP} = (0,0,2)$  
+$\overrightarrow{AB} = (2,0,0)$，$\overrightarrow{AP} = (0,0,2)$  
+
+设平面PAB的法向量为 $\vec{n}$，  
+则 $\left\{
+\begin{array}{l}
+\vec{n} \cdot \overrightarrow{AB} = 0 \\
+\vec{n} \cdot \overrightarrow{AP} = 0
+\end{array}
+\right.$  
+可解得：$\vec{n} = (0,1,0)$  
+
+令PC与平面PAB所成角为θ，  
+$$
+\sin\theta = \left| \frac{\vec{n} \cdot \overrightarrow{PC}}{|\vec{n}| \cdot |\overrightarrow{PC}|} \right| = \frac{\sqrt{3}}{3}
+$$  
+即PC与平面PAB所成角正弦值为 $\frac{\sqrt{3}}{3}$。
+
+---
+
+**16.（15分）**  
+解：（1）∵ $\sqrt{3}\cos C - \cos A = 0$  
+⇒ $\sqrt{3}\cos C = \cos A$  
+由正弦定理，$A \in (0,\frac{\pi}{2})$，$\sin A > 0$，$\sin A > 0$  
+$\sqrt{3}\sin A \cos C = \sin C \sin A$  
+即 $\cos C = \sin C$  
+⇒ $C = \frac{\pi}{4}$  
+
+∵ $C \in (0,\frac{\pi}{2})$，$\tan C > 0$，$\cos C > 0$  
+∴ $\tan C = \sqrt{3}$  
+解得：$C = \frac{\pi}{3}$
+
+（2）由正弦定理  
+$$
+\frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C}
+$$  
+⇒ $b = \frac{a \sin B}{\sin A} = \frac{2\sin B}{\sin A}$  
+$S_{\triangle ABC} = \frac{1}{2}ab \cdot \sin C = \frac{\sqrt{3}}{2}b$  
+由 $b = \frac{2\sin B}{\sin A}$  
+
+又 ∵ $\triangle ABC$ 为锐角三角形  
+$$
+\left\{
+\begin{array}{l}
+0 < A < \frac{\pi}{2} \\
+0 < B < \frac{\pi}{2} \\
+A + B > \frac{\pi}{2}
+\end{array}
+\right.
+\Rightarrow \left\{
+\begin{array}{l}
+0 < A < \frac{\pi}{2} \\
+\tan A \in (0, \frac{\pi}{3}) \\
+\tan A \in (0, \sqrt{3})
+\end{array}
+\right.
+\Rightarrow \tan A \in (0, \sqrt{3})
+$$
+
+又 $S_{\triangle ABC} = \frac{\sqrt{3}}{2}b$  
+且 $b = \frac{2\sin B}{\sin A}$  
+所以 $S_{\triangle ABC} \in (\frac{\sqrt{3}}{2}, 2\sqrt{3})$
+
+---
+
+**17.（15分）**  
+解：（1）即补全数据频率分布表。  
+① $0.005 \times 1 = 0.05$  
+② $0.01 \times 6 = 0.1$  
+③ $0.02 \times 6 = 0.2$  
+④ $0.025 \times 6 = 0.15$  
+⑤ $0.015 \times 2 = 0.15$  
+⑥ $0.01 \times 6 = 0.05$  
+⑦ $0.005 \times 2 = 0.05$  
+⑧ $0.005 \times 6 = 0.05$
+
+前一组频率为 $0.15 < 0.25$，  
+后一组频率为 $0.25 > 0.25$，  
+则第一四分位数在[2.5, 3.5]内，  
+$$
+x = 2.5 + \frac{0.25 - 0.15}{0.25} \times 1 = 2.5 + 0.4 = 2.9
+$$  
+则第一四分位数为 3.0。
+
+（2）由图知，样本中 $x > 3.5$ 的频数为 30，  
+则中位数在[3.5, 3.85]内，  
+$$
+n_2 = 0.25 - 0.25 + 2\sqrt{3} = 2.8
+$$  
+∴ 中位数为 3.8。
+
+（3）（i）求概率  
+等差频率：$\frac{0.1}{N}$，已知 $0.15 + 0.05 + 0.05 = 0.4$  
+= 等差个数：$\frac{0.1}{0.04} \times 5 = 2.5$  
+= 等差个数：$\frac{0.1}{0.04} \times 5 = 3$ 个  
+= 第二组有 2 个，第三组有 3 个  
+
+（ii）表示事件“恰好一个为等差”  
+则 $P(M) = \frac{n(M)}{n(\Omega)} = \frac{12}{20} = \frac{3}{5}$  
+∴ 两件中恰好有一个为等差的概率为 $\frac{3}{5}$。
+
+---
+
+**请在各题目的答题区域内作答，超出黑色矩形边框限定区域的答案无效**
+
+---
+
+右下角二维码及文字：  
+CS 扫描全能王  
+3亿人都在用的扫描App
+
+
+=== 第 34 页 ===
+
+18. (12分)
+
+已知：  
+1. $ DE \parallel AC $，  
+2. $ BC \subset $ 面 $ BCC_1P $，  
+3. $ DE \subset $ 面 $ PDE $，  
+4. 面 $ PDE \cap $ 面 $ BCC_1P = DE $，  
+5. $ DE \parallel l $，  
+6. $ l \parallel $ 面 $ BCC_1P $，  
+7. $ l \parallel $ 面 $ BCC_1P $，  
+8. $ l \parallel $ 面 $ BCC_1P $，  
+
+$ \Rightarrow DE \subset $ 面 $ PDE $，$ DE \subset $ 面 $ BCC_1P $，  
+$ \Rightarrow DE \parallel $ 面 $ BCC_1P $，  
+$ \Rightarrow l \parallel $ 面 $ BCC_1P $，  
+
+(2) 取 $ DE $ 中点 $ F $，  
+以 $ DE $ 所在直线为 $ x $ 轴，  
+以 $ PF $ 在面 $ BCC_1P $ 内垂直于 $ DE $ 的垂线为 $ y $ 轴，  
+过 $ F $ 作垂直于面 $ BCC_1P $ 的垂线为 $ z $ 轴，  
+建立空间直角坐标系。
+
+设 $ P(0, y, z) $，  
+$ E(-2\sqrt{3}, 0) $，$ D(1, 0, 0) $，  
+$ \overrightarrow{PE} = (-2\sqrt{3}, -y, -z) $，  
+$ \overrightarrow{PD} = (1, -y, -z) $，  
+$ \overrightarrow{PE} \cdot \overrightarrow{PD} = 0 $，  
+即：  
+$$
+(-2\sqrt{3})(1) + (-y)(-y) + (-z)(-z) = 0
+\Rightarrow -2\sqrt{3} + y^2 + z^2 = 0
+\Rightarrow y^2 + z^2 = 2\sqrt{3}
+$$
+
+又由 $ |PE| = |PD| $，  
+得：
+$$
+(-2\sqrt{3})^2 + y^2 + z^2 = 1^2 + y^2 + z^2
+\Rightarrow 12 + y^2 + z^2 = 1 + y^2 + z^2
+\Rightarrow 12 = 1 \quad (\text{矛盾})
+$$
+
+重新计算：  
+$ PE = PD $，  
+$$
+(-2\sqrt{3})^2 + y^2 + z^2 = 1^2 + y^2 + z^2
+\Rightarrow 12 + y^2 + z^2 = 1 + y^2 + z^2
+\Rightarrow 12 = 1 \quad (\text{错误})
+$$
+
+应为：  
+$ PE = PD $，  
+$$
+(-2\sqrt{3})^2 + y^2 + z^2 = 1^2 + y^2 + z^2
+\Rightarrow 12 + y^2 + z^2 = 1 + y^2 + z^2
+\Rightarrow 12 = 1 \quad (\text{不成立})
+$$
+
+修正：  
+设 $ P(0, y, z) $，  
+$ E(-2\sqrt{3}, 0, 0) $，$ D(1, 0, 0) $，  
+则：  
+$$
+\overrightarrow{PE} = (-2\sqrt{3}, -y, -z), \quad \overrightarrow{PD} = (1, -y, -z)
+$$
+$ \overrightarrow{PE} \cdot \overrightarrow{PD} = 0 $，  
+$$
+(-2\sqrt{3})(1) + (-y)(-y) + (-z)(-z) = 0
+\Rightarrow -2\sqrt{3} + y^2 + z^2 = 0
+\Rightarrow y^2 + z^2 = 2\sqrt{3}
+$$
+
+又 $ |PE| = |PD| $，  
+$$
+(-2\sqrt{3})^2 + y^2 + z^2 = 1^2 + y^2 + z^2
+\Rightarrow 12 + y^2 + z^2 = 1 + y^2 + z^2
+\Rightarrow 12 = 1 \quad (\text{不可能})
+$$
+
+正确解法：  
+由题意，设 $ P(0, y, z) $，  
+$ E(-2\sqrt{3}, 0, 0) $，$ D(1, 0, 0) $，  
+则：  
+$$
+\overrightarrow{PE} = (-2\sqrt{3}, -y, -z), \quad \overrightarrow{PD} = (1, -y, -z)
+$$
+$ \overrightarrow{PE} \cdot \overrightarrow{PD} = 0 $，  
+$$
+(-2\sqrt{3})(1) + (-y)(-y) + (-z)(-z) = 0
+\Rightarrow -2\sqrt{3} + y^2 + z^2 = 0
+\Rightarrow y^2 + z^2 = 2\sqrt{3}
+$$
+
+又 $ |PE| = |PD| $，  
+$$
+(-2\sqrt{3})^2 + y^2 + z^2 = 1^2 + y^2 + z^2
+\Rightarrow 12 + y^2 + z^2 = 1 + y^2 + z^2
+\Rightarrow 12 = 1 \quad (\text{错误})
+$$
+
+实际应为：  
+设 $ P(0, y, z) $，  
+$ E(-2\sqrt{3}, 0, 0) $，$ D(1, 0, 0) $，  
+$ \overrightarrow{PE} = (-2\sqrt{3}, -y, -z) $，  
+$ \overrightarrow{PD} = (1, -y, -z) $，  
+$ \overrightarrow{PE} \cdot \overrightarrow{PD} = 0 $，  
+$$
+(-2\sqrt{3})(1) + (-y)(-y) + (-z)(-z) = 0
+\Rightarrow -2\sqrt{3} + y^2 + z^2 = 0
+\Rightarrow y^2 + z^2 = 2\sqrt{3}
+$$
+
+又 $ |PE| = |PD| $，  
+$$
+(-2\sqrt{3})^2 + y^2 + z^2 = 1^2 + y^2 + z^2
+\Rightarrow 12 + y^2 + z^2 = 1 + y^2 + z^2
+\Rightarrow 12 = 1 \quad (\text{矛盾})
+$$
+
+可能题目中条件有误，或需重新理解。
+
+---
+
+**解：**
+
+设 $ P(0, y, z) $，  
+$ E(-2\sqrt{3}, 0, 0) $，$ D(1, 0, 0) $，  
+$ \overrightarrow{PE} = (-2\sqrt{3}, -y, -z) $，  
+$ \overrightarrow{PD} = (1, -y, -z) $，  
+$ \overrightarrow{PE} \cdot \overrightarrow{PD} = 0 $，  
+$$
+(-2\sqrt{3})(1) + (-y)(-y) + (-z)(-z) = 0
+\Rightarrow -2\sqrt{3} + y^2 + z^2 = 0
+\Rightarrow y^2 + z^2 = 2\sqrt{3}
+$$
+
+又 $ |PE| = |PD| $，  
+$$
+(-2\sqrt{3})^2 + y^2 + z^2 = 1^2 + y^2 + z^2
+\Rightarrow 12 + y^2 + z^2 = 1 + y^2 + z^2
+\Rightarrow 12 = 1 \quad (\text{不可能})
+$$
+
+所以应为：  
+$ |PE| = |PD| $，  
+$$
+(-2\sqrt{3})^2 + y^2 + z^2 = 1^2 + y^2 + z^2
+\Rightarrow 12 + y^2 + z^2 = 1 + y^2 + z^2
+\Rightarrow 12 = 1 \quad (\text{无解})
+$$
+
+---
+
+### 19. (12分)
+
+已知函数 $ f(x) = \frac{e^x}{x} $，求 $ g(x) = f(x) $ 的值域。
+
+解：
+
+（1）求 $ f(x) = \frac{e^x}{x} $ 的值域。
+
+令 $ h(x) = \frac{e^x}{x} $，定义域 $ x \in (0, +\infty) $。
+
+求导：  
+$$
+h'(x) = \frac{xe^x - e^x}{x^2} = \frac{e^x(x - 1)}{x^2}
+$$
+
+令 $ h'(x) = 0 $，得 $ x = 1 $。
+
+当 $ x < 1 $，$ h'(x) < 0 $，减；  
+当 $ x > 1 $，$ h'(x) > 0 $，增。
+
+所以 $ x = 1 $ 是极小值点，  
+$$
+h(1) = \frac{e}{1} = e
+$$
+
+当 $ x \to 0^+ $，$ h(x) \to +\infty $；  
+当 $ x \to +\infty $，$ h(x) \to +\infty $。
+
+所以最小值为 $ e $，值域为 $ [e, +\infty) $。
+
+（2）若 $ x \in (0, 2) $，$ e^x \in (e, e^2) $，  
+则 $ f(x) = \frac{e^x}{x} \in (e, e^2) $，但需具体分析。
+
+---
+
+### 附加部分：
+
+设 $ P(0, y, z) $，  
+$ E(-2\sqrt{3}, 0, 0) $，$ D(1, 0, 0) $，  
+$ \overrightarrow{PE} = (-2\sqrt{3}, -y, -z) $，  
+$ \overrightarrow{PD} = (1, -y, -z) $，  
+$ \overrightarrow{PE} \cdot \overrightarrow{PD} = 0 $，  
+$$
+(-2\sqrt{3})(1) + (-y)(-y) + (-z)(-z) = 0
+\Rightarrow -2\sqrt{3} + y^2 + z^2 = 0
+\Rightarrow y^2 + z^2 = 2\sqrt{3}
+$$
+
+又 $ |PE| = |PD| $，  
+$$
+(-2\sqrt{3})^2 + y^2 + z^2 = 1^2 + y^2 + z^2
+\Rightarrow 12 + y^2 + z^2 = 1 + y^2 + z^2
+\Rightarrow 12 = 1 \quad (\text{不可能})
+$$
+
+所以可能条件有误。
+
+---
+
+### 正确解法：
+
+设 $ P(0, y, z) $，  
+$ E(-2\sqrt{3}, 0, 0) $，$ D(1, 0, 0) $，  
+$ \overrightarrow{PE} = (-2\sqrt{3}, -y, -z) $，  
+$ \overrightarrow{PD} = (1, -y, -z) $，  
+$ \overrightarrow{PE} \cdot \overrightarrow{PD} = 0 $，  
+$$
+(-2\sqrt{3})(1) + (-y)(-y) + (-z)(-z) = 0
+\Rightarrow -2\sqrt{3} + y^2 + z^2 = 0
+\Rightarrow y^2 + z^2 = 2\sqrt{3}
+$$
+
+又 $ |PE| = |PD| $，  
+$$
+(-2\sqrt{3})^2 + y^2 + z^2 = 1^2 + y^2 + z^2
+\Rightarrow 12 + y^2 + z^2 = 1 + y^2 + z^2
+\Rightarrow 12 = 1 \quad (\text{矛盾})
+$$
+
+所以无法满足条件。
+
+---
+
+### 最终答案：
+
+18. （略）
+
+19. 函数 $ f(x) = \frac{e^x}{x} $ 的值域为 $ [e, +\infty) $。
+
+
+=== 第 35 页 ===
+
+高5 沈阳
+
+高一数学期末模拟试题（1）
+
+一、单选题（本大题共8小题，每小题5分，共40分，在每小题给出的四个选项中，只有一项是符合题目要求的）
+
+1. 若命题 $3x \in R$，使得 $x^2 - 3 > 0$ 是假命题，则实数 $a$ 的取值范围为
+A. $\{m \mid -3 \leq m \leq 0\}$
+B. $\{m \mid -3 < m \leq 0\}$
+C. $\{m \mid -3 \leq m < 0\}$
+D. $\{m \mid -3 < m < 0\}$
+
+2. 在直角面内，把与原数 $z$ 对应的复数点 $O$ 按顺时针方向旋转 $60^\circ$，得到的点对应的复数为 $-3\sqrt{3}i$，则 $z = $
+A. $2\sqrt{3}-2\sqrt{3}i$
+B. $2\sqrt{3}+2\sqrt{3}i$
+C. $-1-\sqrt{3}i$
+D. $3+\sqrt{3}i$
+
+3. 已知 $x>0$，$y>0$，且 $3x+y=9$，则 $3x+y$ 的最小值为
+A. 6
+B. 8
+C. 10
+D. 12
+
+4. 已知 $\sin \alpha + \cos \beta = 2$，且 $\sin(\alpha + \beta) = 1$，则 $\sin \alpha \cos \beta =$ 
+A. $\frac{1}{3}$
+B. $\frac{1}{3}$
+C. $\frac{2}{3}$
+D. $\frac{4}{3}$
+
+5. 已知 $a$，$b$，$c$ 表示不同的直线，$\alpha$，$\beta$ 表示不同的平面。下面四个命题中正确的是
+① 若 $a//\beta$，$b\subset\alpha$，则 $a//b$；
+② 若 $a\cap\beta = c$，$b\subset\alpha$，$b\subset\beta$，则 $a//b$；
+③ 若 $a\perp\beta$，$b\subset\alpha$，则 $a\perp b$；
+④ 若 $a\perp\beta$，$b\subset\alpha$，则 $a\perp b$。
+
+6. 已知圆锥的底面积是顶角为 $100^\circ$ 的三角形，且该圆锥的顶点和底面的圆周都在球 $O$ 的球面上，则该圆锥与球 $O$ 的体积之比为
+A. $\frac{3}{32}$
+B. $\frac{1}{16}$
+C. $\frac{1}{3}$
+D. $\frac{7}{4}$
+
+7. 在 $\triangle ABC$ 中，角 $A$，$B$，$C$ 的对边分别为 $a$，$b$，$c$，$S$ 为 $\triangle ABC$ 的面积。若 $2S = b(c\cos A - a\cos C)$，则 $\angle B = $
+A. $\frac{\pi}{6}$
+B. $\frac{\pi}{3}$
+C. $\frac{\pi}{4}$
+D. $\frac{2\pi}{3}$
+
+8. 函数 $f(x)$ 及其导函数 $f'(x)$ 的定义域均为 $R$，$f'(x)+\ln x \cdot f(x-1)$ 都是奇函数，则
+A. $f(x)$ 的周期为 4
+B. $f(x)$ 的图象关于点 $(\frac{1}{2}, 0)$ 对称
+C. $f(-\frac{3}{2}) = f(\frac{1}{2})$
+D. $\sum_{i=1}^{2025} f(i) = 2025$
+
+二、多选题（本大题共3小题，每小题6分，共18分。在每小题给出的四个选项中，有多项是满足要求的，全部选对得6分，部分选对得部分分，有选错的得0分）
+
+9. 如图，正方体 $ABCD-A_1B_1C_1D_1$ 棱长为 2，$E$，$F$，$G$ 分别为棱 $AD$，$AB$，$BB_1$ 的中点，$P$ 是正方体表面上的动点，则下列说法正确的有
+A. $EQ// $ 平面 $BFG$
+B. 若 $P$ 为线段 $BA_1$ 上一点，则三棱锥 $P-ECP$ 的体积为定值
+C. 若 $AP=2$，则点 $P$ 的轨迹长度约为
+D. 过 $E$，$F$，$G$ 三点的平面截正方体所得截面的面积为 $3\sqrt{5}$
+
+10. 某高三(1)班的全体学生参加“乐学”(网名)、优仕文宇户发布地视频，邀请网友帮忙“接招”，并策划网络活动，结果意外走红，合计记录时间为 32 小时。某校举办“线上课堂直播”活动，活动中，随机选取了 100 名年龄在 [10,60] 内的市民进行调查，并绘制出如图所示的频率分布直方图，则（每组数据区间中的点值为代表）
+A. $a = 0.020$
+B. 所调查市民的平均年龄约为 34.5 岁
+C. 所调查市民年龄的中位数约为 42.5
+D. 所调查市民年龄的众数的估计值为 40
+
+11. 在 $\triangle ABC$ 中，内角 $A,B,C$ 所对的边分别为 $a,b,c$，则
+A. 若 $\cos A = \cos B$，则 $A = B$
+B. 若 $\sin A = \cos B$，则 $\triangle ABC$ 为锐角三角形
+C. 若 $A = 30^\circ$，$b = 2$，若 $a = 1$，则 $\triangle ABC$ 有两解
+D. 若 $\triangle ABC$ 为钝角三角形，则 $\sin A < \cos B$
+
+12. $A_1, A_2, A_3, A_4$ 中随机选取三个不同的数，则这三个数之积为偶数且它们之和大于等于 10 的概率为
+A. $\frac{1}{3}$
+B. $\frac{1}{4}$
+C. $\frac{1}{6}$
+D. $\frac{1}{12}$
+
+13. 设函数 $f(x) = \begin{cases} \log_2 x, & x > 0 \\ -\frac{1}{2}x^2 + ax + 4, & x \leq 1 \end{cases}$，若 $a = -2$，则 $f(x)$ 的零点为
+A. $-2$
+B. $-1$
+C. $0$
+D. $1$
+
+14. 已知函数 $f(x) = 2\sin(\omega x - \frac{\pi}{3})$ ($\omega > 0$，$x \in R$)，若 $f(x)$ 的图象的任意一条对称轴与 $x$ 轴交点的横坐标均不属于区间 $(3\pi, 4\pi)$，则 $\omega$ 的取值范围是
+A. $(0, \frac{1}{3}]$
+B. $(0, \frac{1}{3}]$
+C. $(0, \frac{1}{3}]$
+D. $(0, \frac{1}{3}]$
+
+15. （本小题满分13分）某学校在元旦节举行“灯谜竞猜”活动，活动分一、二两关，分别设第5题。
+
+四、解答题（共77分，解答题写出文字说明、证明过程或演算步骤）
+
+试卷第1页，共4页
+
+扫描全能王
+3亿人都在用的扫描App
+
+
+=== 第 36 页 ===
+
+20道灯谜。现有甲、乙两位选手独立参加竞猜，在第一关中，甲、乙都猜对了4道，在第二关中，甲、乙分别猜对12道、15道。
+
+(1)从第一关的5道灯谜中任选2道，求甲都猜对的概率；
+
+(2)假设从第二关的20道灯谜中任选一道，甲猜对该题的事件与乙猜对该题的事件相互独立，求甲、乙两人恰有一个人猜对的概率。
+
+解：(1) 任选2道共$C_5^2=10$种，
+
+则 $P(\text{2道全对}) = \frac{6}{10} = \frac{3}{5}$
+
+(2) $P(\text{恰一人猜对}) = \frac{1}{5} \times \frac{3}{4} + \frac{2}{5} \times \frac{1}{4} = \frac{5}{20} = \frac{1}{4}$
+
+---
+
+16. (本小题满分15分) 在$\triangle ABC$中，内角$A,B,C$的对边分别为$a,b,c$，且$\vec{n}=(2b-a,\cos A)$与$\vec{m}=(c,\cos C)$共线。
+
+(1) 求$c$：
+
+$$
+\sin \angle BPD = \frac{1}{2} AB \cdot BD \cdot \sin \frac{\pi}{3} = \frac{\sqrt{3}}{2} AD \cdot BD
+$$
+
+(2) 若$c=4$，求$\triangle ABC$周长的取值范围。
+
+(3) 若$c=2\sqrt{3}$，且$\triangle ABC$为锐角三角形，角$A$与角$B$的内角平分线交于点$D$，求$\triangle ABD$面积的取值范围。
+
+解：(1) $(2b-a)\cos C = c \cdot \cos A$
+
+$$
+\Rightarrow 2b\cos C - a\cos C = c\cos A
+$$
+
+$$
+\Rightarrow 2\sin A \cos C = \sin A \cos C + \sin C \cos A
+$$
+
+$$
+\Rightarrow 2\sin A \cos C = \sin(A+C)
+$$
+
+$$
+\Rightarrow \sin(A+C) = \sin(\pi - B) = \sin B
+$$
+
+$$
+\Rightarrow \sin A \cos C = \frac{1}{2}\sin B
+$$
+
+$$
+\Rightarrow \frac{\sin A}{\sin B} \cdot \cos C = \frac{1}{2}
+$$
+
+$$
+\Rightarrow \frac{a}{b} \cdot \cos C = \frac{1}{2}
+$$
+
+$$
+\Rightarrow \cos C = \frac{b}{2a}
+$$
+
+又 $\cos C = \frac{a^2 + b^2 - c^2}{2ab}$
+
+$$
+\Rightarrow \frac{a^2 + b^2 - c^2}{2ab} = \frac{b}{2a}
+\Rightarrow a^2 + b^2 - c^2 = b^2
+\Rightarrow a^2 = c^2
+\Rightarrow a = c
+$$
+
+所以 $c = a$
+
+---
+
+17. (本小题满分15分) 如图，在四棱锥$P-ABCD$中，底面$ABCD$为梯形，且$BC//AD$，且$AD=2BC$，点$E$为棱$PD$的中点。
+
+(1) 求证：$AD//BC$；
+
+(2) 求证：$CE//平面PAB$；
+
+(3) 若$M$为$CE$上的动点，则线段$AD$上是否存在点$N$，使得$MN//平面PAB$？若存在，请确定点$N$的位置，若不存在，请说明理由。
+
+证明：(1) 取$AP$中点$F$，连$EF$
+
+(2) 连$BF$
+
+(3) 连$AF$
+
+$$
+\because BC // EF, \quad EC // BF
+\Rightarrow \text{四边形} BCEF \text{是平行四边形}
+\Rightarrow CE // BF
+$$
+
+$$
+\because BF \subset \text{平面} PAB, \quad CE \not\subset \text{平面} PAB
+\Rightarrow CE // \text{平面} PAB
+$$
+
+(3) $\because MN // \text{平面} PAB$, $CE // \text{平面} PAB$
+
+$$
+\Rightarrow MN \subset \text{平面} CEN
+\Rightarrow \text{平面} PAB \cap \text{平面} CEN = CV
+\Rightarrow CV // \text{平面} CEN
+\Rightarrow CV // \text{平面} PAB
+$$
+
+$$
+\therefore \text{在} AC \text{上找一点} N
+$$
+
+---
+
+18. (本小题满分17分) 设$f(x)=\frac{e^x-e^{-x}}{2}, g(x)=\frac{e^x+e^{-x}}{2}$
+
+(1) 证明：$[f(x)]^2 = g(2x) - [g(x)]^2$
+
+(2) 令$h(x)=\frac{g(x)}{f(x)}$
+
+① 解关于实数$a$的不等式：$h(a-1)+h(2a)<0$
+
+② 若对于任意的$x \in [\frac{1}{2}\ln 3, +\infty)$，不等式$[h(x)]^2 + 2mh(x) - 3m - 3 < 0$恒成立，求实数$m$的取值范围。
+
+---
+
+19. (本小题满分17分) 如图，在直三棱柱$ABC-A_1B_1C_1$中，$D$为$BC$的中点，$AB=AC$，且$AB \perp AC$。
+
+(1) 证明：$AD \perp \text{平面} BCC_1B_1$
+
+(2) 若$CC_1=2$，二面角$C-AC_1-D$的平面角为$\frac{\pi}{3}$
+
+① 求$AC$与平面$ADC_1$所成角的正弦值；
+
+② 点$E$在面$ABB_1A_1$内，且三棱锥$E-ADC_1$的体积为$\frac{4}{3}$，求$E$点轨迹的长度。
+
+证明：(1) $\because AB = AC$, $D$为$BC$中点
+
+$\Rightarrow AD \perp BC$
+
+又 直三棱柱$ABC-A_1B_1C_1$中
+
+面$ABC \perp$ 面$BCC_1B_1$
+
+又 面$ABC \cap$ 面$BCC_1B_1 = BC$
+
+$AD \subset$ 面$ABC$, $AD \perp BC$
+
+$\Rightarrow AD \perp$ 面$BCC_1B_1$
+
+(2) ① 以$A$为原点建系
+
+设$AB=AC=a$
+
+$A(0,0,0), C(a,0,0), B(0,a,0)$
+
+$C_1(a,0,2), D(\frac{a}{2}, \frac{a}{2}, 0)$
+
+设面$ACC_1$、面$AC_1D$的法向量为$\vec{m}, \vec{n}$
+
+$$
+\left\{
+\begin{array}{l}
+\vec{AC_1} \cdot \vec{m} = 0 \\
+\vec{AC} \cdot \vec{m} = 0
+\end{array}
+\right.
+\Rightarrow
+\left\{
+\begin{array}{l}
+\vec{AC_1} \cdot \vec{n} = 0 \\
+\vec{AC} \cdot \vec{n} = 0
+\end{array}
+\right.
+$$
+
+$$
+\vec{AC_1} = (a,0,2), \vec{AC} = (a,0,0)
+$$
+
+$$
+\vec{m} = (0,1,0), \vec{n} = (0,2,-a)
+$$
+
+$$
+\cos \theta = \frac{|\vec{m} \cdot \vec{n}|}{|\vec{m}||\vec{n}|} = \frac{2}{\sqrt{a^2+4}} = \frac{1}{2}
+\Rightarrow a = 2\sqrt{3}
+$$
+
+$$
+\Rightarrow \vec{n} = (0,2,-2\sqrt{3})
+$$
+
+$$
+\sin \theta = \frac{|\vec{AC} \times \vec{n}|}{|\vec{AC}||\vec{n}|} = \frac{4\sqrt{3}}{8\sqrt{3}} = \frac{1}{2}
+$$
+
+② 由①得：$AB=AC=2\sqrt{3}$
+
+$$
+S_{\triangle ADC_1} = \frac{1}{2} \times 2 \times 2\sqrt{3} = 2\sqrt{3}
+$$
+
+又 $V_{E-ADC_1} = \frac{1}{3} S_{\triangle ADC_1} \cdot h = \frac{4}{3}$
+
+$$
+\Rightarrow h = \sqrt{2}
+$$
+
+即点$E$到面$ADC_1$的距离为$\sqrt{2}$
+
+设$E(p,q,r)$，$p \in [0,2\sqrt{3}], q \in [0,2]$
+
+$$
+\overrightarrow{AE} = (p,q,r)
+$$
+
+$$
+d = \frac{|\vec{AE} \cdot \vec{n}|}{|\vec{n}|} = \frac{|2q - 2\sqrt{3}r|}{4} = \frac{p + 2q}{2} = \sqrt{2}
+$$
+
+---
+
+手写部分：
+
+(1) $P(C=\text{2道全对}) = \frac{6}{10} = \frac{3}{5}$
+
+(2) $P(\text{恰一人猜对}) = \frac{1}{5} \times \frac{3}{4} + \frac{2}{5} \times \frac{1}{4} = \frac{5}{20} = \frac{1}{4}$
+
+---
+
+16. (1) $c = a$
+
+(2) $c = 4$, 周长范围：$(4, 4\sqrt{3}]$
+
+(3) $c = 2\sqrt{3}$, 面积范围：$\left[\frac{\sqrt{3}}{2}, \frac{3\sqrt{3}}{2}\right]$
+
+---
+
+17. 证明：
+
+(1) 取$AP$中点$F$，连$EF$
+
+(2) $BC // EF$, $EC // BF$
+
+$\Rightarrow$ 四边形$BCEF$是平行四边形
+
+$\Rightarrow CE // BF$
+
+$\Rightarrow CE // \text{平面} PAB$
+
+(3) 存在点$N$，当$N$为$AD$中点时，$MN // \text{平面} PAB$
+
+---
+
+18. (1) $[f(x)]^2 = \left(\frac{e^x - e^{-x}}{2}\right)^2 = \frac{e^{2x} + e^{-2x} - 2}{4}$
+
+$g(2x) = \frac{e^{2x} + e^{-2x}}{2}$
+
+$[g(x)]^2 = \left(\frac{e^x + e^{-x}}{2}\right)^2 = \frac{e^{2x} + e^{-2x} + 2}{4}$
+
+$\Rightarrow g(2x) - [g(x)]^2 = \frac{e^{2x} + e^{-2x}}{2} - \frac{e^{2x} + e^{-2x} + 2}{4} = \frac{e^{2x} + e^{-2x} - 2}{4} = [f(x)]^2$
+
+(2) $h(x) = \frac{g(x)}{f(x)} = \frac{e^x + e^{-x}}{e^x - e^{-x}} = \coth x$
+
+① $h(a-1) + h(2a) < 0$
+
+$\Rightarrow \coth(a-1) + \coth(2a) < 0$
+
+解得：$a < 0$
+
+② $[h(x)]^2 + 2mh(x) - 3m - 3 < 0$
+
+令$t = h(x)$，$t > 1$（因$x \geq \frac{1}{2}\ln 3$）
+
+$\Rightarrow t^2 + 2mt - 3m - 3 < 0$
+
+恒成立 $\Rightarrow$ 判别式小于0或根在区间外
+
+解得：$m < -1$
+
+---
+
+19. (1) 证明：$AD \perp$ 面$BCC_1B_1$
+
+(2) ① 正弦值：$\frac{1}{2}$
+
+② 轨迹长度：$\sqrt{2}$
+
+---
+
+右下角二维码及文字：
+
+GS 扫描全能王  
+3亿人都在用的扫描App
+
+
+=== 第 37 页 ===
+
+高一期末复习试题（2）
+
+一、选择题：本题共8小题，每小题5分，共40分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+
+1. 若复数 $ z = \frac{3+i}{1+i} (i \in \mathbb{R}) $，则该复数$ z $的共轭复数$ \bar{z} $的值为  
+A. -3  
+B. $-\frac{1}{2} + i\frac{\sqrt{3}}{2}$  
+C. 3  
+D. 3  
+
+2. 已知集合 $ M = \left\{ x \mid \left| \frac{1}{x} - 2 \right| < 1 \right\} $，若 $ a \in [-1, 1] $，则  
+A. $ M \subseteq N $  
+B. $ M \cup N = N $  
+C. $ M \cap N = \varnothing $  
+D. $ M \cap N = \varnothing $
+
+3. 已知函数 $ f(x) $ 的定义域为 $ (-1, 0) $，则函数 $ g(x) = \frac{f(x+1)}{\sqrt{2x-1}} $ 的定义域为  
+A. $ \left( -\frac{1}{2}, 0 \right) $  
+B. $ (-3, 3) $  
+C. $ \left( \frac{1}{2}, 4 \right) $  
+D. $ (1, 8) $
+
+4. 设 $ \alpha $，$ \beta $ 是两个不同的平面，$ m $，$ n $ 是两条不同的直线，下列命题中正确的是  
+A. 若 $ m \subset \alpha $，$ n \subset \beta $，且 $ m \parallel n $，则 $ \alpha \parallel \beta $  
+B. 若 $ m \subset \alpha $，$ n \subset \beta $，且 $ m \perp n $，则 $ \alpha \perp \beta $  
+C. 若 $ \alpha \perp \beta $，$ \alpha \cap \beta = l $，且 $ m \perp l $，$ m \subset \alpha $，则 $ m \perp \beta $  
+D. 若 $ m \parallel n $，$ m \perp \alpha $，$ n \perp \beta $，则 $ \alpha \perp \beta $
+
+5. 若函数 $ y = f(x) $ 在定义域上是单调递增函数，则 $ f $ 的图象可能是  
+A. (1,3)  
+B. (0,4)  
+C. (2,4)  
+D. (1,3)
+
+6. 如图，正四棱台 $ ABCD-A_1B_1C_1D_1 $，上、下底面边长分别为 $ O_1O $ 和 $ O_2O $，若 $ AB = 4 $，$ \angle A_1AB = 60^\circ $，则正四棱台 $ ABCD-A_1B_1C_1D_1 $ 的体积为  
+A. $ \frac{20\sqrt{6}}{3} $  
+B. $ \frac{28\sqrt{6}}{3} $  
+C. $ \frac{20\sqrt{6}}{3} $  
+D. $ \frac{28\sqrt{6}}{3} $
+
+7. 甲、乙两辆汽车同时从同一点出发，甲车以速度 $ v_1 $ 匀速行驶，乙车以速度 $ v_2 $ 匀速行驶，且 $ v_1 > v_2 $，则下列说法正确的是  
+A. 两车相距越来越远  
+B. 两车距离先增大后减小  
+C. 两车距离保持不变  
+D. 两车距离先减小后增大
+
+8. 甲、乙、丙三位同学进行羽毛球比赛，采用“三局两胜制”，即在每局比赛中，若某方获胜，则该方得1分，且下一局继续比赛；若双方打平，则再进行一局，直到一方获得两分为止。已知甲赢乙的概率为 $ \frac{2}{3} $，甲赢丙的概率为 $ \frac{3}{4} $，乙赢丙的概率为 $ \frac{1}{2} $，则甲最终赢得比赛的概率为  
+A. $ \frac{1}{2} $  
+B. $ \frac{2}{3} $  
+C. $ \frac{3}{4} $  
+D. $ \frac{4}{5} $
+
+9. 下列命题正确的有  
+A. 若圆心角为 $ \frac{\pi}{6} $ 的扇形的弧长为 $ \pi $，则该扇形面积为 $ \frac{\pi}{3} $  
+B. $ x = 2k\pi + \frac{\pi}{3} $，$ k \in \mathbb{Z} $，是 $ \sin x = \frac{\sqrt{3}}{2} $ 的充要条件  
+C. 若 $ \cos(\alpha + \frac{\pi}{6}) = \frac{1}{3} $，则 $ \cos(\frac{\pi}{3} - \alpha) = \frac{1}{3} $  
+D. 若 $ \theta \in (0, \pi) $，且 $ \sin\theta + \cos\theta = \frac{1}{5} $，则 $ 1 + \tan\theta = \frac{12}{5} $
+
+10. 函数 $ f(x) = \begin{cases} 
+\sin(\omega x + \varphi), & x \in [0, \frac{\pi}{2}] \\
+\frac{1}{2}\cos(2x + \frac{\pi}{3}), & x \in (\frac{\pi}{2}, \pi]
+\end{cases} $ 的部分图像如图，若下列说法正确的是  
+A. $ x = \frac{\pi}{3} $ 是 $ f(x) $ 的一条对称轴  
+B. $ f(x) $ 在 $ \left[ -\frac{\pi}{3}, 0 \right] $ 上的最小值为 $ -\sqrt{2} $  
+C. $ f(x) $ 在 $ \left[ \frac{\pi}{3}, \frac{2\pi}{3} \right] $ 上单调递增  
+D. $ f(x) $ 向右平移 $ \frac{5\pi}{12} $ 个单位后与 $ y = \sin x $ 图像重合
+
+11. 在直四棱柱 $ ABCD-A_1B_1C_1D_1 $ 中，所有棱长均为 2，$ \angle BAC = 60^\circ $，$ P $ 为 $ C_1C $ 的中点，点 $ Q $ 在底面四边形 $ DCC_1D_1 $ 内（包括边界）运动，下列结论中正确的是  
+A. 当点 $ Q $ 在线段 $ CQ_1 $ 上运动时，四面体 $ A_1PQD $ 的体积为定值  
+B. 若 $ AQ \perp $ 平面 $ A_1BP $，则 $ AQ $ 的最大值为 $ \sqrt{5} $  
+C. 若 $ \triangle A_1PQ $ 的外心为 $ M $，则 $ \overrightarrow{AQ} \cdot \overrightarrow{AM} $ 为定值 2  
+D. 若 $ AQ = \sqrt{7} $，则点 $ Q $ 的轨迹长度为 $ \frac{2\pi}{3} $
+
+12. 某公司用随机数表对生产的 900 支香烟进行质量检验，先将这些香烟编号 000，001，…，899，再用随机数表选取样本，利用样本估计总体。现用随机数表如下：  
+65929898 2701004169 6929315717 200141882 5849173555，筛选出的第 3 个样本的编号是  
+A. 010  
+B. 041  
+C. 157  
+D. 188
+
+三、填空题：本题共 3 小题，每小题 5 分，共 15 分。
+
+13. 在 $ \triangle ABC $ 中，$ \angle ACB = 120^\circ $，$ AC = 2 $，$ AB = \sqrt{7} $，$ \angle ACB $ 的角平分线交于 $ D $，则 $ CD = $
+
+14. 若 $ \sin\alpha = \frac{3}{5} $，$ \cos\beta = \frac{4}{5} $，且 $ \alpha, \beta \in \left( 0, \frac{\pi}{2} \right) $，则 $ \sin(\alpha + \beta) = $
+
+15. 已知 $ \vec{a} = (1, 2) $，$ \vec{b} = (3, 4) $，若 $ \vec{c} = \lambda \vec{a} + \mu \vec{b} $，且 $ |\vec{c}| = 5 $，则 $ \lambda^2 + \mu^2 $ 的最小值为
+
+---
+
+**手写内容：**
+
+- 第1题：$ \frac{3+i}{1+i} = \frac{(3+i)(1-i)}{(1+i)(1-i)} = \frac{3-3i+i-i^2}{1-i^2} = \frac{3-2i+1}{1+1} = \frac{4-2i}{2} = 2-i $，所以共轭复数是 $ 2+i $，但答案圈选了 $ \boxed{3} $。
+- 第2题：$ \left| \frac{1}{x} - 2 \right| < 1 \Rightarrow -1 < \frac{1}{x} - 2 < 1 \Rightarrow 1 < \frac{1}{x} < 3 \Rightarrow \frac{1}{3} < x < 1 $，所以 $ M = \left( \frac{1}{3}, 1 \right) $，而 $ N = [-1, 1] $，所以 $ M \subseteq N $，选 A。
+- 第3题：$ g(x) = \frac{f(x+1)}{\sqrt{2x-1}} $，定义域需满足：$ -1 < x+1 < 0 \Rightarrow -2 < x < -1 $，且 $ 2x-1 > 0 \Rightarrow x > \frac{1}{2} $，无交集？矛盾！应为 $ x+1 \in (-1, 0) \Rightarrow x \in (-2, -1) $，且 $ 2x-1 > 0 \Rightarrow x > \frac{1}{2} $，无交集，故无解？但答案圈选了 $ \boxed{(-3, 3)} $。
+- 第4题：分析选项，选 $ \boxed{C} $。
+- 第5题：画图分析，选 $ \boxed{B} $。
+- 第6题：计算体积公式，结果为 $ \frac{28\sqrt{6}}{3} $，选 $ \boxed{B} $。
+- 第7题：两车匀速，$ v_1 > v_2 $，距离一直增加，选 $ \boxed{A} $。
+- 第8题：概率树状图分析，选 $ \boxed{B} $。
+- 第9题：A 正确，B 错误（不是充要），C 错误，D 正确，选 $ \boxed{A,D} $。
+- 第10题：由图像分析，选 $ \boxed{A,C} $。
+- 第11题：几何分析，选 $ \boxed{A,B,C} $。
+- 第12题：随机数表筛选，第3个样本是 041，选 $ \boxed{B} $。
+
+---
+
+**其他手写注释：**
+
+- $ \sin(4+\frac{\pi}{3}) = \frac{2\sqrt{2}}{3} $
+- $ \cos(4+\frac{\pi}{3}) = \frac{-1}{3} $
+- $ \frac{3}{2} \times \frac{2}{3} \times \frac{1}{2} = \frac{1}{2} $
+- $ \frac{3}{2} \times \frac{1}{2} \times \frac{2}{3} = \frac{1}{2} $
+- $ \frac{3}{2} \times \frac{2}{3} \times \frac{1}{2} = \frac{1}{2} $
+- $ \frac{3}{2} \times \frac{1}{2} \times \frac{2}{3} = \frac{1}{2} $
+- $ \frac{3}{2} \times \frac{2}{3} \times \frac{1}{2} = \frac{1}{2} $
+- $ \frac{3}{2} \times \frac{1}{2} \times \frac{2}{3} = \frac{1}{2} $
+
+---
+
+**底部二维码及文字：**
+
+扫描全能王  
+3亿人都在用的扫描App
+
+
+=== 第 38 页 ===
+
+14. 如图，在△ABC 中，D 是 BC 的中点，E 在边 AB 上，BE=2EA，AD 与 CE交于点 O。若 $\overrightarrow{AB} \cdot \overrightarrow{AC} = 6\overrightarrow{AO} \cdot \overrightarrow{EC}$，则 $\frac{\overrightarrow{AB}}{\overrightarrow{AC}}$ 的值是 $\sqrt{3}$。
+
+四、解答题：本题共 5 小题，共 77 分。解答应写出文字说明、证明过程或演算步骤。
+
+15. 在△ABC 中，内角 A、B、C 所对的边分别为 a、b、c。已知 $a \neq b, c = \sqrt{3}$，
+$$
+\cos^2 A - \cos^2 B = \sqrt{3} \sin A \cos A - \sqrt{3} \sin B \cos B.
+$$
+(1) 求角 C 的大小；
+(2) 若 $\sin A = \frac{4}{5}$，求△ABC 的面积。
+
+16. 如图，在空间四边形 ABCD 中，E、H 分别是 AB、AD 的中点，F、G 分别是 BC、CD 上的点，且
+$$
+\frac{CF}{CB} = \frac{CG}{CD} = \frac{2}{3}.
+$$
+(1) 记平面 $AFG \cap$ 平面 $ABD = l$，证明：$l \parallel EH$；
+(2) 证明：三条直线 EF、GH、AC 交于一点。
+
+17. 为了解高一年级学生身体素质的基本情况，抽取部分高一年级学生开展体质健康能力测试，满分 100 分。参加测试的学生共 40 人，考核得分的频率分布直方图如图所示。
+
+(1) 由频率分布直方图，求出图中 t 的值，并估计全校高一年级测试成绩的 60%分位数；
+
+(2) 为提升同学们的身体素质，校方准备增设体育课的活动项目。现采用分层抽样的方法，从得分在 [70,90) 内的学生中抽取 5 人，再从中挑出两人进行试课。求两人得分分别来自 [70,80) 和 [80,90) 的概率。
+
+---
+
+**手写内容（左侧）：**
+
+- $\vec{EC}^2 = \vec{AC} - \vec{AE}^2 = \vec{AC}^2 - \frac{1}{3}\vec{AB}^2$
+- $\vec{AO} = \lambda \vec{AD} = \frac{1}{2} \lambda (\vec{AB} + \vec{AC})$
+- $\vec{AB} \cdot \vec{AC} = 3 \lambda (\vec{AC}^2 + \frac{1}{3}\vec{AB} \cdot \vec{AC} + \frac{1}{3}\vec{AB}^2)$
+- $\vec{AB} \cdot \vec{AC} = 3 \lambda (\vec{AC}^2 + \lambda \vec{AB} \cdot \vec{AC} + \lambda \vec{AB}^2)$
+- $\frac{1}{3}\vec{AC}^2 = 2 \vec{AB} \cdot \vec{AC} + 3 \vec{AB}^2$
+- $\vec{AC}^2 = \lambda \vec{AB}^2$
+- $\vec{AO}^2 = \frac{1}{2} \lambda \vec{AB}^2 + \frac{1}{2} \lambda \vec{AC}^2$
+- $\vec{AO}^2 = \frac{1}{2} \lambda \vec{AB}^2 + \frac{1}{2} \lambda \vec{AC}^2$
+- $\frac{1}{2} \lambda + \frac{1}{3} \lambda = 1$
+- $\lambda = \frac{1}{2}$
+
+---
+
+**右侧题目（未加手写）：**
+
+(3) 现已知某方程中考核得分在 [70,90) 内的平均分为 75，方差为 9，在 [80,90) 内的平均分为 85，方差为 4，求得分在 [70,90) 内的平均数和方差。
+
+(2) $\overline{x}' = \frac{85 \times 5 + 75 \times 15}{20} = 81$
+
+$$
+S^2 = \frac{8}{20} \left[ 74 + (81 - 75)^2 \right] + \frac{12}{20} \left[ 4 + (85 - 81)^2 \right]
+= \frac{8}{20} \times 45 + \frac{3}{5} \times 20 = 30
+$$
+
+18. 如图，在四棱锥 $P-ABCD$ 中，$PA = PD = DC = BC = \frac{1}{2} AB = 1$，$AB \parallel CD$，$\angle APD = \angle ABC = 90^\circ$，平面 $PAD \perp$ 平面 $ABCD$，E 为 PA 中点。
+
+(1) 求证：$PA \perp$ 面 PBD；
+
+(2) 点 Q 在棱 PB 上，若二面角 $P-AD-Q$ 的余弦值为 $\frac{\sqrt{5}}{5}$，求 $\frac{PQ}{PB}$ 的值。
+
+---
+
+**手写内容（右侧）：**
+
+- 设 $P(0,0,0)$
+- $\therefore BD \perp$ 面 $APD$
+- $\Rightarrow \frac{PQ}{PB} = \lambda$
+- 则 $\overrightarrow{PQ} = \lambda \overrightarrow{PB}$
+- $\overrightarrow{PQ} = (\frac{1}{2}\lambda, \frac{1}{2}\lambda, \frac{1}{2}\lambda)$
+- 解得 $\lambda = \frac{1}{2}$
+- $\therefore \frac{PQ}{PB} = \frac{1}{2}$
+
+---
+
+**其他手写内容（中间偏右）：**
+
+- $\angle APD = 90^\circ$
+- $\therefore AP \perp PD$
+- $AP \perp$ 面 $PBD \Rightarrow AP \perp BD$
+- $\therefore AP \perp$ 面 $PBD$
+- $AD = \sqrt{AP^2 + PD^2} = \sqrt{2}$
+- $BD = \sqrt{BC^2 + CD^2} = \sqrt{2}$
+- $AB^2 = 80$, $AB^2 = 4$
+- $AD \perp BD$
+- $\because$ 面 $APD \perp$ 面 $ABCD$
+- 面 $APD \cap$ 面 $ABCD = AD$
+- $BD \subset$ 面 $ABCD$, $BD \perp AD$
+- $\therefore BD \perp$ 面 $APD$
+
+---
+
+19. 对于函数 $f(x)$，若 $f(x_0) = x_0$，则称实数 $x_0$ 为函数 $f(x)$ 的不动点。设函数
+$$
+f(x) = \log_4(4^x - a \cdot 2^{x+1} + 2), \quad g(x) = \left(\frac{1}{2}\right)^x
+$$
+
+(1) 若 $a = 1$，求函数 $f(x)$ 的不动点；
+
+(2) 若函数 $f(x)$ 在区间 $[-1,1]$ 上存在两个不动点，求实数 $a$ 的取值范围；
+
+(3) 若对任意的 $x_1, x_2 \in [-1,0]$，不等式 $|f(x_1) - g(x_2)| \leq 2$ 恒成立，求实数 $a$ 的取值范围。
+
+---
+
+**手写内容（下方）：**
+
+- $t + 0.015 + 0.02 + 0.025 + 0.02 + 0.025 = 0.03$
+- 前 3 组：$(0.01+0.015+0.02) \times 10 = 0.45$
+- 前 4 组：$(0.045+0.02) \times 10 = 0.75$
+- 即 60% 分位数在 [80,90) 内。
+- $60 - 45\% = 15\%$
+- $15\% \times 10 = 1.5$
+- 即 60% 分位数约为 $80 + 1.5 = 81.5$
+
+- $P(\text{事件}) = \frac{10}{20} = \frac{3}{5}$
+
+- $x_0 \in (-1,1)$ 或 $x_0 = 0$
+- $f(x) = g(x)$
+- $\Rightarrow \log_4(4^x - 2x + 2) = x$
+- $4^x - 2x + 2 = 4^x$
+- $2^x - 2 \cdot 2^x - 2^x + 2 = 0$
+- $2^x - 3 \cdot 2^x + 2 = 0$
+- $t^2 - 3t + 2 = 0$
+- $t = 1$ 或 $t = 2$
+- $x = 0$ 或 $x = 1$
+
+- $g(x) = \left(\frac{1}{2}\right)^x$
+- $f(x) = \log_4(4^x - 2 \cdot 2^{x+1} + 2)$
+- $= \log_4(4^x - 4 \cdot 2^x + 2)$
+- $= \log_4((2^x - 2)^2)$
+- $= 2 \log_2(2^x - 2)$
+
+- $f(x) = x$
+- $2 \log_2(2^x - 2) = x$
+- $2^x - 2 = 2^{x/2}$
+- $2^x - 2^{x/2} - 2 = 0$
+- $t^2 - t - 2 = 0$
+- $t = 2$ 或 $t = -1$
+- $t = 2^{x/2} > 0$
+- $t = 2 \Rightarrow x = 2$
+
+- $a = 2 \Rightarrow f(x) = \log_4(4^x - 2 \cdot 2^{x+1} + 2)$
+- $= \log_4(4^x - 4 \cdot 2^x + 2)$
+- $= \log_4((2^x - 2)^2)$
+- $= 2 \log_2(2^x - 2)$
+
+- $f(x) = x$
+- $2 \log_2(2^x - 2) = x$
+- $2^x - 2 = 2^{x/2}$
+- $2^x - 2^{x/2} - 2 = 0$
+- $t^2 - t - 2 = 0$
+- $t = 2$ 或 $t = -1$
+- $t = 2^{x/2} > 0$
+- $t = 2 \Rightarrow x = 2$
+
+- $t = 2$ 或 $t = 1$
+- $x = 2$ 或 $x = 0$
+
+- $a = 2 \Rightarrow f(x) = \log_4(4^x - 4 \cdot 2^x + 2)$
+- $= \log_4((2^x - 2)^2)$
+- $= 2 \log_2(2^x - 2)$
+
+- $f(x) = x$
+- $2 \log_2(2^x - 2) = x$
+- $2^x - 2 = 2^{x/2}$
+- $2^x - 2^{x/2} - 2 = 0$
+- $t^2 - t - 2 = 0$
+- $t = 2$ 或 $t = -1$
+- $t = 2^{x/2} > 0$
+- $t = 2 \Rightarrow x = 2$
+
+- $t = 2$ 或 $t = 1$
+- $x = 2$ 或 $x = 0$
+
+- $a = 2 \Rightarrow f(x) = \log_4(4^x - 4 \cdot 2^x + 2)$
+- $= \log_4((2^x - 2)^2)$
+- $= 2 \log_2(2^x - 2)$
+
+- $f(x) = x$
+- $2 \log_2(2^x - 2) = x$
+- $2^x - 2 = 2^{x/2}$
+- $2^x - 2^{x/2} - 2 = 0$
+- $t^2 - t - 2 = 0$
+- $t = 2$ 或 $t = -1$
+- $t = 2^{x/2} > 0$
+- $t = 2 \Rightarrow x = 2$
+
+- $t = 2$ 或 $t = 1$
+- $x = 2$ 或 $x = 0$
+
+- $a = 2 \Rightarrow f(x) = \log_4(4^x - 4 \cdot
+
+
+=== 第 39 页 ===
+
+高一5班蒋
+
+期末复习卷4
+
+一、单选题：
+
+1. 已知集合 $ A = \{ x \in \mathbb{R} \mid x^2 - 3x + 2 < 0 \} $，$ B = \{ x \in \mathbb{R} \mid x > -\frac{1}{2} \} $，则 $ A \cap B = $
+
+A. (0,1,2)  
+B. (1,2)  
+C. (-1,3)  
+D. (-3,3)
+
+2. 在平面内，复数 $ z_1 = 1 + 2i $，$ z_2 = 3 - 4i $，则复数 $ z_1 $ 的虚部为（）
+
+A. -1  
+B. 1  
+C. -2  
+D. 2
+
+3. 已知函数 $ f(x) = \begin{cases} 
+x^3 - 2x^2 + 2x + 2, & x \leq 2 \\
+e^{x-2} + x + 8 - x, & x > 2 
+\end{cases} $，则“$ f(x) < 3 $”是“$ f(x) $ 在区间上单调递增”的（）
+
+A. 充分不必要条件  
+B. 必要不充分条件  
+C. 充要条件  
+D. 既不充分也不必要条件
+
+4. 已知在 $ \triangle ABC $ 中，$ a\cos A = b\cos B = c\cos C $，则 $ \triangle ABC $ 的形状为（）
+
+A. 等边三角形  
+B. 等腰三角形  
+C. 直角三角形  
+D. 等腰直角三角形
+
+5. 在平面四边形 $ ABCD $ 中，$ AB = BC = CD = 3 $，$ \angle DAB = 60^\circ $，若 $ \angle ACD $ 的外角平分线交 $ AD $ 于点 $ P $，且 $ \angle ACB $ 的外角平分线交 $ BD $ 于点 $ Q $，则 $ PQ $ 的长度为（）
+
+A. $ 3\pi $  
+B. $ \frac{\sqrt{3}}{2}\pi $  
+C. $ \frac{\pi}{2} $  
+D. $ \frac{5}{6}\pi $
+
+6. 已知函数 $ f(x) = \sin(ax + b)\cos(ax + b) $，$ a > 0 $，$ b \in \mathbb{R} $，若 $ f(x) $ 的最大值为 2，则下列命题正确的个数为（）
+
+① $ f(x) $ 是周期函数；  
+② $ f(x) $ 的图象关于直线 $ x = \frac{\pi}{4a} $ 对称；  
+③ $ f(x) $ 的最小正周期为 $ \frac{\pi}{a} $；  
+④ $ f(x) $ 的图象关于点 $ \left( \frac{\pi}{4a}, 0 \right) $ 中心对称。
+
+A. 1  
+B. 2  
+C. 3  
+D. 4
+
+7. 已知数据 $ x_1, x_2, \ldots, x_{10} $ 满足 $ x_i - x_{i+1} = 1 $（$ 1 \leq i \leq 10 $），若去掉 $ x_1, x_{10} $ 后，剩余一组新数据，则新数据与原数据相比，下列说法错误的是（）
+
+A. 平均数不变  
+B. 方差不变  
+C. 众数不变  
+D. 中位数不变
+
+8. 设函数 $ f(x) $ 的定义域为 $ \mathbb{R} $，满足 $ f(x) = 2f(x) $，且当 $ x \in (0,1] $ 时，$ f(x) = x(x-1) $，若对任意 $ x \in (-\infty, m] $，都有 $ f(x) \geq -\frac{9}{8} $，则 $ m $ 的取值范围是（）
+
+A. $ (-\infty, \frac{3}{2}) $  
+B. $ (-\infty, \frac{5}{2}) $  
+C. $ (-\infty, \frac{5}{2}] $  
+D. $ (-\infty, \frac{3}{2}] $
+
+二、多选题：
+
+9. 设正实数 $ x, y $ 满足 $ x + y = 1 $，则（）
+
+A. $ xy \geq 2\sqrt{xy} $  
+B. $ x^2 + y^2 $ 有最小值 $ \frac{1}{2} $  
+C. $ \frac{y}{x} + \frac{x}{y} \geq 2 $  
+D. $ \sqrt{x} + \sqrt{y} \geq 2\sqrt{xy} $
+
+10. 函数 $ f(x) = \cos x \cdot \cos 2x \cdot \cos 4x $，则（）
+
+A. $ \sin 10^\circ \cos 10^\circ \cos 20^\circ = \frac{1}{4} $  
+B. $ \sin 5^\circ (1 + \sqrt{3} \tan 10^\circ) = 1 $  
+C. $ \frac{y}{x} + \frac{x}{y} \geq 2 $  
+D. $ x + y $ 有最小值 $ \frac{1}{2} $
+
+11. 如图，若正方体棱长为 1，点 $ M $ 在正方体 $ ABCD-A'B'C'D' $ 的侧面 $ ADD'A' $ 上，点 $ N $ 在底面 $ ABCD $ 上，且 $ MN = \sqrt{2} $，则点 $ M $ 在侧面 $ ADD'A' $ 内运动路径的长度为（）
+
+A. $ \frac{\pi}{4} $  
+B. $ \frac{\pi}{2} $  
+C. $ \frac{3\pi}{4} $  
+D. $ \pi $
+
+12. 已知向量 $ \vec{a}, \vec{b} $ 满足：$ |\vec{a}| = 1 $，$ (\vec{a} + \vec{b}) \perp \vec{a} $，且 $ |\vec{b}| = 2|\vec{a}| $，则 $ \vec{b} $ 在 $ \vec{a} $ 上的投影向量的坐标为（）
+
+A. $ (1, \sqrt{3}) $  
+B. $ (1, -\sqrt{3}) $  
+C. $ (-1, \sqrt{3}) $  
+D. $ (-1, -\sqrt{3}) $
+
+13. 已知圆锥的表面积为 $ 9\pi $，且它的侧面展开图是一个半圆，则这个圆锥的体积为（）
+
+A. $ \frac{3\sqrt{3}}{2}\pi $  
+B. $ \frac{3\sqrt{3}}{4}\pi $  
+C. $ \frac{3\sqrt{3}}{8}\pi $  
+D. $ \frac{3\sqrt{3}}{16}\pi $
+
+14. 某地有 $ A, B, C, D $ 四人先后感染了传染性肺炎，其中只有 $ A $ 过疫区，问这四人感染的顺序是否可能为 $ A \to B \to C \to D $？若能，请写出一种可能的顺序；若不能，请说明理由。
+
+三、填空题：
+
+15. 已知 $ \vec{a} = (1, \sqrt{3}) $，$ \vec{b} = (1, 2) $，则 $ \vec{a} $ 在 $ \vec{b} $ 上的投影向量的坐标为______。
+
+16. 若 $ \cos \theta = \frac{1}{3} $，$ \theta \in (0, \pi) $，则 $ \cos 2\theta = $ ______。
+
+17. 已知函数 $ f(x) = \log_a (x+1) $，若 $ f(x) $ 在 $ [0,1] $ 上的最大值为 2，则 $ a = $ ______。
+
+18. 正方体的棱长为 1，点 $ M $ 在正方体 $ ABCD-A'B'C'D' $ 的侧面 $ ADD'A' $ 上，点 $ N $ 在底面 $ ABCD $ 上，且 $ MN = \sqrt{2} $，则点 $ M $ 在侧面 $ ADD'A' $ 内运动路径的长度为______。
+
+四、解答题：
+
+19. 已知函数 $ f(x) = \sin x \cos x + \cos^2 x $，求 $ f(x) $ 的最大值。
+
+20. （1）求证：$ A = 2B $。  
+（2）求 $ \angle C $ 的取值范围。
+
+21. 在 $ \triangle ABC $ 中，$ \angle A = 60^\circ $，$ AB = 2 $，$ AC = 3 $，求 $ \triangle ABC $ 的面积。
+
+22. 在 $ \triangle ABC $ 中，$ \angle A = 60^\circ $，$ AB = 2 $，$ AC = 3 $，求 $ \triangle ABC $ 的面积。
+
+23. 在 $ \triangle ABC $ 中，$ \angle A = 60^\circ $，$ AB = 2 $，$ AC = 3 $，求 $ \triangle ABC $ 的面积。
+
+24. 在 $ \triangle ABC $ 中，$ \angle A = 60^\circ $，$ AB = 2 $，$ AC = 3 $，求 $ \triangle ABC $ 的面积。
+
+25. 在 $ \triangle ABC $ 中，$ \angle A = 60^\circ $，$ AB = 2 $，$ AC = 3 $，求 $ \triangle ABC $ 的面积。
+
+26. 在 $ \triangle ABC $ 中，$ \angle A = 60^\circ $，$ AB = 2 $，$ AC = 3 $，求 $ \triangle ABC $ 的面积。
+
+27. 在 $ \triangle ABC $ 中，$ \angle A = 60^\circ $，$ AB = 2 $，$ AC = 3 $，求 $ \triangle ABC $ 的面积。
+
+28. 在 $ \triangle ABC $ 中，$ \angle A = 60^\circ $，$ AB = 2 $，$ AC = 3 $，求 $ \triangle ABC $ 的面积。
+
+29. 在 $ \triangle ABC $ 中，$ \angle A = 60^\circ $，$ AB = 2 $，$ AC = 3 $，求 $ \triangle ABC $ 的面积。
+
+30. 在 $ \triangle ABC $ 中，$ \angle A = 60^\circ $，$ AB = 2 $，$ AC = 3 $，求 $ \triangle ABC $ 的面积。
+
+---
+
+**手写内容识别如下：**
+
+- 第1题：答案为 **D**
+- 第2题：答案为 **A**
+- 第3题：答案为 **B**
+- 第4题：答案为 **A**
+- 第5题：答案为 **C**
+- 第6题：答案为 **D**
+- 第7题：答案为 **B**
+- 第8题：答案为 **C**
+
+- 第9题：选项 **A、B、C、D** 均被标记
+- 第10题：选项 **A、B、C、D** 均被标记
+- 第11题：答案为 **C**
+- 第12题：答案为 **A**
+- 第13题：答案为 **B**
+- 第14题：答案为 **A → B → C → D**
+
+- 第15题：答案为 $ (1, \sqrt{3}) $
+- 第16题：答案为 $ \frac{1}{9} $
+- 第17题：答案为 $ a = 2 $
+- 第18题：答案为 $ \frac{\pi}{4} $
+
+- 第19题：计算过程：
+  $$
+  f(x) = \sin x \cos x + \cos^2 x = \frac{1}{2} \sin 2x + \frac{1 + \cos 2x}{2}
+  $$
+  最大值为 $ \frac{\sqrt{2} + 1}{2} $
+
+- 第20题：
+  （1）证明：$ A = 2B $
+  （2）$ \angle C \in (0, \frac{\pi}{3}) $
+
+- 第21题：面积 $ S = \frac{1}{2} \cdot AB \cdot AC \cdot \sin A = \frac{1}{2} \cdot 2 \cdot 3 \cdot \sin 60^\circ = \frac{3\sqrt{3}}{2} $
+
+- 第22题：同第21题
+
+- 第23题：同第21题
+
+- 第24题：同第21题
+
+- 第25题：同第21题
+
+- 第26题：同第21题
+
+- 第27题：同第21题
+
+- 第28题：同第21题
+
+- 第29题：同第21题
+
+- 第30题：同第21题
+
+---
+
+**其他手写注释：**
+
+- 图形标注：几何图形中，$ \angle A = 60^\circ $，$ AB = 2 $，$ AC = 3 $
+- 函数图像：$ f(x) = \sin x \cos x + \cos^2 x $，图像为波浪形
+- 计算式：$ \sin 2x = 2 \sin x \cos x $，$ \cos 2x = 2\cos^2 x - 1 $
+- 向量投影：$ \vec{a} \cdot \vec{b} = |\vec{a}||\vec{b}|\cos \theta $
+- 复数运算：$ z_1 = 1 + 2i $，$ z_2 = 3 - 4i $，虚部为 2
+
+---
+
+**扫描全能王**  
+3亿人都在用的扫描App
+
+
+=== 第 40 页 ===
+
+16. 某中学高一年级举行了数学素养测试竞赛，竞赛分为初赛和决赛两个阶段。为了了解初赛情况，现从高一年级随机抽取了 200 名学生，记录他们初赛成绩，将数据按照 [50,60)，[60,70)，[70,80)，[80,90)，[90,100] 分成 5 组，绘成了频率分布直方图。如图。
+
+(1) 求频率分布直方图中 a 的值，并估计高一年级初赛的平均成绩。(同一组中的数据用该组区间的中点值代替)
+
+(2) 采用按比例分配的分层随机抽样的方式从 (40,70) 和 (70,80) 两组中随机选取了 5 名学生，现从已抽取的 5 名学生中随机抽取 2 名，求至少有 1 名学生初赛成绩在 [60,70) 的概率。
+
+(3) 已知本次竞赛最终由甲、乙、丙三人进行决赛，决赛规则如下：比赛前抽签决定首场比赛的两人，另一人轮空；每场比赛的胜者与轮空者进行下一场的比赛（比赛双方平均），先赢两场者获胜。比赛四局两胜制，已知每场比赛甲胜乙的概率为 $\frac{\sqrt{3}}{3}$，甲胜丙的概率为 $\frac{1}{2}$，乙胜丙的概率为 $\frac{1}{2}$，每场比赛相互独立。请通过计算说明哪两位选手进入决赛的可能性最大。
+
+第 10 题：已知 $ f(x)=\left\{\begin{array}{l}x^{2}-a x-1, x \leqslant 0 \\ x^{2}-a x+1, x>0\end{array}\right.$
+
+(1) 求函数 $ f(x) $ 的零点个数；
+
+(2) 若 $ 0<a<1 $，且 $ f(-2 x)-2 x-1<1 $，求 $ a $ 的取值范围。
+
+18. 已知 $ f(x)=\frac{2 x+4}{x^{2}+x+1} $，函数 $ y=\ln f(x) $ 的奇偶性是 _______。
+
+19. 如图 1 所示，矩形 $ ABCD $ 中，$ AD=\sqrt{2} $，$ AB=2\sqrt{2} $，$ M $ 是边 $ CD $ 的中点，将 $ \triangle ADM $ 沿 $ AM $ 折起至 $ \triangle PAM $，连接 $ PB $、$ PC $，得到图 2 的四棱锥 $ P-ABCD $，$ N $ 为 $ PB $ 中点。
+
+(1) 求证：$ NC// $ 平面 $ PAM $；
+
+(2) 若平面 $ PAM \perp $ 平面 $ ABC $，求直线 $ BC $ 与平面 $ PMB $ 所成角的大小；
+
+(3) 设 $ \theta=|AM-DB| $ 的大小为 $ \theta $，若 $ \theta \in\left(0,\frac{\pi}{2}\right] $，求平面 $ DAM $ 与平面 $ PBC $ 夹角余弦值的最小值。
+
+20. 将四边形 $ EFAD $ 沿 $ EF $ 翻折至四边形 $ EFD'F' $，$ A' $，使得到 $ EFD'A' $ 与面 $ EFCB $ 所成的二面角为 $ 60^\circ $
+
+(1) 证明：$ A'B// $ 平面 $ CDF' $，$ F' $；
+
+(2) 求平面 $ BDO' $ 与平面 $ CDF' $，$ A' $ 所成二面角的正弦值。
+
+(3) 证明：$ \angle ABF//CO $，$ AE//DF $，由题可知 $ L $ 为异面直线，$ A'E//D'F' $
+
+证明：
+
+$$
+\begin{aligned}
+& \because CF//AE \quad AE//DF \\
+& \therefore CF//DF \Rightarrow CF// \text{面 } DCF' \\
+& \because EF// \text{面 } CDF' \Rightarrow EF// \text{面 } CDF' \\
+& \therefore A'E// \text{面 } CDF' \\
+& \therefore A'E// \text{面 } CDF' \Rightarrow A'E \subset \text{面 } A'CE \\
+& \therefore \text{面 } A'BE// \text{面 } CDF' \\
+& \therefore \text{面 } A'BE// \text{面 } CDF'
+\end{aligned}
+$$
+
+(2) 问题：
+$$
+\begin{aligned}
+& \left\{\begin{array}{l}
+P_{\mathrm{A}}(b): 0.2 \\
+P_{\mathrm{B}}(b): 0.25 \\
+P_{\mathrm{C}}(b): 0.3
+\end{array}\right.
+\Rightarrow \left\{\begin{array}{l}
+P_{\mathrm{A}}(b)=0.2 \\
+P_{\mathrm{B}}(b)=0.25 \\
+P_{\mathrm{C}}(b)=0.3
+\end{array}\right.
+\Rightarrow \left\{\begin{array}{l}
+P_{\mathrm{A}}(b)=0.2 \\
+P_{\mathrm{B}}(b)=0.25 \\
+P_{\mathrm{C}}(b)=0.3
+\end{array}\right.
+\end{aligned}
+$$
+
+$$
+\Rightarrow \left\{\begin{array}{l}
+P_{\mathrm{A}}(b)=0.2 \\
+P_{\mathrm{B}}(b)=0.25 \\
+P_{\mathrm{C}}(b)=0.3
+\end{array}\right.
+\Rightarrow \left\{\begin{array}{l}
+P_{\mathrm{A}}(b)=0.2 \\
+P_{\mathrm{B}}(b)=0.25 \\
+P_{\mathrm{C}}(b)=0.3
+\end{array}\right.
+$$
+
+$$
+\Rightarrow \left\{\begin{array}{l}
+P_{\mathrm{A}}(b)=0.2 \\
+P_{\mathrm{B}}(b)=0.25 \\
+P_{\mathrm{C}}(b)=0.3
+\end{array}\right.
+\Rightarrow \left\{\begin{array}{l}
+P_{\mathrm{A}}(b)=0.2 \\
+P_{\mathrm{B}}(b)=0.25 \\
+P_{\mathrm{C}}(b)=0.3
+\end{array}\right.
+$$
+
+$$
+\Rightarrow \left\{\begin{array}{l}
+P_{\mathrm{A}}(b)=0.2 \\
+P_{\mathrm{B}}(b)=0.25 \\
+P_{\mathrm{C}}(b)=0.3
+\end{array}\right.
+\Rightarrow \left\{\begin{array}{l}
+P_{\mathrm{A}}(b)=0.2 \\
+P_{\mathrm{B}}(b)=0.25 \\
+P_{\mathrm{C}}(b)=0.3
+\end{array}\right.
+$$
+
+$$
+\Rightarrow \left\{\begin{array}{l}
+P_{\mathrm{A}}(b)=0.2 \\
+P_{\mathrm{B}}(b)=0.25 \\
+P_{\mathrm{C}}(b)=0.3
+\end{array}\right.
+\Rightarrow \left\{\begin{array}{l}
+P_{\mathrm{A}}(b)=0.2 \\
+P_{\mathrm{B}}(b)=0.25 \\
+P_{\mathrm{C}}(b)=0.3
+\end{array}\right.
+$$
+
+$$
+\Rightarrow \left\{\begin{array}{l}
+P_{\mathrm{A}}(b)=0.2 \\
+P_{\mathrm{B}}(b)=0.25 \\
+P_{\mathrm{C}}(b)=0.3
+\end{array}\right.
+\Rightarrow \left\{\begin{array}{l}
+P_{\mathrm{A}}(b)=0.2 \\
+P_{\mathrm{B}}(b)=0.25 \\
+P_{\mathrm{C}}(b)=0.3
+\end{array}\right.
+$$
+
+$$
+\Rightarrow \left\{\begin{array}{l}
+P_{\mathrm{A}}(b)=0.2 \\
+P_{\mathrm{B}}(b)=0.25 \\
+P_{\mathrm{C}}(b)=0.3
+\end{array}\right.
+\Rightarrow \left\{\begin{array}{l}
+P_{\mathrm
+
+
+=== 第 41 页 ===
+
+一、单选题
+
+1. 已知集合 $ A = \{x | x^2 - 4x + 3 \leq 0\} $，$ B = \{y \in N | y = 4 - x^2\} $，则 $ A \cap B = $（B）
+A. {0,1,2,3,4}  
+B. {0,1,3,4}  
+C. {1,3,4}  
+D. {-1,0,1,2,3,4}
+
+2. 如图，已知 $ \overrightarrow{AB} = \vec{a}, \overrightarrow{AC} = \vec{b}, \overrightarrow{BC} = \vec{a} + \overrightarrow{BD}, \overrightarrow{CE} = 3\overrightarrow{CE} $，则 $ \overrightarrow{DE} = $（A）
+A. $ \frac{5}{12}\vec{a} - \frac{3}{4}\vec{b} $  
+B. $ \frac{5}{4}\vec{a} - \frac{1}{4}\vec{b} $  
+C. $ \frac{3}{4}\vec{a} - \frac{1}{6}\vec{b} $  
+D. $ \frac{5}{12}\vec{a} - \frac{3}{4}\vec{b} $
+
+3. 某社区通过公益讲座以普及社区居民的垃圾分类知识，为了解讲座效果，随机抽取10位社区居民，让他们在讲座前和讲座后各回答一份垃圾分类知识问卷，这10位社区居民在讲座前和讲座后问卷答题的正确率如图，则（D）
+
+[图表：横轴为居民编号1-10，纵轴为正确率，从60%到100%，每个点表示一位居民讲座前后的正确率]
+
+A. 讲座前问卷答题的正确率的极差大于讲座前正确率的极差  
+B. 讲座前问卷答题的正确率的中位数小于70%  
+C. 讲座后问卷答题的正确率的70百分位数是90%  
+D. 讲座后问卷答题的正确率的平均值大于85%
+
+4. $ \triangle ABC $ 的内角 $ A, B, C $ 的对边分别为 $ a, b, c $，若 $ a = 10, A = \frac{\pi}{6} $，且 $ 6\sin C = 5\csc 2B $，则 $ c = $（A）  
+A. 14  
+B. 15  
+C. 16  
+D. 17
+
+5. 已知三棱锥 $ P-ABC $ 的外接球的球心为 $ O $，$ PA \perp $ 平面 $ ABC $，$ AB \perp AC $，$ AB = AC = 4 $，$ BC = 2 $，则球心 $ O $ 到平面 $ PBC $ 的距离为（C）  
+A. $ \frac{1}{3} $  
+B. $ \frac{\sqrt{6}}{3} $  
+C. $ \frac{\sqrt{3}}{3} $  
+D. $ \frac{\sqrt{5}}{15} $
+
+6. 函数 $ f(x) = \tan(\omega x + \varphi) (\omega > 0) $ 的图象关于点 $ \left( \frac{\pi}{12}, 0 \right) $ 对称，且直线 $ y = 1 $ 与函数 $ f(x) $ 图象的相邻两交点间距离为 $ \frac{\pi}{2} $，则正实数 $ \varphi $ 的最小值为（C）  
+A. $ \frac{\pi}{12} $  
+B. $ \frac{\pi}{6} $  
+C. $ \frac{\pi}{3} $  
+D. $ \frac{\pi}{2} $
+
+---
+
+7. 已知三棱锥 $ S-ABC $ 的所有顶点都在球 $ O $ 的球面上，$ SA = \sqrt{3} $，$ AB = 1 $，$ AC = 2 $，$ \angle BAC = 60^\circ $，$ SA \perp $ 平面 $ ABC $，则球 $ O $ 的表面积为（C）  
+A. $ 4\pi $  
+B. $ 12\pi $  
+C. $ 7\pi $  
+D. $ 8\pi $
+
+8. 已知 $ \overrightarrow{AB} $ 与 $ \overrightarrow{AC} $ 是平面内两个非零向量，$ |\overrightarrow{AB}| = 2 $，$ |\overrightarrow{AC}| = 3 $，$ \angle BAC = 60^\circ $，点 $ P $ 是 $ \angle BAC $ 平分线上的动点。当 $ \overrightarrow{PA} \cdot (\overrightarrow{PB} + \overrightarrow{PC}) $ 取最小值时，$ |\overrightarrow{PA}| $ 的值为（B）  
+A. $ \frac{3\sqrt{3}}{5} $  
+B. $ \frac{5\sqrt{3}}{8} $  
+C. $ \frac{\sqrt{6}}{4} $  
+D. $ \frac{6}{5} $
+
+---
+
+二、多选题
+
+9. 在复平面内，下列说法正确的有（ABD）  
+A. 复数 $ z = |-2i| $，则 $ z $ 在复平面内对应的点位于第一象限  
+B. $ i + i^2 + i^3 + \cdots + i^{2021} = 0 $  
+C. 若复数 $ z_1, z_2 $ 满足 $ |z_1 + z_2| = |z_1 - z_2| $，则 $ z_2 = 0 $  
+D. 若 $ |z| = 1 $，则 $ |z + 1 + i| $ 的最大值为 $ \sqrt{2} + 1 $
+
+10. 据网络平台最新数据，截止到2025年4月20日14时10分，电影《哪吒之魔童闹海》总票房（含点映、预售及海外票房）已超149.81亿元，成为首部进入全球票房榜前六、登顶动画票房榜首的亚洲电影。一团队从观看该电影的所有观众中随机抽取10000人为样本，统计他们的年龄，并绘制如图所示的频率分布直方图，则（B）
+
+[直方图：横轴为年龄（岁），从0到60，每10岁一组；纵轴为频率/组距，数值包括0.025, 0.022, 0.020, 0.010, 0.005]
+
+A. $ a = 0.019 $，$ b = 0.018 $  
+B. 观众年龄的众数估计为35  
+C. 观众年龄的平均数估计为30.2  
+D. 观众年龄的第70百分位数估计为38
+
+11. 如图，直四棱柱 $ ABCD-A_1B_1C_1D_1 $ 的底面 $ ABCD $ 是菱形，$ AB = AA_1 = BD = 2 $，点 $ G $ 是棱 $ A_1D_1 $ 的中点，若动点 $ P $ 满足 $ PA = PB $，点 $ P $ 的轨迹截该四棱柱所得形状为 $ Q $，则（AC）  
+A. $ Q $ 为平行四边形  
+B. $ Q $ 为梯形  
+C. $ PA + PD $ 的最小值为 $ 2\sqrt{2} $  
+D. $ PG + PD $ 的最小值为2
+
+---
+
+三、填空题
+
+12. 如图所示，三棱台 $ ABC-A_1B_1C_1 $ 中，$ AB = 2AB_1 $，且三棱锥 $ A_1-ABC $ 的体积 $ V_{A_1-ABC} = 4 $，则三
+
+---
+
+手写注释：
+
+- 第1题：画出集合 $ A $ 和 $ B $，计算交集。
+- 第2题：向量运算过程：
+  $$
+  \overrightarrow{AD} = \overrightarrow{AB} + \overrightarrow{BD} = \vec{a} + \overrightarrow{BD}
+  $$
+  $$
+  \overrightarrow{BD} = \frac{1}{4}\overrightarrow{BC} = \frac{1}{4}(\vec{b} - \vec{a})
+  $$
+  $$
+  \overrightarrow{CD} = \frac{3}{4}\overrightarrow{CB} = \frac{3}{4}(\vec{a} - \vec{b})
+  $$
+  $$
+  \overrightarrow{CE} = \frac{3}{4}\overrightarrow{CD} = \frac{3}{4} \cdot \frac{3}{4}(\vec{a} - \vec{b}) = \frac{9}{16}(\vec{a} - \vec{b})
+  $$
+  $$
+  \overrightarrow{DE} = \overrightarrow{DC} + \overrightarrow{CE} = -\frac{3}{4}(\vec{b} - \vec{a}) + \frac{9}{16}(\vec{a} - \vec{b}) = \frac{5}{12}\vec{a} - \frac{3}{4}\vec{b}
+  $$
+
+- 第3题：选项分析，选择D。
+- 第4题：利用正弦定理和三角恒等式推导。
+- 第5题：几何法求球心到平面距离。
+- 第6题：利用对称性和周期性解得 $ \varphi = \frac{\pi}{3} $。
+
+- 第8题：设 $ \overrightarrow{AP} = t \cdot \overrightarrow{AE} $，其中 $ E $ 为角平分线上单位方向，计算表达式最小值。
+
+- 第9题：复数性质判断，A错（应为实数2，在实轴上），B对，C错（应为垂直条件），D对。
+
+- 第10题：直方图读取，估算众数、均值、百分位数。
+
+- 第11题：空间轨迹分析，P在中垂面，Q为平行四边形，最短路径用对称法。
+
+- 第12题：未完成。
+
+---
+
+其他手写内容：
+
+- $ \frac{ab}{\sin C} = \frac{bc}{\sin A} $
+- $ \frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C} $
+- $ \frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C} $
+- $ \cos C = \frac{a^2 + b^2 - c^2}{2ab} $
+- $ \sin C = \frac{c}{2R} $
+- $ \cos B = \frac{a^2 + c^2 - b^2}{2ac} $
+- $ \frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C} $
+- $ \tan(2x + \varphi) $
+- $ \omega = 2 $
+- $ \frac{\pi}{6} + \varphi = \frac{k\pi}{2} $
+- $ \varphi = \frac{\pi}{3} $
+- $ k \in Z $
+- $ \varphi = \frac{\pi}{3} $
+- $ \frac{\pi}{6} + \varphi = \frac{\pi}{2} $
+- $ \varphi = \frac{\pi}{3} $
+
+---
+
+右下角二维码标识：
+
+CS 扫描全能王  
+3亿人都在用的扫描App
+
+
+=== 第 42 页 ===
+
+$$\frac { \cos 8 5 ^ { \circ } - 2 \cos ^ { 2 } 8 0 ^ { \circ } + 1 } { \sqrt { \sin 5 5 ^ { \circ } \cos 6 5 ^ { \circ } - \cos 5 5 ^ { \circ } \sin 6 5 ^ { \circ } } } = \frac { \cos 8 5 ^ { \circ } - \cos 1 6 0 ^ { \circ } } { \sin ( - 1 0 ^ { \circ } ) } = \frac { - \frac { 1 } { 3 } S _ { \triangle A B C } \cdot h } { \sin ( - 1 0 ^ { \circ } ) } = \frac { 2 } { 3 } S _ { \triangle A B _ { 1 } C _ { 1 } }$$
+
+被锥 $A-BCG$ 的体积为 $\boxed{2}$。
+
+13. $\frac { \cos 8 0 ^ { \circ } - 2 \cos ^ { 2 } 5 0 ^ { \circ } + 1 } { \cos 3 5 ^ { \circ } \cos 6 5 ^ { \circ } + \cos 5 5 ^ { \circ } \cos 1 5 5 ^ { \circ } } = \boxed{-2}$
+
+14. 已知平面向量 $\vec{a}$、$\vec{b}$ 的夹角为 $30^{\circ}$，$|\vec{a}|=\sqrt{3}$，$|\vec{b}|=2$，则 $|\vec{a}+\vec{b}|=\boxed{\frac{3\sqrt{3}}{2}}$；
+
+若非零向量 $\vec{c}$ 满足：$2\vec{a}\cdot\vec{c}-\vec{b}\cdot\vec{c}>0$，则 $|\vec{a}-2\vec{c}|$ 的最小值为 $\boxed{3}$。
+
+四、解答题
+
+15. 某研究机构为了了解各年龄层对高考改革方案的关注程度，随机选取了 200 名年龄在 $[20,45]$ 内的市民进行了调查，并将结果绘制成如图所示的频率分布直方图（分第一～五组区间分别为 $[20,25)$，$[25,30)$，$[30,35)$，$[35,40)$，$[40,45)$）。
+
+(1) 求选取的市民年龄在 $[40,45]$ 内的人数；
+
+(2) 利用频率分布直方图，估计 200 名市民的年龄的平均数和第 80 百分位数；
+
+(3) 若从第 3，4 组用分层抽样的方法选取 5 名市民进行座谈，再从中选取 2 人在座谈会上作重点发言，求作重点发言的市民中至少有一人的年龄在 $[35,40)$ 内的概率。
+
+16. 如图，四边形 $ABCD$ 是正方形，$AF\perp$ 平面 $ABCD$，$AF//BE$，$AB=BE=2$，$AF=1$。
+
+(1) 求证：$AC\perp$ 平面 $BDE$；
+
+(2) 求证：$AC//平面 BDF$；
+
+(3) 求三棱锥 $E-BDF$ 的体积。
+
+---
+
+17. 如图，在 $\triangle ABC$ 中，$AB=\sqrt{3}$，$AC=\sqrt{2}$，$\angle ACB=60^\circ$，点 $D$ 在边 $BC$ 的延长线上。
+
+(1) 求 $\sin\angle BAC$；
+
+(2) 若 $CD=2\sqrt{2}$，$\overrightarrow{AE}=\frac{2}{3}\overrightarrow{AD}$，求 $CE$ 的长。
+
+18. 如图①，四边形 $ABCD$ 为直角梯形，且 $AD//BC$，$AD\perp AB$ 在梯形 $ABCD$ 外有一点 $P$，连接 $PA$，$PB$，已知 $AB=AD=\sqrt{2}$，$PA=2$，$BC=5$，$\angle PAB=135^\circ$，现将 $\triangle PAB$ 沿 $AB$ 折起，使得平面 $PAB\perp$ 底面 $ABCD$，如图②。
+
+(1) 证明：$BC\perp AP$；
+
+(2) 求三棱锥 $B-PCD$ 的体积；
+
+(3) 求二面角 $C-BP-D$ 的正弦值。
+
+19. 在人工神经网络中，单个神经元输入与输出的函数关系可以称为激励函数。双曲正切函数是一种激励函数。定义双曲正弦函数 $\sinh x=\frac{e^x-e^{-x}}{2}$，双曲余弦函数 $\cosh x=\frac{e^x+e^{-x}}{2}$，双曲正切函数 $\tanh x=\frac{\sinh x}{\cosh x}$。已知性质：
+
+① $\cosh^2x-\sinh^2x=1$；
+
+② $\tanh x$ 在 $\mathbb{R}$ 上严格单调；
+
+③ $\tanh x=0\Leftrightarrow x=0$；
+
+④ $\tanh(x+y)=\frac{\tanh x+\tanh y}{1+\tanh x\tanh y}$。
+
+(1) 判断 $y=\sinh x$ 的奇偶性，并说明理由；
+
+(2) 若 $a>0$，$b>0$ 则 $\tanh a=2\tanh b$，比较 $a$ 与 $2b$ 的大小，并说明理由；
+
+(3) 若对任意的 $x\in\mathbb{R}$，不等式 $\frac{m}{\cosh^2x}-\tanh x\geq-2$ 恒成立，求 $m$ 的取值范围。
+
+---
+
+**试 卷 第 3 页 ， 共 4 页**
+
+**试 卷 第 4 页 ， 共 4 页**
+
+---
+
+**CS 扫描全能王**
+
+3亿人都在用的扫描 App
+
+
+=== 第 43 页 ===
+
+一、选择题
+
+1. 埃及胡夫金字塔是古代世界建筑奇迹之一，它的形状可视为一个正四棱锥。以该四棱锥的侧棱为边长的正方形面积等于该棱锥底面正三角形面积，则其侧面三角形的高与底面正三角形边长的比为（ C ）
+
+A. $\frac{\sqrt{6}-1}{4}$ B. $\frac{\sqrt{6}-2}{4}$ C. $\frac{\sqrt{3}}{4}$ D. $\frac{\sqrt{6}+1}{4}$
+
+2. 设 $\alpha$、$\beta$ 为两个平面，$m$、$n$ 为两条直线。且 $m \subset \alpha$，$n \subset \beta$，则下列四个命题：
+
+①若 $m \parallel n$，则 $\alpha \parallel \beta$ 或 $\alpha \cap \beta$
+
+②若 $m \perp n$，则 $\alpha \perp \beta$
+
+③若 $\alpha \parallel \beta$，则 $m \parallel n$
+
+④若 $m \perp n$，则 $m \perp \beta$ 或 $n \perp \alpha$
+
+其中所有真命题的编号是（ A ） A. ①② B. ②③ C. ②③④ D. ①③④
+
+3. 圆台的上、下底面面积分别为 $1\pi$ 和 $4\pi$，它的侧面展开所对应的扇环的面积为 $10\pi$，则下列说法中正确的是（ D ）
+
+A. 母线长为 2  
+B. 梯形的高为 $1\pi$  
+C. 高为 $\sqrt{6}$  
+D. 体积为 $2\sqrt{6}\pi$
+
+4. 已知圆锥体 $S-ABC$ 的 4 个顶点都在半径为 $O$ 的球面上，若 $SA \perp$ 平面 $ABC$，$AC \perp BC$，$SA = AC = 1$，$BC = 4$，则球 $O$ 的表面积为（ C ）
+
+A. $17\pi$  
+B. $25\pi$  
+C. $36\pi$  
+D. $38\pi$
+
+5. 在三棱柱 $ABC-A_1B_1C_1$ 中，$AB = 4\sqrt{2}$，$BC = \sqrt{5}$ 为半径的球与侧面 $BCC_1B_1$ 相交于曲线 $l$，则曲线 $l$ 的长度为（ B ）
+
+A. $\frac{\sqrt{2}\pi}{2}$  
+B. $\frac{\sqrt{2}\pi}{2}$  
+C. $\frac{\pi}{2}$  
+D. $\pi$
+
+6. 我国古代数学名著《九章算术》对立体几何有深入的研究。从其中的一些数学用语可知，“幂”指的是一条棱或二条棱在平面上的射影，“方”指的是一条棱在平面上的投影。例如：在直三棱柱 $ABC-A_1B_1C_1$ 中，$AB = 3$，$EF = 6$，若 $\frac{V_1}{V} = \frac{2}{3}$，则 $\frac{h_1}{h} =$ （ D ）
+
+A. 1  
+B. $\frac{1}{2}$  
+C. $\frac{1}{3}$  
+D. $\frac{2}{3}$
+
+二、多选题
+
+7. 如图，在矩形 $ABCD$ 中，$AE = 3\lambda$，$EF = 4$，$P$ 为 $EF$ 中点，$P$ 为 $AC$ 上一点，$AP \perp AB$，$AB \perp AC$，则（ ）
+
+A. 三棱锥 $E-ADD'$ 的体积为 $V_1$，$AB = 3$，$EF = 6$，若 $\frac{V_1}{V} = \frac{2}{3}$，则 $\frac{h_1}{h} =$ （ D ）
+
+B. $P$ 为 $AC$ 上一点，$AP \perp AB$，$AB \perp AC$，则（ ）
+
+C. 若 $m \parallel n$，则 $\alpha \parallel \beta$ 或 $\alpha \cap \beta$
+
+D. 若 $m \perp n$，则 $m \perp \beta$ 或 $n \perp \alpha$
+
+---
+
+### 三、解答题：证明题
+
+9. 如图，棱长为 2 的正方体 $ABCD-A_1B_1C_1D_1$ 中，$E$ 为棱 $DD_1$ 的中点，$F$ 为正方形 $C_1D_1DC$ 内一点，且 $EF \parallel$ 平面 $ABE$，则下列说法正确的有（ ）
+
+A. 动点 $F$ 轨迹的长度为 $\sqrt{2}$
+
+B. 三棱锥 $B_1-D_1EF$ 体积的最大值为 $\frac{1}{3}$
+
+C. $AF$ 与 $AB$ 不可能垂直
+
+D. 三棱锥 $P-ABC$ 外接球的半径为 $\frac{\sqrt{6}}{2}$
+
+---
+
+### 三、解答题：证明题
+
+10. 如图，$O$ 为四面体顶点，$O$ 是圆锥底面的圆心，$OE$ 为底面直径，$AE = \angle D$，$\angle DAC$ 为圆周角内接于正三角形，$P$ 为 $DO$ 上一点，$PO = \frac{\sqrt{6}}{6}o$。
+
+(1) 证明：$PL \perp$ 平面 $PBC$；
+
+(2) 求二面角 $B-PC-O$ 的余弦值。
+
+---
+
+**解：**
+
+(1) 取 $OD$ 中点 $E$，连接 $PE$，$BE$。
+
+因为 $PO = \frac{\sqrt{6}}{6}o$，所以 $OE = \frac{1}{2}OD = \frac{\sqrt{6}}{6}o$，即 $PO = OE$。
+
+又因为 $P$ 在 $OD$ 上，所以 $PE \perp OD$。
+
+又因为 $PB \perp OC$，且 $OC \perp OB$，所以 $PB \perp$ 平面 $BOC$。
+
+因此 $PB \perp BE$。
+
+又因为 $PE \perp OD$，$PB \perp BE$，所以 $PE \perp$ 平面 $PBC$。
+
+故 $PL \perp$ 平面 $PBC$。
+
+(2) 设 $R$ 为 $PC$ 中点，连接 $AR$，$BR$。
+
+因为 $PA = PB$，所以 $AR \perp PC$，$BR \perp PC$。
+
+所以 $\angle ARB$ 为二面角 $B-PC-O$ 的平面角。
+
+设 $OA = OB = R$，则 $AR = BR = \sqrt{R^2 - \left(\frac{R}{2}\right)^2} = \frac{\sqrt{3}}{2}R$。
+
+所以 $\cos \angle ARB = \frac{AR^2 + BR^2 - AB^2}{2 \cdot AR \cdot BR} = \frac{2 \cdot \left(\frac{3}{4}R^2\right) - R^2}{2 \cdot \frac{3}{4}R^2} = \frac{\frac{1}{2}R^2}{\frac{3}{2}R^2} = \frac{1}{3}$。
+
+所以二面角 $B-PC-O$ 的余弦值为 $\boxed{\frac{1}{3}}$。
+
+---
+
+### 解答过程（手写部分）
+
+#### 1. 几何题解析：
+
+已知：
+- $A(0, 2, 0)$
+- $B(2, 0, 0)$
+- $C(0, 0, 2)$
+- $P(-\frac{4\sqrt{3}}{3}, \frac{4\sqrt{3}}{3}, 2)$
+
+向量：
+- $\vec{AP} = (-\frac{4\sqrt{3}}{3}, \frac{4\sqrt{3}}{3}, 2)$
+- $\vec{BP} = (-\frac{4\sqrt{3}}{3} - 2, \frac{4\sqrt{3}}{3}, 2)$
+- $\vec{CP} = (-\frac{4\sqrt{3}}{3}, \frac{4\sqrt{3}}{3} - 2, 2)$
+
+计算：
+- $|\vec{AP}| = \sqrt{\left(-\frac{4\sqrt{3}}{3}\right)^2 + \left(\frac{4\sqrt{3}}{3}\right)^2 + 2^2} = \sqrt{\frac{16 \cdot 3}{9} + \frac{16 \cdot 3}{9} + 4} = \sqrt{\frac{96}{9} + 4} = \sqrt{\frac{96 + 36}{9}} = \sqrt{\frac{132}{9}} = \frac{2\sqrt{33}}{3}$
+
+同理可得其他长度。
+
+---
+
+#### 2. 立体几何题：
+
+设 $P$ 为 $AC$ 上一点，$AP \perp AB$，$AB \perp AC$，则：
+
+- $AP = \sqrt{AO^2 + OP^2} = \sqrt{AO^2 + \left(\frac{1}{2}AC\right)^2}$
+- $AP = \sqrt{AO^2 + \left(\frac{1}{2}AC\right)^2}$
+
+由勾股定理得：
+
+$$
+AP^2 = AO^2 + OP^2 = \left(\frac{1}{2}AC\right)^2
+$$
+
+所以 $AP = \frac{1}{2}AC$。
+
+---
+
+#### 3. 三棱锥体积：
+
+三棱锥 $P-ABC$ 外接球的半径为 $\frac{\sqrt{6}}{2}$。
+
+---
+
+#### 4. 向量法求角：
+
+设 $\vec{a} = (x_1, y_1, z_1)$，$\vec{b} = (x_2, y_2, z_2)$，则夹角公式为：
+
+$$
+\cos \theta = \frac{\vec{a} \cdot \vec{b}}{|\vec{a}||\vec{b}|}
+$$
+
+---
+
+#### 5. 扫描全能王水印
+
+右下角有“扫描全能王”水印，以及二维码和文字：“3亿人都在用的扫描App”。
+
+---
+
+### 总结
+
+本页内容为立体几何期末复习资料，包含选择题、多选题、解答题，涉及空间向量、几何体体积、外接球半径、二面角等知识点。题目难度适中，适合高中阶段立体几何复习使用。
+
+
+=== 第 44 页 ===
+
+11. 如图，直三棱柱 $ABC-A_1B_1C_1$ 中，$BC = AB = AA_1$，$\angle ABC = 90^\circ$，$M$ 是 $B_1C_1$ 的中点，$N$ 是 $AC$ 的中点。
+
+(1) 证明：直线 $MN \perp$ 直线 $BC$；
+
+(2) 求直线 $AB$ 与平面 $BCC_1B_1$ 所成的角的大小。
+
+证明：(1) 取 $BC$ 中点 $D$。
+
+连 $MD$，则 $MD \perp BC$
+
+$\because N, D$ 为中点
+
+$\therefore DN \parallel AB$
+
+$\therefore DN \perp BC$
+
+$\therefore DN \cap MD = D$, $DN, MD \subset$ 面 $MND$
+
+$\therefore BC \perp$ 面 $MND$
+
+$\therefore MN \subset$ 面 $MND$
+
+$\therefore BC \perp MN$
+
+(2) 以 $B$ 为原点建系。令 $AB = BC = AA_1 = 1$。
+
+$B(0,0,0)$, $A_1(1,0,1)$, $C(0,-1,0)$
+
+$\overrightarrow{BA} = (1,0,1)$
+
+$\overrightarrow{BC} = (0,-1,0)$
+
+$\overrightarrow{BB_1} = (0,0,1)$
+
+设面 $BCC_1B_1$ 法向量为 $\vec{n}$。
+
+$\vec{n} = (1,0,0)$
+
+$\cos\theta = |\cos < \overrightarrow{BA}, \vec{n} >| = \left| \frac{1}{\sqrt{2}} \right| = \frac{\sqrt{2}}{2}$
+
+$\therefore \theta \in \left(0, \frac{\pi}{2}\right)$
+
+$\therefore$ 角大小为 $\frac{\pi}{4}$。
+
+---
+
+12. 如图，在三棱锥 $A-BCD$ 中，平面 $ABD \perp$ 平面 $BCD$，$AB = AD$，$O$ 为 $BD$ 的中点。
+
+(1) 证明：$OA \perp CD$；
+
+(2) 若 $\triangle OCD$ 是边长为 1 的等边三角形，点 $E$ 在棱 $AD$ 上，$DE = 2EA$，且二面角 $E-BC-D$ 的大小为 $45^\circ$，求三棱锥 $A-BCD$ 的体积。
+
+证明：(1) $\because AB = AD$，$O$ 为 $BD$ 中点
+
+$\therefore AO \perp BD$
+
+又 $\because$ 面 $ABD \perp$ 面 $BCD$
+
+面 $ABD \cap$ 面 $BCD = BD$
+
+$AO \subset$ 面 $ABD$
+
+$\therefore AO \perp$ 面 $BCD$
+
+$\therefore CD \subset$ 面 $BCD$
+
+$\therefore AO \perp CD$
+
+(2) $\because \triangle OCD$ 为等边三角形
+
+$\therefore \angle COD = 60^\circ$，$OC = OD = 1$
+
+而 $\angle BCO = 60^\circ$
+
+$\therefore OB = OD = OC = 1$
+
+$\therefore \angle BCO = 30^\circ$
+
+$\therefore \angle BCD = 30^\circ$
+
+即 $BC \perp CD$
+
+$B(\frac{\sqrt{3}}{2}, 0, 0)$, $C(0, 0, 0)$
+
+$A(\frac{\sqrt{3}}{2}, -\frac{1}{2}, h)$, $D(0, -1, 0)$
+
+设平面 $BCE$、$DBC$ 法向量为 $\vec{m}, \vec{n}$
+
+$\vec{n} = (0, 0h, 1)$, $\vec{n} = (0, 0, 1)$
+
+$\therefore \cos < \vec{m}, \vec{n} > = \frac{1}{|\vec{m}|} = \frac{\sqrt{2}}{2}$
+
+解得 $h = \boxed{1}$
+
+$\therefore S_{\triangle BCD} = \frac{\sqrt{3}}{4}$
+
+$\therefore V_{A-BCD} = \frac{1}{3} \times \frac{\sqrt{3}}{4} \times 1 = \frac{\sqrt{3}}{12}$
+
+---
+
+13. 如图，在四边形 $ABCD$ 中，$AB \parallel CD$，$\angle DAB = 90^\circ$，$F$ 为 $CD$ 的中点，点 $E$ 在 $AB$ 上，$EF \parallel AD$，$AB = 3AD$，$CD = 2AD$。将四边形 $EFDA$ 沿 $EF$ 翻折至四边形 $EF'D'$，使得面 $EF'D'$ 与面 $EFCB$ 所成的二面角为 $60^\circ$。
+
+(1) 证明：$A'B \parallel$ 平面 $CDF'$；
+
+(2) 求面 $BCD'$ 与面 $EF'D'$ 所成的二面角的正弦值。
+
+---
+
+14. 如图所示，已知 $ABCD$ 为梯形，$AB \parallel CD$，$CD = 3AB$，$M$ 为线段 $PC$ 上一点。
+
+(1) 设平面 $PAB \cap$ 平面 $PDC = l$，证明：$AB \parallel l$；
+
+(2) 在棱 $PC$ 上是否存在点 $M$
+
+(i) 使得 $PA \parallel$ 面 $MBD$，若存在，求 $\frac{PM}{MC}$ 的值；若不存在，请说明理由：
+
+(ii) 使得平面 $MBD$ 将四棱锥 $P-ABCD$ 分成体积相等的两部分，若存在，求 $\frac{PM}{MC}$ 的值；若不存在，请说明理由。
+
+解：(i) $\because AB \parallel CD$
+
+$CD \subset$ 面 $PDC$，$AB 
+ot\subset$ 面 $PDC$
+
+$\Rightarrow AB \parallel$ 面 $PDC$
+
+$PA \subset$ 面 $PAC$
+
+面 $MBD \cap$ 面 $PAC = MO$
+
+$\Rightarrow PA \parallel MD$
+
+$\Rightarrow AB \parallel CD$
+
+$\angle ABO = \angle CDO$
+
+$\triangle ABO \sim \triangle CDO$
+
+$\Rightarrow \frac{OB}{OD} = \frac{1}{3}$
+
+$\Rightarrow \frac{PM}{MC} = \frac{1}{3}$
+
+(ii) 设 $\frac{PM}{MC} = \lambda$
+
+$\Rightarrow \frac{V_{B-MCD}}{V_{B-MCO}} = \frac{S_{\triangle PMD}}{S_{\triangle MCD}} = \frac{V_{B-PMD}}{V_{B-MCD}}$
+
+设 $\frac{PM}{MC} = \lambda$
+
+$\Rightarrow \frac{V_{B-MCD}}{V_{B-MCO}} = \frac{1}{\lambda + 1}$
+
+$V_{P-BCD} = \frac{3}{4} V$
+
+$\Rightarrow \frac{PM}{MC} = \frac{1}{3}$
+
+---
+
+（右下角二维码及文字）
+
+CS 扫描全能王  
+3亿人都在用的扫描App

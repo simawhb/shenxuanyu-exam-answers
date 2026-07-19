@@ -1,0 +1,73 @@
+=== 第 42 页 ===
+
+$$\frac { \cos 8 5 ^ { \circ } - 2 \cos ^ { 2 } 8 0 ^ { \circ } + 1 } { \sqrt { \sin 5 5 ^ { \circ } \cos 6 5 ^ { \circ } - \cos 5 5 ^ { \circ } \sin 6 5 ^ { \circ } } } = \frac { \cos 8 5 ^ { \circ } - \cos 1 6 0 ^ { \circ } } { \sin ( - 1 0 ^ { \circ } ) } = \frac { - \frac { 1 } { 3 } S _ { \triangle A B C } \cdot h } { \sin ( - 1 0 ^ { \circ } ) } = \frac { 2 } { 3 } S _ { \triangle A B _ { 1 } C _ { 1 } }$$
+
+被锥 $A-BCG$ 的体积为 $\boxed{2}$。
+
+13. $\frac { \cos 8 0 ^ { \circ } - 2 \cos ^ { 2 } 5 0 ^ { \circ } + 1 } { \cos 3 5 ^ { \circ } \cos 6 5 ^ { \circ } + \cos 5 5 ^ { \circ } \cos 1 5 5 ^ { \circ } } = \boxed{-2}$
+
+14. 已知平面向量 $\vec{a}$、$\vec{b}$ 的夹角为 $30^{\circ}$，$|\vec{a}|=\sqrt{3}$，$|\vec{b}|=2$，则 $|\vec{a}+\vec{b}|=\boxed{\frac{3\sqrt{3}}{2}}$；
+
+若非零向量 $\vec{c}$ 满足：$2\vec{a}\cdot\vec{c}-\vec{b}\cdot\vec{c}>0$，则 $|\vec{a}-2\vec{c}|$ 的最小值为 $\boxed{3}$。
+
+四、解答题
+
+15. 某研究机构为了了解各年龄层对高考改革方案的关注程度，随机选取了 200 名年龄在 $[20,45]$ 内的市民进行了调查，并将结果绘制成如图所示的频率分布直方图（分第一～五组区间分别为 $[20,25)$，$[25,30)$，$[30,35)$，$[35,40)$，$[40,45)$）。
+
+(1) 求选取的市民年龄在 $[40,45]$ 内的人数；
+
+(2) 利用频率分布直方图，估计 200 名市民的年龄的平均数和第 80 百分位数；
+
+(3) 若从第 3，4 组用分层抽样的方法选取 5 名市民进行座谈，再从中选取 2 人在座谈会上作重点发言，求作重点发言的市民中至少有一人的年龄在 $[35,40)$ 内的概率。
+
+16. 如图，四边形 $ABCD$ 是正方形，$AF\perp$ 平面 $ABCD$，$AF//BE$，$AB=BE=2$，$AF=1$。
+
+(1) 求证：$AC\perp$ 平面 $BDE$；
+
+(2) 求证：$AC//平面 BDF$；
+
+(3) 求三棱锥 $E-BDF$ 的体积。
+
+---
+
+17. 如图，在 $\triangle ABC$ 中，$AB=\sqrt{3}$，$AC=\sqrt{2}$，$\angle ACB=60^\circ$，点 $D$ 在边 $BC$ 的延长线上。
+
+(1) 求 $\sin\angle BAC$；
+
+(2) 若 $CD=2\sqrt{2}$，$\overrightarrow{AE}=\frac{2}{3}\overrightarrow{AD}$，求 $CE$ 的长。
+
+18. 如图①，四边形 $ABCD$ 为直角梯形，且 $AD//BC$，$AD\perp AB$ 在梯形 $ABCD$ 外有一点 $P$，连接 $PA$，$PB$，已知 $AB=AD=\sqrt{2}$，$PA=2$，$BC=5$，$\angle PAB=135^\circ$，现将 $\triangle PAB$ 沿 $AB$ 折起，使得平面 $PAB\perp$ 底面 $ABCD$，如图②。
+
+(1) 证明：$BC\perp AP$；
+
+(2) 求三棱锥 $B-PCD$ 的体积；
+
+(3) 求二面角 $C-BP-D$ 的正弦值。
+
+19. 在人工神经网络中，单个神经元输入与输出的函数关系可以称为激励函数。双曲正切函数是一种激励函数。定义双曲正弦函数 $\sinh x=\frac{e^x-e^{-x}}{2}$，双曲余弦函数 $\cosh x=\frac{e^x+e^{-x}}{2}$，双曲正切函数 $\tanh x=\frac{\sinh x}{\cosh x}$。已知性质：
+
+① $\cosh^2x-\sinh^2x=1$；
+
+② $\tanh x$ 在 $\mathbb{R}$ 上严格单调；
+
+③ $\tanh x=0\Leftrightarrow x=0$；
+
+④ $\tanh(x+y)=\frac{\tanh x+\tanh y}{1+\tanh x\tanh y}$。
+
+(1) 判断 $y=\sinh x$ 的奇偶性，并说明理由；
+
+(2) 若 $a>0$，$b>0$ 则 $\tanh a=2\tanh b$，比较 $a$ 与 $2b$ 的大小，并说明理由；
+
+(3) 若对任意的 $x\in\mathbb{R}$，不等式 $\frac{m}{\cosh^2x}-\tanh x\geq-2$ 恒成立，求 $m$ 的取值范围。
+
+---
+
+**试 卷 第 3 页 ， 共 4 页**
+
+**试 卷 第 4 页 ， 共 4 页**
+
+---
+
+**CS 扫描全能王**
+
+3亿人都在用的扫描 App

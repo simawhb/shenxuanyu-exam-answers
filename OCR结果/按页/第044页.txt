@@ -1,0 +1,161 @@
+=== 第 44 页 ===
+
+11. 如图，直三棱柱 $ABC-A_1B_1C_1$ 中，$BC = AB = AA_1$，$\angle ABC = 90^\circ$，$M$ 是 $B_1C_1$ 的中点，$N$ 是 $AC$ 的中点。
+
+(1) 证明：直线 $MN \perp$ 直线 $BC$；
+
+(2) 求直线 $AB$ 与平面 $BCC_1B_1$ 所成的角的大小。
+
+证明：(1) 取 $BC$ 中点 $D$。
+
+连 $MD$，则 $MD \perp BC$
+
+$\because N, D$ 为中点
+
+$\therefore DN \parallel AB$
+
+$\therefore DN \perp BC$
+
+$\therefore DN \cap MD = D$, $DN, MD \subset$ 面 $MND$
+
+$\therefore BC \perp$ 面 $MND$
+
+$\therefore MN \subset$ 面 $MND$
+
+$\therefore BC \perp MN$
+
+(2) 以 $B$ 为原点建系。令 $AB = BC = AA_1 = 1$。
+
+$B(0,0,0)$, $A_1(1,0,1)$, $C(0,-1,0)$
+
+$\overrightarrow{BA} = (1,0,1)$
+
+$\overrightarrow{BC} = (0,-1,0)$
+
+$\overrightarrow{BB_1} = (0,0,1)$
+
+设面 $BCC_1B_1$ 法向量为 $\vec{n}$。
+
+$\vec{n} = (1,0,0)$
+
+$\cos\theta = |\cos < \overrightarrow{BA}, \vec{n} >| = \left| \frac{1}{\sqrt{2}} \right| = \frac{\sqrt{2}}{2}$
+
+$\therefore \theta \in \left(0, \frac{\pi}{2}\right)$
+
+$\therefore$ 角大小为 $\frac{\pi}{4}$。
+
+---
+
+12. 如图，在三棱锥 $A-BCD$ 中，平面 $ABD \perp$ 平面 $BCD$，$AB = AD$，$O$ 为 $BD$ 的中点。
+
+(1) 证明：$OA \perp CD$；
+
+(2) 若 $\triangle OCD$ 是边长为 1 的等边三角形，点 $E$ 在棱 $AD$ 上，$DE = 2EA$，且二面角 $E-BC-D$ 的大小为 $45^\circ$，求三棱锥 $A-BCD$ 的体积。
+
+证明：(1) $\because AB = AD$，$O$ 为 $BD$ 中点
+
+$\therefore AO \perp BD$
+
+又 $\because$ 面 $ABD \perp$ 面 $BCD$
+
+面 $ABD \cap$ 面 $BCD = BD$
+
+$AO \subset$ 面 $ABD$
+
+$\therefore AO \perp$ 面 $BCD$
+
+$\therefore CD \subset$ 面 $BCD$
+
+$\therefore AO \perp CD$
+
+(2) $\because \triangle OCD$ 为等边三角形
+
+$\therefore \angle COD = 60^\circ$，$OC = OD = 1$
+
+而 $\angle BCO = 60^\circ$
+
+$\therefore OB = OD = OC = 1$
+
+$\therefore \angle BCO = 30^\circ$
+
+$\therefore \angle BCD = 30^\circ$
+
+即 $BC \perp CD$
+
+$B(\frac{\sqrt{3}}{2}, 0, 0)$, $C(0, 0, 0)$
+
+$A(\frac{\sqrt{3}}{2}, -\frac{1}{2}, h)$, $D(0, -1, 0)$
+
+设平面 $BCE$、$DBC$ 法向量为 $\vec{m}, \vec{n}$
+
+$\vec{n} = (0, 0h, 1)$, $\vec{n} = (0, 0, 1)$
+
+$\therefore \cos < \vec{m}, \vec{n} > = \frac{1}{|\vec{m}|} = \frac{\sqrt{2}}{2}$
+
+解得 $h = \boxed{1}$
+
+$\therefore S_{\triangle BCD} = \frac{\sqrt{3}}{4}$
+
+$\therefore V_{A-BCD} = \frac{1}{3} \times \frac{\sqrt{3}}{4} \times 1 = \frac{\sqrt{3}}{12}$
+
+---
+
+13. 如图，在四边形 $ABCD$ 中，$AB \parallel CD$，$\angle DAB = 90^\circ$，$F$ 为 $CD$ 的中点，点 $E$ 在 $AB$ 上，$EF \parallel AD$，$AB = 3AD$，$CD = 2AD$。将四边形 $EFDA$ 沿 $EF$ 翻折至四边形 $EF'D'$，使得面 $EF'D'$ 与面 $EFCB$ 所成的二面角为 $60^\circ$。
+
+(1) 证明：$A'B \parallel$ 平面 $CDF'$；
+
+(2) 求面 $BCD'$ 与面 $EF'D'$ 所成的二面角的正弦值。
+
+---
+
+14. 如图所示，已知 $ABCD$ 为梯形，$AB \parallel CD$，$CD = 3AB$，$M$ 为线段 $PC$ 上一点。
+
+(1) 设平面 $PAB \cap$ 平面 $PDC = l$，证明：$AB \parallel l$；
+
+(2) 在棱 $PC$ 上是否存在点 $M$
+
+(i) 使得 $PA \parallel$ 面 $MBD$，若存在，求 $\frac{PM}{MC}$ 的值；若不存在，请说明理由：
+
+(ii) 使得平面 $MBD$ 将四棱锥 $P-ABCD$ 分成体积相等的两部分，若存在，求 $\frac{PM}{MC}$ 的值；若不存在，请说明理由。
+
+解：(i) $\because AB \parallel CD$
+
+$CD \subset$ 面 $PDC$，$AB 
+ot\subset$ 面 $PDC$
+
+$\Rightarrow AB \parallel$ 面 $PDC$
+
+$PA \subset$ 面 $PAC$
+
+面 $MBD \cap$ 面 $PAC = MO$
+
+$\Rightarrow PA \parallel MD$
+
+$\Rightarrow AB \parallel CD$
+
+$\angle ABO = \angle CDO$
+
+$\triangle ABO \sim \triangle CDO$
+
+$\Rightarrow \frac{OB}{OD} = \frac{1}{3}$
+
+$\Rightarrow \frac{PM}{MC} = \frac{1}{3}$
+
+(ii) 设 $\frac{PM}{MC} = \lambda$
+
+$\Rightarrow \frac{V_{B-MCD}}{V_{B-MCO}} = \frac{S_{\triangle PMD}}{S_{\triangle MCD}} = \frac{V_{B-PMD}}{V_{B-MCD}}$
+
+设 $\frac{PM}{MC} = \lambda$
+
+$\Rightarrow \frac{V_{B-MCD}}{V_{B-MCO}} = \frac{1}{\lambda + 1}$
+
+$V_{P-BCD} = \frac{3}{4} V$
+
+$\Rightarrow \frac{PM}{MC} = \frac{1}{3}$
+
+---
+
+（右下角二维码及文字）
+
+CS 扫描全能王  
+3亿人都在用的扫描App

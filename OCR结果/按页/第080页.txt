@@ -1,0 +1,34 @@
+=== 第 80 页 ===
+
+6. 工厂里有一套物料分拣装置, 弧形筛料槽内半径 $R=10 \mathrm{~m}$ 的光滑圆弧, 料槽左侧斜面固定一顷长位于 A 点的弹簧, A 点高度 $h_{0}=0.02 \mathrm{~m}$, 工件经光滑槽 AB 段输送到达长度为 $L=0.2 \mathrm{~m}$、顺时针转动的水平传送带上, 圆弧槽与传送带平滑连接, 经传送带工件被送至长度 $s=0.2 \mathrm{~m}$ 的粗糙水平面 CD 段, D 点右侧的光滑水平面上放置质量 $M=0.8 \mathrm{~kg}$ 的缓冲木块, 光滑圆弧面 EF 为半径 $R=0.2 \mathrm{~m}$ 的四分之一圆周, 现将 $m=0.2 \mathrm{~kg}$ 的工件从 A 点自由释放, 发现工件恰好在传送带上未留下滑痕, 工件与传送带及 CD 段之间的动摩擦因数均为 $\mu=0.5$, 工作可视为质点, 不计空气阻力, 传送带速度保持恒定。 $(g=10 \mathrm{~m} / \mathrm{s}^{2}, \pi=3.14, \cos 5^{\circ}=0.995)$
+
+(1) 求工件经过 B 点时轨道对工件支持力的大小;
+
+(2) 求工件从 A 点出发到停止运动过程中所经历的时间;
+
+(3) 若压缩弹簧, 将工件从 A 点沿圆弧弹出, 已知弹簧的弹性势能 $E_{\mathrm{p}}=1.9 \mathrm{J}$, 全部转化为工件的动能, 求工件最终停止的位置。
+
+解: (1) 由动能定理:
+$$
+\frac{1}{2} m v_{B}^{2}=m g h_{0}
+$$
+解得 $v_{B}=1 \mathrm{~m} / \mathrm{s}$.
+由 $\quad F_{N}-m g=m \frac{v_{B}^{2}}{R}$
+则 $F_{N}=m g+m \frac{v_{B}^{2}}{R}=2.02 \mathrm{~N}$
+(2) $\cos \alpha=\frac{h_{0}}{R_{0}}=0.995$.
+$\alpha<5^{\circ}$
+A $\rightarrow$ B: 类射器
+$t_{1}=\frac{v_{B}}{g}=\frac{1}{g}=\frac{1}{10} \times 2 \sqrt{\frac{R_{0}}{g}}=1.57 \mathrm{~s}$.
+B $\rightarrow$ C: 匀速: $t_{2}=\frac{L_{B C}}{v_{B}}=0.2 \mathrm{~s}$.
+C $\rightarrow$ D: $\mu=0.2 \mathrm{~g}=5 \mathrm{~m} / \mathrm{s}^{2}$.
+$\left.\begin{array}{l}\text { 解 } \\ \text { 得 }\end{array}\right\} t_{3}=\frac{v_{B}}{\mu g}=\frac{1}{5}=0.2 \mathrm{~s}$.
+D $\rightarrow$ E: $t_{4}=\frac{v_{B}}{a}=\frac{1}{5}=0.2 \mathrm{~s}$.
+E $\rightarrow$ F: $t_{5}=\frac{v_{B}}{a}=\frac{1}{5}=0.2 \mathrm{~s}$.
+$\therefore t=t_{1}+t_{2}+t_{3}+t_{4}+t_{5}=1.57+0.2+0.2+0.2+0.2=2.37 \mathrm{~s}$.
+
+试 卷 第 9 页，共 9 页
+
+$0.1 \times \sqrt{2}^{2}=0.1$
+
+CS 扫描全能王
+3亿人都在用的扫描App

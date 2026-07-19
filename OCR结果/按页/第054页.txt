@@ -1,0 +1,77 @@
+=== 第 54 页 ===
+
+解答題
+
+18.（17分）
+
+A E D
+B C
+
+P
+E
+B C
+
+解：(1) ∵ 面 PAB ⊥ 面 ABCD  
+面 PAB ∩ 面 ABCD = AB  
+BC ⊂ 面 ABCD  
+BC ⊥ AB  
+∴ BC ⊥ 面 PAB  
+又 AP ⊂ 面 PAB  
+∴ BC ⊥ AP  
+
+(2) V_{A-PBD} = V_{P-BCD}  
+S_{△BCD} = \frac{(5+3)×2}{2} - \frac{1}{2}×2×2  
+= 5  
+h = AP·sin45° = 1  
+∴ V_{B-PCD} = V_{P-BCD}  
+= \frac{1}{3}h·S_{△BCD}  
+= \frac{5}{3}  
+
+(3) 以 A 为原点建系  
+B (2,0,0) C (2,5,0)  
+D (0,2,0) P (-1,0,1)  
+\overrightarrow{BP} = (-3,0,1)  
+\overrightarrow{OC} = (0,-5,0)  
+\overrightarrow{DE} = (2,-2,0)  
+
+设面 CBP、面 DEP 法向量为 \vec{m}, \vec{n}  
+则 \vec{m} = (1,0,3) \vec{n} = (1,1,3)  
+cosθ = \left| \frac{\vec{m}·\vec{n}}{|\vec{m}|·|\vec{n}|} \right| = \frac{\sqrt{10}}{11}  
+∴ sinθ = \frac{\sqrt{11}}{11}
+
+---
+
+19.（17分）
+
+解：(1) f(x) = y = sinh x = \frac{e^x - e^{-x}}{2}  
+f(-x) = \frac{e^{-x} - e^{x}}{2} = -\frac{e^{x} - e^{-x}}{2}  
+∴ f(-x) = -f(x)  
+∴ y = sinh x 为奇函数  
+
+(2) tanh a > 2 tanh b  
+f(x) = tanh x = \frac{e^x - e^{-x}}{e^x + e^{-x}} = 1 - \frac{2}{e^{2x} + 1}  
+∵ f(x) ∈ (0,1)  
+tanh(a+b) = \frac{tanh a + tanh b}{1 + tanh a · tanh b} < 2 tanh b = tanh a  
+即 tanh(b) < tanh a  
+∴ a > 2b  
+
+(3) 由 f(x) = x ∈ (a,+∞), f(x) ∈ (a,1) 且 x ≠ 0  
+∴ f(x) ∈ (-1,1)  
+cos h'x - sinh'x = 1  
+∴ 1 - tanh²x = \frac{1}{cosh²x}  
+∴ 1 + t² = \frac{1}{cosh²x}, t ∈ (-1,1)
+
+---
+
+\frac{m}{cosh^2 x} - tanh x > -2  
+m(1-t²) - t > -2  
+即 m > \frac{t-2}{1-t²}, t ∈ (-1,1)  
+令 u = t-2, u ∈ (-3,-1)  
+\frac{t-2}{1-t²} = \frac{u}{-u-4u-3} = \frac{1}{(-u)+(\frac{3}{u})-4}  
+∴ (-u)+(\frac{3}{-u})-4 ≥ 2\sqrt{3}-4  
+当且仅当 u = -\sqrt{3}, t = 2-\sqrt{3} 取等  
+∴ \frac{t-2}{1-t²} = \frac{1}{(-u)+(\frac{3}{-u})-4} ≤ -\frac{\sqrt{3}}{2}  
+∴ m ∈ [-1-\frac{\sqrt{3}}{2}, +∞)
+
+CS 扫描全能王
+3亿人都在用的扫描App

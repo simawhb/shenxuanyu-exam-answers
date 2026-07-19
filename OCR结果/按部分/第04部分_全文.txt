@@ -1,0 +1,1736 @@
+=== 第 45 页 ===
+
+姓名：刘科
+班级：高一5.
+
+一、单选题
+1. 从某校参加市数学考试的1000名学生中随机抽取100名学生的数学成绩进行统计分析，在这个问
+题中，下列说法错误的是
+A. 总体指的是该次参加市学考的全体学生的数学成绩
+B. 样本是这1000名学生的数学成绩
+C. 样本容量指的1000名考生
+D. 一个体指的是该市参加市学考的每一个学生的数学成绩
+
+2. 从一个总体中随机抽取一个容量为n的样本，当抽取方法、随机数法和分层
+随机抽样三种不同的方法时，总体中每个个体被抽中的概率分别为p₁,p₂,p₃，三者关系可能
+A. p₁=p₂=p₃
+B. p₁=p₂<p₃
+C. p₁<p₂<p₃
+D. p₁>p₂>p₃
+
+3. 某单位有老年人员2/3人，中年人1/6人，青年人1/4人，为了调查他们对体检活动的选项指标，
+按照老、中、青三个年龄段分层进行分层抽样，已知应背青年人中抽了18人，那么该单位抽取
+A. 27
+B. 36
+C. 54
+D. 81
+
+4. 设A,B是两个事件，则“P(A)+P(B)=1”是“A与B互为对立事件”的
+A. 充分不必要条件
+B. 必要不充分条件
+C. 充要条件
+D. 既不充分也不必要条件
+
+5. 用抽签法从编号为1到50的50名学生（其中含春季学期一次检测抽取的5名学生）进行
+问卷调查，每次抽取一个号码，并抽取5次，设春季第一次检测抽取的概率为a，第五次被抽
+到的概率为b，则
+A. a=1/10, b=1/10
+B. a=1/50, b=1/50
+C. a=1/10, b=1/46
+D. a=1/50, b=1/46
+
+二、多选题
+6. 下列命题正确的是
+A. 数据1,2,3,4,5,6的35%分位数是5
+B. 数据x₁,x₂,…,xₙ的方差是s²，则2x₁+1,2x₂+1,…,2xₙ+1的方差是4s²
+C. 若事件A与B相互独立，则P(AB)=P(A)P(B)
+D. 若事件A与B互斥，且P(A)=0.2,P(B)=0.3，则P(A∪B)=0.5
+
+7. 某次数学考试后，为分析学生学习情况，某校从高一年级的选科班中抽取了100名学生的成
+绩，整理得到如图所示的频率分布直方图。为进一步分析数学成绩的波动情况，计算得
+到达100名学生中，成绩位于[80,90)月的学生成绩方差为12，成绩位于[90,100]月的同学成
+绩方差为10，则
+S²=∑(xi-x̄)²/n
+S²=∑(xi-x̄)²/n
+S²=∑(xi-x̄)²/n
+S²=∑(xi-x̄)²/n
+
+三、填空题
+8. 甲、乙两人进行赛棋比赛，比赛共设三个项目，每个项目胜方得2分，负方得0分，设
+为p=2/3,p<1。若项目的比赛结果相互独立，则下列表述正确的有
+A. 若p=3/4，则甲在三个项目中获胜概率为11/16
+B. 乙至少赢一场的概率为4/9
+C. 若p=3/5，则甲获胜的概率为1/10
+D. 要使甲获胜的概率大于1/2，则p应满足(3-√5)/2<p<1
+
+9. 在如图所示的电路图中，开关a、b、c正常工作的概率分别为1/3,2/3,3/5，且各相互独
+立的，则灯亮的概率为
+
+S=∑(xi-x̄)²/n
+S=∑(xi-x̄)²/n
+S=∑(xi-x̄)²/n
+S=∑(xi-x̄)²/n
+
+扫码全能王
+3亿人都在用的扫描App
+
+
+=== 第 46 页 ===
+
+10. 下列命题中：
+
+①某校共有男生 2000 人，女生 1800 人，用比例分配的分层随机抽样抽取容量为 90 的样本
+进行健康测试，则样本中男生有 54 人。
+
+②函数 $f(x)=\frac{30}{x^{2}}$ 的图象关于原点对称。
+
+③数据：4, 6, 10, 14 的方差是 2.4，$S_{n}^{2}$ 的方差为 2 倍。
+
+④从 3 个红球和 2 个白球中任取两个球，记事件 A = “取出的两球均为红球”，事件 B = “取出
+的两个球颜色不同”，则事件 A 与 B 互斥而不对立。
+
+其中正确命题的编号为：（）①②③④
+
+11. 有三个袋子，每个袋子中装有 $n$ 个球，且上分别标有数字 $1, 2, 3, \ldots, n$。现从每个袋子中任
+取一个球，用 $X, Y, Z$ 分别表示从第一、第二、第三个袋子中取出的球上所标的数，则事
+件“$X+Y=Z$”的概率为 $\frac{n-1}{2n^{2}}$。
+
+四、解答题
+
+12. 某市教体局统计了 800 名学生的一个学期自习时间 (单位: 小时) 所得数据都在 $[100, 130]$
+内，将所得的数据分成 6 组：$[80, 95), [95, 100), [100, 125), [125, 150)$（每组如图所示的频率分
+布直方图。
+
+(1) 求：在该年级及以下的学生中，一个学期自习时间在 $[100, 125)$ 内的学生人数；（结果用整数表示）
+
+(2) 估计该校每个学生一个学期自习时间的平均值（同一组中的数据用该组区间的中点值代表）。
+
+(3) 从 $[100, 125)$ 和 $[125, 150)$ 两分层随机抽样的方法抽取 6 名学生，再从这 6 名学生中随机抽
+取 2 名学生调查他们的学习成绩，求抽到的这 2 名学生恰好 1 名一个学期自习时间落在
+$[125, 150)$ 内的概率。
+
+---
+
+**解：**
+
+(1) 由频率分布直方图可知：
+$$
+P(100 \leq X < 125) = (0.008 + 0.006) \times 25 = 0.35
+$$
+所以人数为：
+$$
+800 \times 0.35 = 280 \text{ 人}
+$$
+
+(2) 平均值计算如下：
+$$
+\bar{x} = 0.002 \times 25 \times 87.5 + 0.008 \times 25 \times 97.5 + 0.006 \times 25 \times 107.5 + 0.004 \times 25 \times 117.5 + 0.002 \times 25 \times 127.5 + 0.002 \times 25 \times 137.5
+$$
+$$
+= 0.002 \times 25 \times 87.5 + 0.008 \times 25 \times 97.5 + 0.006 \times 25 \times 107.5 + 0.004 \times 25 \times 117.5 + 0.002 \times 25 \times 127.5 + 0.002 \times 25 \times 137.5
+$$
+$$
+= 0.5 \times 87.5 + 0.2 \times 97.5 + 0.15 \times 107.5 + 0.1 \times 117.5 + 0.05 \times 127.5 + 0.05 \times 137.5
+$$
+$$
+= 43.75 + 19.5 + 16.125 + 11.75 + 6.375 + 6.875 = 104.375
+$$
+
+(3) 从 $[100, 125)$ 抽取 4 人，从 $[125, 150)$ 抽取 2 人。
+从中选 2 人，至少一人来自 $[125, 150)$ 的概率为：
+$$
+P = 1 - \frac{\binom{4}{2}}{\binom{6}{2}} = 1 - \frac{6}{15} = \frac{9}{15} = \frac{3}{5}
+$$
+
+---
+
+**第 3 页 共 4 页**
+
+---
+
+11. 小王、小李参加两项竞技游戏，每项游戏满分 100 分，其得分与第
+二关：若小王、小李第一关闯关成功的概率分别为 $\frac{2}{3}, \frac{3}{4}$，第二关闯关成功的概率分别为 $\frac{1}{2}, \frac{3}{4}$。
+
+(1) 若小李第二关闯关成功的概率为 $y = \frac{2}{3}$，求小李恰好有一关闯关成功的概率；
+(2) 若小王、小李恰好一关闯关成功的概率为 $\frac{7}{12}$，小王、小李两关都闯关成功的概率为 $\frac{3}{12}$，
+求小王、小李两人至少有一人两关都闯关成功的概率。
+
+---
+
+**解：**
+
+(1) 设小李第一关成功为事件 $A$，第二关成功为事件 $B$，则：
+$$
+P(A) = \frac{2}{3}, \quad P(B) = y = \frac{2}{3}
+$$
+小李恰好有一关成功的概率为：
+$$
+P(\text{恰好一关}) = P(A)\cdot(1-P(B)) + (1-P(A))\cdot P(B)
+= \frac{2}{3}\left(1-\frac{2}{3}\right) + \left(1-\frac{2}{3}\right)\cdot\frac{2}{3} = \frac{2}{3}\cdot\frac{1}{3} + \frac{1}{3}\cdot\frac{2}{3} = \frac{2}{9} + \frac{2}{9} = \frac{4}{9}
+$$
+
+(2) 设小王第一关成功为事件 $C$，第二关成功为事件 $D$，则：
+$$
+P(C) = \frac{2}{3}, \quad P(D) = x, \quad P(CD) = \frac{3}{12} = \frac{1}{4}
+$$
+小王恰好一关成功的概率为：
+$$
+P(\text{恰好一关}) = P(C)(1-P(D)) + (1-P(C))P(D) = \frac{2}{3}(1-x) + \left(1-\frac{2}{3}\right)x = \frac{2}{3}(1-x) + \frac{1}{3}x = \frac{2}{3} - \frac{2}{3}x + \frac{1}{3}x = \frac{2}{3} - \frac{1}{3}x
+$$
+已知此概率为 $\frac{7}{12}$，所以：
+$$
+\frac{2}{3} - \frac{1}{3}x = \frac{7}{12} \Rightarrow \frac{1}{3}x = \frac{2}{3} - \frac{7}{12} = \frac{8}{12} - \frac{7}{12} = \frac{1}{12} \Rightarrow x = \frac{1}{4}
+$$
+所以小王第二关成功的概率为 $\frac{1}{4}$。
+
+现在求小王、小李至少有一人两关都成功的概率：
+设小王两关都成功为事件 $E$，小李两关都成功为事件 $F$，则：
+$$
+P(E) = P(C)\cdot P(D) = \frac{2}{3} \cdot \frac{1}{4} = \frac{2}{12} = \frac{1}{6}
+$$
+$$
+P(F) = P(A)\cdot P(B) = \frac{2}{3} \cdot \frac{2}{3} = \frac{4}{9}
+$$
+$$
+P(E \cup F) = P(E) + P(F) - P(E \cap F) = \frac{1}{6} + \frac{4}{9} - \frac{1}{6} \cdot \frac{4}{9} = \frac{1}{6} + \frac{4}{9} - \frac{4}{54} = \frac{9}{54} + \frac{24}{54} - \frac{4}{54} = \frac{29}{54}
+$$
+
+---
+
+**第 4 页 共 4 页**
+
+---
+
+**注：** 图像中包含多个手写标注和公式推导，包括：
+- 频率分布直方图的解析；
+- 概率计算过程；
+- 数学符号与逻辑表达式；
+- 答案框与步骤标记。
+
+所有内容均已按原始格式转录，保持数学符号与排版结构不变。
+
+
+=== 第 47 页 ===
+
+一、单选题
+
+1. 在平行四边形 $ABCD$ 中，$E$ 是 $BC$ 上的点，且 $BE:EC = 2:1$，$AE$ 交 $BD$ 于 $F$，则 $\overrightarrow{AF} =$ （A）  
+A. $\frac{3}{4}\overrightarrow{AB} + \frac{2}{3}\overrightarrow{AD}$  
+B. $\frac{2}{3}\overrightarrow{AB} + \frac{3}{4}\overrightarrow{AD}$  
+C. $\frac{2}{3}\overrightarrow{AB} + \frac{2}{3}\overrightarrow{AD}$  
+D. $\frac{4}{3}\overrightarrow{AB} + \frac{1}{3}\overrightarrow{AD}$  
+
+2. 已知 $\sin\alpha + \cos\beta = \frac{1}{3}$，$\sin\alpha - \sin\beta = \frac{1}{3}$，则 $\cos(\alpha + \beta)$ 的值为（C）  
+A. $-\frac{13}{72}$  
+B. $\frac{11}{72}$  
+C. $\frac{19}{72}$  
+D. $-\frac{19}{72}$  
+
+3. 已知 $\tan\left(\theta + \frac{\pi}{6}\right) = \frac{\sqrt{3}}{3}$，则 $\sin\left(\frac{7\pi}{6} - \theta\right) =$ （B）  
+A. $\frac{1}{3}$  
+B. $\frac{1}{2}$  
+C. $\frac{\sqrt{3}}{2}$  
+D. $-\frac{2\sqrt{2}}{3}$  
+
+4. 已知 $a = (1,2)$，$|b - a| = |b + a|$，$|2a - b| = |b - 2a|$，则 $|b|$ = （B）  
+A. $\sqrt{5}$  
+B. 5  
+C. 2  
+D. 10  
+
+5. 在 $\triangle ABC$ 中，设 $\overrightarrow{AD} = \lambda \overrightarrow{AB} + \mu \overrightarrow{AC}$，那么动点 $D$ 的轨迹必经过 $\triangle ABC$ 的（D）  
+A. 垂心  
+B. 外心  
+C. 内心  
+D. 重心  
+
+6. 在 $\triangle ABC$ 中，$D$ 为 $BC$ 的中点，若 $|\overrightarrow{AB}| = 2\sqrt{2}$，$|\overrightarrow{AC}| = 2\sqrt{5}$，$\angle BAC = 45^\circ$，则 $|\overrightarrow{AD}|$ = （C）  
+A. $\frac{1}{2}$  
+B. $\frac{5}{2}$  
+C. $\frac{5}{4}$  
+D. $\frac{5}{8}$  
+
+7. 已知 $\triangle ABC$ 的外接圆半径为 2，若 $A = \frac{\pi}{3}$，则 $|\overrightarrow{AB}|$ 的最大值为（B）  
+A. $5 + 6\sqrt{3}$  
+B. $6 + 5\sqrt{3}$  
+C. $7 + 4\sqrt{3}$  
+D. $4 + 7\sqrt{3}$  
+
+8. 已知 $\alpha$，$\beta$ 为锐角，角 $\alpha$，$\beta$ 的始边均为 $x$ 轴正半轴，终边关于 $y$ 轴对称。  
+A. 若 $\alpha + \beta = \pi$，则 $\alpha = \frac{\pi}{3}$  
+B. 若 $\sin\alpha = \frac{3}{5}$，则 $\cos\beta = \frac{3}{5}$  
+
+二、多选题  
+
+9. 已知函数 $f(x) = A\sin(\omega x + \varphi)\left(A > 0,\omega > 0,0 < \varphi < \frac{\pi}{2}\right)$ 的部分图像如图所示。若将函数 $f(x)$ 的图像纵坐标不变，横坐标缩短到原来的 $\frac{1}{2}$，再向右平移 $\frac{\pi}{6}$ 个单位长度，得到函数 $g(x)$ 的图像，则下列命题正确的是（C）  
+A. 函数 $g(x)$ 的最小正周期为 $4\pi$  
+B. 函数 $g(x)$ 的解析式为 $g(x) = 2\sin\left(2x - \frac{\pi}{6}\right)$  
+C. 若 $\tan\left(\varphi + \frac{\pi}{4}\right) = \frac{1}{3}$，则 $\tan\varphi = 2$  
+D. 若 $\sin\beta \cdot \cos\alpha = \frac{1}{2\sqrt{5}}$，则 $\sin 2\alpha = \frac{1}{3}$  
+
+10. 已知点 $A$，$B$，$C$ 分别是 $\triangle ABC$ 三个内角 $A$，$B$，$C$ 的对边，则下列命题中正确的是（B）  
+A. 若 $\triangle ABC$ 是锐角三角形，则 $\cos A < \sin B$  
+B. 若 $\triangle ABC$ 是边长为 1 的正三角形，则 $\overrightarrow{AB} \cdot \overrightarrow{BC} = -\frac{1}{2}$  
+C. 若 $\frac{a}{b} = \frac{5}{6}$，$b = \sqrt{2}$，$c = 2$，则 $\triangle ABC$ 有二解  
+D. 若 $\cos A\cos B = \sin A\sin B$，则 $\triangle ABC$ 是等腰直角三角形  
+
+11. 已知向量 $\vec{a}$，$\vec{b}$，$\vec{c}$ 是两两不共线的向量，且 $(\vec{a} - 3\vec{b}) \parallel (\vec{b} + 5\vec{c})$，$(2\vec{a} + 3\vec{c}) \parallel (\vec{a} - 2\vec{b})$，则 $\vec{a}$，$\vec{b}$，$\vec{c}$ 满足（B）  
+A. $\vec{a} = \vec{b} + \vec{c}$  
+B. $\vec{a} = 2\vec{b} + 3\vec{c}$  
+C. $\vec{a} = 3\vec{b} + 2\vec{c}$  
+D. $\vec{a} = \vec{b} - \vec{c}$  
+
+12. 已知向量 $\vec{a}$，$\vec{b}$ 满足：$|\vec{a}| = 6$，$|\vec{b}| = 3$，设 $\vec{a}$ 在 $\vec{b}$ 上的投影向量为 $\vec{c}$，则 $|\vec{a} - \vec{b}|$ 的最小值为（C）  
+A. $3\sqrt{3}$  
+B. $6\sqrt{2}$  
+C. $3\sqrt{5}$  
+D. $6\sqrt{3}$  
+
+13. $\triangle ABC$ 的内角 $A$，$B$，$C$ 所对边分别为 $a$，$b$，$c$，已知 $\sin a + \cos a = \sin b + \cos b$，$c^2 - a^2 - b^2 = 16$，则 $\triangle ABC$ 的面积为（C）  
+A. $4\sqrt{3}$  
+B. $8\sqrt{3}$  
+C. $16\sqrt{3}$  
+D. $32\sqrt{3}$  
+
+三、填空题  
+
+14. 函数 $f(x)$ 的定义域为 $[0, \frac{5\pi}{12}] \cup [\frac{11\pi}{12}, \pi]$，其图像如图所示。  
+- 函数 $f(x)$ 的最小正周期为 $4\pi$  
+- 函数 $f(x)$ 的解析式为 $f(x) = 2\sin\left(2x - \frac{\pi}{6}\right)$  
+- $f\left(\frac{\pi}{3}\right)$ 是函数 $f(x)$ 图像的一个对称中心  
+
+15. 设 $m = \frac{1}{2}$，$\tan\left(\varphi + \frac{\pi}{4}\right) = \frac{1}{3}$，则 $\tan\varphi = 2$  
+
+16. 若 $\sin\beta \cdot \cos\alpha = \frac{1}{2\sqrt{5}}$，则 $\sin 2\alpha = \frac{1}{3}$  
+
+17. 已知 $\triangle ABC$ 是边长为 1 的正三角形，则 $\overrightarrow{AB} \cdot \overrightarrow{BC} = -\frac{1}{2}$  
+
+18. 若 $\frac{a}{b} = \frac{5}{6}$，$b = \sqrt{2}$，$c = 2$，则 $\triangle ABC$ 有二解  
+
+19. 若 $\cos A\cos B = \sin A\sin B$，则 $\triangle ABC$ 是等腰直角三角形  
+
+20. 已知向量 $\vec{a}$，$\vec{b}$，$\vec{c}$ 是两两不共线的向量，且 $(\vec{a} - 3\vec{b}) \parallel (\vec{b} + 5\vec{c})$，$(2\vec{a} + 3\vec{c}) \parallel (\vec{a} - 2\vec{b})$，则 $\vec{a} = 2\vec{b} + 3\vec{c}$  
+
+21. 已知向量 $\vec{a}$，$\vec{b}$ 满足：$|\vec{a}| = 6$，$|\vec{b}| = 3$，设 $\vec{a}$ 在 $\vec{b}$ 上的投影向量为 $\vec{c}$，则 $|\vec{a} - \vec{b}|$ 的最小值为 $3\sqrt{5}$  
+
+22. $\triangle ABC$ 的内角 $A$，$B$，$C$ 所对边分别为 $a$，$b$，$c$，已知 $\sin a + \cos a = \sin b + \cos b$，$c^2 - a^2 - b^2 = 16$，则 $\triangle ABC$ 的面积为 $16\sqrt{3}$  
+
+---
+
+**扫描全能王**  
+3亿人都在用的扫描App
+
+
+=== 第 48 页 ===
+
+四、解答题
+
+14. △ABC 的内角 A, B, C 的对边分别为 a, b, c。已知 sinA + √3 cosA = 0，a = 2√7，b = 2。
+
+(1) 求角 A 和边 c；
+
+(2) 设 D 为 BC 边上一点，且 AD 为角 A 的平分线，试求三角形 ABD 的面积；
+
+(3) 在 (2) 的条件下，点 E 为线段 BD 的中点，若 $\overrightarrow{AE} = \lambda \overrightarrow{AB} + \mu \overrightarrow{AC}$，分别求 λ 和 μ 的值。
+
+解：(1)
+
+2sin(A + π/3) = 0  
+→ sin(A + π/3) = 0  
+
+∵ A ∈ (0, π)，  
+∴ A = 2π/3  
+
+由余弦定理：  
+cosA = (b² + c² - a²)/(2bc)  
+-1/2 = (4 + c² - 28)/(4c)  
+解得 c = 4  
+
+(2) ∵ AD 平分角 A，  
+∴ ∠BAD = ∠CAD = π/3  
+
+S△ABC = 1/2 bc·sinA = 2√3  
+S△ABD : S△ACD = AD·sin∠BAD : AD·sin∠CAD = √3:1  
+S△ACD = 1/2 b·AD·sin∠CAD = √3/4 AD  
+∴ 2√3/3 AD = 2√3  
+解得 AD = 4/3  
+∴ S△ABD = 4√3/3  
+
+(3) $\overrightarrow{CB} = \overrightarrow{AB} - \overrightarrow{AC}$  
+
+在 △ABD 中，由余弦定理：  
+cosπ/3 = (AB² + AD² - BD²)/(2·AB·AD)  
+1/2 = (4 + 16/9 - BD²)/(2·2·4/3)  
+BD² = 40/3  
+∴ DE = BE = √(40/3)/2 = √10/3  
+
+$\frac{CE}{CB} = \frac{2}{3}$  
+∴ $\overrightarrow{CE} = \frac{2}{3}\overrightarrow{CB} = \frac{2}{3}\overrightarrow{AB} - \frac{2}{3}\overrightarrow{AC}$  
+∴ $\overrightarrow{AE} = \overrightarrow{AC} + \overrightarrow{CE} = \frac{1}{3}\overrightarrow{AB} + \frac{1}{3}\overrightarrow{AC}$  
+∴ λ = 2/3，μ = 1/3  
+
+15. 已知 a，b，c 分别为 △ABC 三个内角 A，B，C 的对边，满足 asinB = √3 bcosA。
+
+(1) 求 A；
+
+(2) 若 a = 2，且 △ABC 的面积为 √3，求 △ABC 的周长；
+
+(3) 若 △ABC 是锐角三角形，且 a = 2，求 △ABC 面积 S 的取值范围。
+
+解：(1)
+
+sinA·sinB = √3 sinB·cosA  
+sinA = √3 cosA  
+tanA = √3  
+∵ A ∈ (0, π/2)，  
+∴ A = π/3  
+
+(2) S△ABC = 1/2 bc·sinA = √3/4 bc = √3  
+⇒ bc = 4  
+
+由余弦定理：  
+cosA = (b² + c² - a²)/(2bc)  
+= (b² + c² - 4)/8  
+又 b² + c² + 2bc = (b+c)² = 16  
+⇒ b+c = 4  
+∴ C△ABC = 4+2 = 6  
+
+(3) $\frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C} = \frac{4}{\sqrt{3}} = \frac{4\sqrt{3}}{3}$  
+⇒ b = 4√3/3 sinB，c = 4√3/3 sinC  
+∴ S = 1/2 b·c·sinA = 1/2 × 4√3/3 × 4√3/3 × sinB·sinC  
+= 4√3/3 sinB·sinC  
+= 4√3/3 sinB·sin(π/3 + B)  
+= 2√3/3 sin(B - π/3) + √3/3  
+
+∵ A = π/3，B < π/2，C < π/2  
+⇒ π/6 < B < π/2  
+⇒ π/6 < B < π/2 或 π/2 < B < 5π/6（舍）  
+⇒ B ∈ (π/6, π/2)  
+∴ S ∈ (√3/3, √3]  
+
+16. 已知 △ABC 中，角 A，B，C 所对的边分别为 a，b，c，且 2bsin(A + π/6) = a + c。
+
+(1) 求 B 的大小；
+
+(2) 若 a + c = 3，b = √3 a，求 △ABC 外接圆的半径；
+
+(3) 若点 M 在线段 AC 上，∠ABM = ∠CBM，BM = 4，求 2a + c 的最小值。
+
+解：(1)
+
+√3 sinA·sinB + sinB·cosA = sinA + sin(A+B)  
+√3 sinA·sinB + sinB·cosA = sinA + sinA·cosB + cosA·sinB  
+⇒ √3 sinB = 1 + cosB  
+⇒ √3 sinB - cosB = 1  
+⇒ 2sin(B - π/6) = 1  
+⇒ sin(B - π/6) = 1/2  
+⇒ B ∈ (0, π)，sinB ≠ 0  
+解得 B = π/3  
+
+(2) 由余弦定理：  
+cosB = (a² + c² - b²)/(2ac) = 1/2  
+⇒ a² + c² - b² = ac  
+又 a + c = 3，b = √3 a  
+⇒ a² + c² - 3a² = ac  
+⇒ c² - 2a² = ac  
+⇒ c² - ac - 2a² = 0  
+解得 c = 2a  
+⇒ a = 1，b = √3  
+由正弦定理：  
+$\frac{b}{\sin B} = 2R$  
+⇒ R = 1  
+
+(3) S△ABC = S△ABM + S△BCM  
+= 1/2 ac·sinB = 1/2 AB·a·sinπ/3 + 1/2 MB·c·sinπ/3  
+= √3/4 ac = a + c  
+
+⇒ 1/a + 1/c = √3/4  
+
+2a + c = (2a + c)(1/a + 1/c) · 4/√3  
+= (3 + c/a + 2a/c) · 4/√3  
+≥ (3 + 2√2) · 4/√3 = 4√3 + 8√6/3  
+
+当且仅当 √3 a = c 时等号成立  
+⇒ (2a + c)min = 8√6/3 + 4√3  
+
+CS 扫描全能王  
+3亿人都在用的扫描 App
+
+
+=== 第 49 页 ===
+
+一、单选题
+
+1. 已知全集 $ U = \{x \in N \mid x < 8\} $, $ A = \{1,2,3\} $, $ B = \{2,4,5,6,7,8\} $, 则 $ (A \cup B) \cap C_U A = $
+
+A. $\{4,5,6,7,8\}$  
+B. $\{0,1,3,4,5,6,7,8\}$  
+C. $\{0,4\}$  
+D. $\{0,3,4,5,6,7,8\}$  
+
+2. 若 $ x \in R $, “$ |x-1| < 1 $”是“$ x^2 - 2x + a > 0 $”的充分不必要条件，则实数 $ m $ 的取值范围为
+
+A. $ (1,9) $  
+B. $ (-\infty,1) $  
+C. $ (0,9) $  
+D. $ (-\infty,1] \cup [9,+\infty) $
+
+3. 一函数 $ f(x) = |g(x)| $，其在区间 $ (a,-a) $ 上单调递增，“$ a \in (0,3) $”为
+
+A. 充分不必要条件  
+B. 必要不充分条件  
+C. 充要条件  
+D. 既不充分也不必要条件
+
+4. 已知 $ \alpha \in (\frac{\pi}{2}, \pi) $，且 $ \sin(\alpha + \frac{\pi}{6}) = \frac{1}{3} $，则 $ \cos(2\alpha + \frac{\pi}{3}) = $
+
+A. $ \frac{7}{9} $  
+B. $ \frac{7}{9} $  
+C. $ \frac{7}{9} $  
+D. $ \frac{7}{9} $
+
+5. 复数 $ z = \frac{2-i}{1+i} $ 的共轭复数为
+
+A. $ 2+2i $  
+B. $ 2-3i $  
+C. $ 1+i $  
+D. $ 1-i $
+
+6. 已知数列 $ \{a_n\} $ 满足 $ a_1 = 1 $，$ a_{n+1} = a_n + 2^n $，则 $ a_n = $
+
+A. $ \sqrt{10} $  
+B. $ \sqrt{13} $  
+C. $ \sqrt{14} $  
+D. $ \sqrt{17} $
+
+7. 已知数 $ a = \left( \frac{1}{2} \right)^{-\frac{1}{2}} $，$ b = \left( \frac{1}{3} \right)^{-\frac{1}{3}} $，$ c = \left( \frac{1}{4} \right)^{-\frac{1}{4}} $，则 $ a,b,c $ 的大小关系为
+
+A. $ a < b < c $  
+B. $ b < a < c $  
+C. $ c < a < b $  
+D. $ c < b < a $
+
+8. 函数 $ f(x) = \sin x + 1 $ 与 $ g(x) = \frac{2}{e^x + 1} $ 的图像在 $ [-2026, 2026] $ 上有 $ n $ 个不同交点，记为 $ P_1, P_2, \ldots, P_n $，则 $ \sum_{i=1}^{n} y_i = $
+
+A. 4052  
+B. 4053  
+C. 8104  
+D. 8105
+
+9. 已知 $ a = \log_2 3 $, $ b = \log_3 2 $, $ c = \log_2 5 $，则下列判断正确的是
+
+A. $ a > b > c $  
+B. $ a < c < b $  
+C. $ c < a < b $  
+D. $ a < b < c $
+
+10. 已知函数 $ f(x) $ 的定义域为 $ R $，$ f'(x) + f(-x) > 0 $，$ f(-x) $ 为偶函数，且 $ f(1) = 2 $，则 $ f(2023) - f(2023) = $
+
+A. $ -1 $  
+B. $ -2 $  
+C. $ 3 $  
+D. $ 4 $
+
+11. 集合 $ A = \{x \in R \mid x^2 - 2x - 3 > 0\} $，集合 $ B = \{x \in R \mid |x-1| < 1\} $，则 $ A \cap B = $
+
+A. $ [-1,0] \cup [2,3] $  
+B. $ (0,1) \cup (2,3) $  
+C. $ [1,2] $  
+D. $ (-1,3) $
+
+12. 若函数 $ f(x) = x + e^x $，$ g(x) = x + e^{-x} $，$ h(x) = x + \ln x $，和零点分别为 $ x_1 $，$ x_2 $，$ x_3 $，则
+
+A. $ (0,1) $  
+B. $ \left(0, \frac{1}{2}\right) $  
+C. $ (1,+\infty) $  
+D. $ \left(\frac{1}{2},+\infty\right) $
+
+13. 不等式 $ \frac{x}{x+1} < 5 $ 的解集为
+
+A. $ x < 5 $  
+B. $ x > 5 $  
+C. $ x < 5 $  
+D. $ x < 5 $
+
+14. 大模型人工智能训练过程中，根据损失函数迭代多次后指数衰减调整，设 $ \Delta t $ 训练优化的代价函数，采用平方根型迭代调制，损失函数 $ D $ 与迭代次数 $ k $ 的函数模型为：$ y = \frac{1}{\sqrt{k}} $。
+
+若 $ k = 0.3 $，则
+
+A. 提升效率下降 $ 36\% $，损失值为 $ \frac{1}{\sqrt{1.36}} $  
+B. 迭代 36 次后，损失值为初始的 $ \frac{1}{\sqrt{1.36}} $  
+C. 迭代 36 次后，损失值为初始的 $ \frac{1}{\sqrt{1.36}} $  
+D. 该模型收敛较慢，迭代难以实现
+
+15. 某药厂工人在生产中每分钟生产 500mg 药片，进入缓存池，现给某病人每天注射药时间间隔不超过 $ \triangle t $（精确到 0.1h），参考数据：$ \lg 2 = 0.3010 $，$ \lg 3 = 0.4771 $，$ \lg 5 = 0.6990 $，$ \lg 7 = 0.8451 $。则 $ \triangle t $ 的最小值为
+
+A. 3.6  
+B. 3.7  
+C. 3.8  
+D. 3.9
+
+16. 若定义在 $ R $ 上的函数 $ f(x) $ 在区间 $ (0,1) $ 上满足 $ f(x) = \frac{1}{x} $，且 $ f(-x) = f(x) $，则 $ f(x) = -1 $ 的解集为
+
+A. $ (-2,0) \cup (3,+\infty) $  
+B. $ (-\infty,0) \cup (0,1) $  
+C. $ (-\infty,0) \cup (0,1) $  
+D. $ (-\infty,0) \cup (0,1) $
+
+---
+
+**手写内容**
+
+- 第1题答案：$ \boxed{D} $
+- 第2题答案：$ \boxed{B} $
+- 第3题答案：$ \boxed{A} $
+- 第4题答案：$ \boxed{C} $
+- 第5题答案：$ \boxed{C} $
+- 第6题答案：$ \boxed{C} $
+- 第7题答案：$ \boxed{B} $
+- 第8题答案：$ \boxed{B} $
+- 第9题答案：$ \boxed{B} $
+- 第10题答案：$ \boxed{B} $
+- 第11题答案：$ \boxed{B} $
+- 第12题答案：$ \boxed{B} $
+- 第13题答案：$ \boxed{B} $
+- 第14题答案：$ \boxed{B} $
+- 第15题答案：$ \boxed{C} $
+- 第16题答案：$ \boxed{B} $
+
+---
+
+**其他手写计算**
+
+- $ \frac{1}{\sqrt{1.36}} \approx \frac{1}{1.166} \approx 0.857 $
+- $ \log_{10} 3.6 = \log_{10}(36/10) = \log_{10} 36 - \log_{10} 10 = 2\log_{10} 6 - 1 = 2(\log_{10} 2 + \log_{10} 3) - 1 = 2(0.3010 + 0.4771) - 1 = 2(0.7781) - 1 = 1.5562 - 1 = 0.5562 $
+- $ \log_{10} 3.7 = \log_{10}(37/10) = \log_{10} 37 - 1 = \log_{10}(3.7 \times 10) - 1 = \log_{10} 3.7 + 1 - 1 = \log_{10} 3.7 $
+- $ \log_{10} 3.7 \approx \log_{10} 3.6 + \log_{10} 1.027 \approx 0.5562 + 0.0115 = 0.5677 $
+- $ \log_{10} 3.8 \approx 0.5798 $
+- $ \log_{10} 3.9 \approx 0.5914 $
+
+---
+
+**底部信息**
+
+试卷第 1 页，共 5 页  
+试卷第 2 页，共 5 页
+
+**右下角二维码及文字**
+
+CS 扫描全能王  
+3亿人都在用的扫描App
+
+
+=== 第 50 页 ===
+
+二、多选题
+
+17. 已知函数 $ f(x) = \begin{cases} x^2 - 2x + 5, & x \leq 0 \\ 3^x, & x > 0 \end{cases} $，$ g(x) = f(-x) $，则下列说法正确的是（ ）
+
+A. 函数 $ f(x) $ 有 3 个零点  
+B. 函数 $ g(x) $ 的零点之和为 -2  
+C. $ (-\infty, -2) \cup (3, +\infty) $  
+D. $ (-\infty, -2) \cup (0, 3) $
+
+18. 已知定义在 R 上的函数 $ f(x) $ 为偶函数，且满足 $ f(1+x) + f(1-x) = 0 $，当 $ x \in [1, 2] $ 时，$ f(x) = x^2 - 4x + 3 $，则下列说法正确的是（ ）
+
+A. $ f(x) $ 为周期函数  
+B. $ f(x) $ 的图象关于直线 $ x = 1 $ 对称  
+C. 当 $ x \in [-1, 1] $ 时，$ f(x) = 1 - x^2 $  
+D. $ f(2026) > f\left(\frac{2\pi}{2}\right) $
+
+19. 已知定义在 $ (0, +\infty) $ 上的函数 $ f(x) $ 满足下列条件：① $ f(xy) = yf(y) + yf(x) $；② 当 $ x > 1 $ 时，$ f(x) > 0 $，则（ ）
+
+A. $ f(1) = 0 $  
+B. $ f\left(\frac{1}{a}\right) = f(a) $  
+C. 当 $ x > 1 $ 时，$ f(x) < 2f(x) $  
+D. $ f(x) $ 在 $ (1, +\infty) $ 上单调递减
+
+三、填空题
+
+20. 已知函数 $ f(x) = 2026x + \ln\left(\sqrt{x^2 + 1} + x\right) $，若不等式 $ f(3^{-x}) + f(2^{-x}) > m $ 对任意 $ x \in \mathbb{R} $ 恒成立，则 $ m $ 的取值范围为__________。
+
+21. 若函数 $ f(x) $ 的定义域为 $ \mathbb{R} $，且 $ f(x+2) $ 为奇函数，$ f(x+1) - f(x+1) $，若 $ f(1) = 0 $，则 $ f(1) + f(2) + \cdots + f(2020) $ 的值为__________。
+
+22. 已知函数 $ f(x) = \ln(x^2 - 1) $，若关于 $ x $ 的方程 $ \left[f(x)\right]^2 + m f(x) + 1 = 0 $ 有四个不同实数根，$ m $ 的最大整数值为__________，则函数 $ g(x) = x^{m-1} + (m-1)x + 0 $ 且 $ m > 0 $ 且 $ m \neq 1 $ 的图象恒过定点__________。
+
+23. 已知向量 $ \vec{a} = (\log_6(x), 2x) $，$ \vec{b} = \left(\log_6\left(\frac{1}{x}\right), \frac{1}{x}\right) $，若 $ \vec{a}, \vec{b} $ 的夹角为锐角，则实数 $ x $ 的取值范围是__________。
+
+四、解答题
+
+24. 已知定义在 R 上的函数 $ f(x) $ 的图象关于直线 $ x = 1 $ 对称，且 $ f(-1) $ 为奇函数，当 $ x \in [-1, 1] $ 时，$ f(x) = f(-x) $，则 $ f\left(\frac{100}{3}\right) = $__________。
+
+25. 若函数 $ f(x) = |x| $，$ x \in \mathbb{R} $，满足 $ f(x+2) = f(x) $，且 $ x \in [-1, 1] $ 时，$ f(x) = 1 - x^2 $，已知函数 $ g(x) = \begin{cases} f(x), & |x| < 0 \\ f(x), & |x| \geq 0 \end{cases} $，则函数 $ h(x) = f(x) - g(x) $ 在区间 $ [-6, 6] $ 内的零点个数为__________。
+
+26. 说函数 $ f(x) $ 的定义域为 $ I $，如果 $ \forall x_0 \in I $，都有 $ 2a - x \in I $，且满足 $ f(2a - x) = -f(x) $，那么函数 $ f(x) $ 的图象称为关于点 $ (a, 0) $ 的中心对称图形。点 $ (a, 0) $ 就是其对称中心。如此，函数 $ f(x) $ 的图象称为关于点 $ (a, 0) $ 的中心对称图形。
+
+(1) 若函数 $ f(x) = (x+1)^3 + x $，$ m $ 的图象是关于点 $ (a, 0) $ 的中心对称图形，求实数 $ m $ 的值。
+
+(2) 若函数 $ f(x) = \begin{cases} -x^2 - mx + 2, & x \leq 2 \\ x + 1, & x > 2 \end{cases} $，的图象是关于点 $ (0, 0) $ 的中心对称图形，且函数 $ f(x) $ 与 $ (0, 0) $，求实数 $ m $ 的取值范围。
+
+27. 已知函数 $ f(x) = a \cdot 2^x - \frac{2}{2^x + 1} $ 的定义域为 $ [a-2, b] $。
+
+(1) 求实数 $ a, b $ 的值。
+
+(2) 当 $ x \in [2, 3] $ 时，$ 2 + m f(x) + 2 > 0 $ 恒成立，求实数 $ m $ 的取值范围。
+
+28. 设 $ f(x) = \frac{e^x - e^{-x}}{2} $，$ g(x) = \frac{e^x + e^{-x}}{2} $。
+
+(1) 求证：$ |f(x)| \cdot |g(x)| = \frac{1}{2}|g(x)| $。
+
+(2) 若关于实数 $ a $ 的不等式：$ h(x-1) + h(2x) < 0 $，②若对于任意的 $ x \in \left[\frac{1}{2} \ln 3, x_0\right) $，不等式 $ |h(x)| + 2m h(x) - 3 < 0 $ 恒成立，求实数 $ m $ 的取值范围。
+
+---
+
+**手写部分：**
+
+- $ f'(x) = 2x - 4 $
+- $ f(x) = x^2 - 4x + 3 $
+- $ f(x) = f(-x) $
+- $ f(1) = 0 $
+- $ f(1) = 0 $
+- $ f(x) = 1 - x^2 $
+- $ f(x) = 1 - x^2 $
+- $ f(x) = 1 - x^2 $
+- $ f(x) = 1 - x^2 $
+- $ f(x) = 1 - x^2 $
+- $ f(x) = 1 - x^2 $
+- $ f(x) = 1 - x^2 $
+- $ f(x) = 1 - x^2 $
+- $ f(x) = 1 - x^2 $
+- $ f(x) = 1 - x^2 $
+- $ f(x) = 1 - x^2 $
+- $ f(x) = 1 - x^2 $
+- $ f(x) = 1 - x^2 $
+- $ f(x) = 1 - x^2 $
+- $ f(x) = 1 - x^2 $
+- $ f(x) = 1 - x^2 $
+- $ f(x) = 1 - x^2 $
+- $ f(x)
+
+
+=== 第 51 页 ===
+
+4x > (x+2a-b)².
+
+29. 已知函数 $ f(x) = \left( \frac{1}{2} \right)^x $，函数 $ g(x) $ 图象与 $ f(x) $ 的图象关于 $ y = x $ 对称。
+
+(1) 若函数 $ y = g\left( \frac{a}{1 - x} - 1 \right) $ 是奇函数，求实数 $ a $ 的值；
+
+(2) 不等式 $ g(4x) < 2g(x + 2a - 6) $ 在 $ x \in [4, 9] $ 上恒成立，求实数 $ a $ 的取值范围。
+
+30. 已知函数 $ f(x) = \log_2(x^4 - ax^2 + 4) (a \in \mathbb{R}) $.
+
+(1) 若 $ f(x) $ 的值域为 $ \mathbb{R} $，求实数 $ a $ 的取值范围。
+
+(2) 已知当 $ 0 \leq x \leq 2 $ 时，$ f(x) $ 恒有意义。
+
+(Ⅰ) 求 $ f(x) $ 在 $ [0, 2] $ 上的最小值；
+
+(Ⅱ) 设 $ g(x) = 4^x - 2^{x+1} $，若对于任意 $ x_1 \in [0, 2] $，存在 $ x_2 \in [-2, 2] $，使得不等式 $ f(x_1) \geq g(x_2) $ 成立，求实数 $ a $ 的取值范围。
+
+31. 已知函数 $ f(x) $ 是定义在 $ [-3, 3] $ 上的偶函数，且当 $ x \in [0, 3] $ 时，$ f(x) = -x^2 + 4x - 3 $.
+
+(1) 求函数 $ f(x) $ 在 $ [-3, 3] $ 上的解析式；
+
+(2) 若对任意 $ x \in [-2, 2] $，不等式 $ f(x) \leq 2x^2 + t $ 恒成立，求实数 $ t $ 的取值范围；
+
+(3) 设 $ g(x) = f(x) - m|x| $，若 $ g(x) $ 在 $ [-3, 3] $ 上有且仅有 4 个不同的零点，求实数 $ m $ 的取值范围。
+
+32. 已知 $ f(x) $ 是定义在 $ \mathbb{R} $ 上的函数，若对任意的 $ x_1, x_2 \in \mathbb{R}, x_1 - x_2 \in S $，均有 $ f(x_1) - f(x_2) \in S $，则称 $ f(x) $ 是 $ S $ 关联。
+
+(1) 判断和证明 $ f(x) = 2x + 1 $ 是否是 $ [0, +\infty) $ 关联？
+
+(2) 若 $ f(x) $ 是 (3) 关联，当 $ x \in [0, 3] $ 时，$ f(x) = x^2 - 2x $，解不等式 $ 2 \leq f(x) \leq 3 $；
+
+(3) 证明：“$ f(x) $ 是 $ \{1\} $ 关联，且是 $ [0, +\infty) $ 关联”的充要条件是“$ f(x) $ 是 $ [1, 2] $ 关联”。
+
+试卷第 5 页，共 5 页
+
+CS 扫描全能王  
+3亿人都在用的扫描App
+
+
+=== 第 52 页 ===
+
+16. (14分)某实验小组设计制备β-萘乙醚的装置如图所示(部分夹持和加热装置已省略):
+
+已知: ①β-萘乙醚(相对分子质量为172)、β-萘酚(相对分子质量为144)都是白色晶体, 易溶于有机溶剂; ②β-萘乙醚的制备过程如下。
+
+p-萘酚
++ NaOH → p-萘酚钠 + H₂O
+
+p-萘酚钠
++ CH₃CH₂Br → β-萘乙醚 + NaBr
+
+请回答下列问题:
+
+(1) 实验开始: 先连接好装置, 检查气密性后装入药品, 后续操作为: D → ____ → ____ → ____ → ____ → ____ → ____ → ____ → ____ → ____ → ____ → ____ → ____ → ____ → ____ → ____ → ____ → ____ → ____ → ____ → ____ → ____ → ____ → ____ → ____ → ____ →
+
+
+=== 第 53 页 ===
+
+报告查询: 1324.159086.com或扫描二维码下载App
+(用户名和初始密码均为准考证号)
+
+2024-2025学年第二学期期末考试
+2027届高一数学答题卡
+
+考场(座位号):
+姓名:
+班级:
+
+注意事项
+1. 答题前请将姓名、班级、考场、准考证号填写清楚。
+2. 客观题作答，必须使用2B铅笔填涂，修改时用橡皮擦干净。
+3. 必须在题号对应的答题区域内作答，超出答题区域书写无效。
+
+[二维码]
+
+正确填涂 ■ 缺考标记 □
+(正面朝上，贴处贴出遮挡内容)
+
+贴条形码区
+
+客观题(1-8为单选题每题5分共40分9-11为多选题，每小题6分，共18分)
+
+1 [A] [B] [C] [D]     6 [A] [B] [C] [D]     11 [A] [B] [C] [D]
+2 [A] [B] [C] [D]     7 [A] [B] [C] [D]
+3 [A] [B] [C] [D]     8 [A] [B] [C] [D]
+4 [A] [B] [C] [D]     9 [A] [B] [C] [D]
+5 [A] [B] [C] [D]     10 [A] [B] [C] [D]
+
+填空题（每小题5分，共15分）
+12. ___________    13. ___________    14. ___________
+
+解答题
+
+15. (13分)
+解:(1) [42,45]频率：0.02×3.5=0.1
+[40,45]人数：200×0.1=20人
+(2) [30,35]频率：0.01×5=0.05
+[35,30]频率：0.07×5=0.35
+[30,35]频率：0.06×5=0.3
+[35,40]频率：0.04×5=0.2
+x̄ = 22.5×0.05 + 27.5×0.05 + 32.5×0.3 + 37.5×0.2 + 42.5×0.1
+= 1.125 + 1.375 + 9.75 + 7.5 + 4.25
+= 32.35
+
+0.05+0.35+0.3=0.7<0.8,
+0.7+0.2=0.9>0.8
+即第80百分位数在[35,40]内.
+设 x-3.5/0.2=0.4n.
+解得 n=3.5
+2. 第80百分位数为37.5
+(3) 题意：在一组人员中随机抽取一人在[35,40]的概率为7/10.
+
+解答题
+
+16. (15分)
+证明：(1) ∵ 四边形ABCD为正方形
+∴ AC⊥BD.
+∵ AF⊥面ABCD, AC⊂面ABCD
+∴ AF⊥AC.
+∴ AF//BE
+∴ BE⊥AC.
+∵ BE∩BD=B, BE,BD⊂面BDE
+∴ AC⊥面BDE
+(2) 取DE中点G，连OG.
+∵ O,G分别为BD, DE中点，
+∴ OG // BE , OG = ½BE = ½AF
+∴ OG ⊥ AF
+又四边形AOGF为平行四边形
+∴ AO // FG.
+∵ AO⊂面DEF, FG⊂面DEF
+∴ AO // 面DEF
+即AC//面DEF.
+(3) V_E-BDF = V_O-BEF.
+由图：S△BEF = (2+1)×2/2 - 1/2×1×2 = 2
+h = AD = 2.
+∴ V_E-BDF = V_O-BEF = 1/3 S△BEF·h = 4/3.
+
+解答题
+
+17. (15分)
+解：(1) 由正弦定理：
+AB/sin∠ACB = AC/sin∠ABC = BC/sin∠BAC = 2.
+∴ AB = 2sinB
+∴ sinB = √3/2; cosB = 1/2
+∴ sin∠BAC = sin(∠ABC+∠ACB)
+= √3/2 × √3/2 + 1/2 × 1/2
+= 3/4 + 1/4
+= 1
+(2) ∴ ∠BCA = 60°
+∴ ∠ACD = 120°
+由余弦定理：
+cos∠ACD = (AC² + CD² - AD²)/(2AC·CD)
+解得：AD = √14.
+∴ AE = 1/3AD = 2√14/3
+CE² = CA² + AE² - 2CA·AE·cos∠CAE
+= CA² + 1/3(CA² + 2CA·AE·cos∠CAE)
+= 1/3CA² + 2/3CB²
+∴ CE² = (1/3CA + 2/3CB)²
+= 1/9(CA² + 4CB² + 2CA·CB)
+= 26/9
+∴ CE = √26/3
+
+□ □ ■
+□ □ ■
+
+CS 扫描全能王
+3亿人都在用的扫描App
+
+
+=== 第 54 页 ===
+
+解答題
+
+18.（17分）
+
+A E D
+B C
+
+P
+E
+B C
+
+解：(1) ∵ 面 PAB ⊥ 面 ABCD  
+面 PAB ∩ 面 ABCD = AB  
+BC ⊂ 面 ABCD  
+BC ⊥ AB  
+∴ BC ⊥ 面 PAB  
+又 AP ⊂ 面 PAB  
+∴ BC ⊥ AP  
+
+(2) V_{A-PBD} = V_{P-BCD}  
+S_{△BCD} = \frac{(5+3)×2}{2} - \frac{1}{2}×2×2  
+= 5  
+h = AP·sin45° = 1  
+∴ V_{B-PCD} = V_{P-BCD}  
+= \frac{1}{3}h·S_{△BCD}  
+= \frac{5}{3}  
+
+(3) 以 A 为原点建系  
+B (2,0,0) C (2,5,0)  
+D (0,2,0) P (-1,0,1)  
+\overrightarrow{BP} = (-3,0,1)  
+\overrightarrow{OC} = (0,-5,0)  
+\overrightarrow{DE} = (2,-2,0)  
+
+设面 CBP、面 DEP 法向量为 \vec{m}, \vec{n}  
+则 \vec{m} = (1,0,3) \vec{n} = (1,1,3)  
+cosθ = \left| \frac{\vec{m}·\vec{n}}{|\vec{m}|·|\vec{n}|} \right| = \frac{\sqrt{10}}{11}  
+∴ sinθ = \frac{\sqrt{11}}{11}
+
+---
+
+19.（17分）
+
+解：(1) f(x) = y = sinh x = \frac{e^x - e^{-x}}{2}  
+f(-x) = \frac{e^{-x} - e^{x}}{2} = -\frac{e^{x} - e^{-x}}{2}  
+∴ f(-x) = -f(x)  
+∴ y = sinh x 为奇函数  
+
+(2) tanh a > 2 tanh b  
+f(x) = tanh x = \frac{e^x - e^{-x}}{e^x + e^{-x}} = 1 - \frac{2}{e^{2x} + 1}  
+∵ f(x) ∈ (0,1)  
+tanh(a+b) = \frac{tanh a + tanh b}{1 + tanh a · tanh b} < 2 tanh b = tanh a  
+即 tanh(b) < tanh a  
+∴ a > 2b  
+
+(3) 由 f(x) = x ∈ (a,+∞), f(x) ∈ (a,1) 且 x ≠ 0  
+∴ f(x) ∈ (-1,1)  
+cos h'x - sinh'x = 1  
+∴ 1 - tanh²x = \frac{1}{cosh²x}  
+∴ 1 + t² = \frac{1}{cosh²x}, t ∈ (-1,1)
+
+---
+
+\frac{m}{cosh^2 x} - tanh x > -2  
+m(1-t²) - t > -2  
+即 m > \frac{t-2}{1-t²}, t ∈ (-1,1)  
+令 u = t-2, u ∈ (-3,-1)  
+\frac{t-2}{1-t²} = \frac{u}{-u-4u-3} = \frac{1}{(-u)+(\frac{3}{u})-4}  
+∴ (-u)+(\frac{3}{-u})-4 ≥ 2\sqrt{3}-4  
+当且仅当 u = -\sqrt{3}, t = 2-\sqrt{3} 取等  
+∴ \frac{t-2}{1-t²} = \frac{1}{(-u)+(\frac{3}{-u})-4} ≤ -\frac{\sqrt{3}}{2}  
+∴ m ∈ [-1-\frac{\sqrt{3}}{2}, +∞)
+
+CS 扫描全能王
+3亿人都在用的扫描App
+
+
+=== 第 55 页 ===
+
+姓名: 姚轩宇  
+考号: 1025  
+班级: 高一(5)班  
+准考证号: 1025  
+
+---
+
+**2025-2026学年第二学期期末考试**  
+**2028届高一物理试题**
+
+---
+
+### 一、单选题
+
+1. [A] [B] ■ [C] 6. [A] [B] ■ [C]  
+2. [A] [B] ■ [C] ■ 7. ■ [B] [C] [D]  
+3. [A] ■ [C] [D] 8. [A] [B] ■ [D]  
+4. ■ [B] [C] [D] 9. [A] ■ [C] [D]  
+5. [A] [B] ■ [D] 10. [A] [B] ■ [D]
+
+---
+
+### 二、多选题
+
+11. ■ [B] ■ [D] 13. [A] ■ [C] [D]  
+12. ■ [B] [C] ■ 14. [A] ■ ■ [D]
+
+---
+
+### 三、实验题
+
+15. (6分)
+
+(1) ____________  
+(2) ____________  
+(3) ____________
+
+手写答案：  
+(1) A  
+(2) a  
+(3) 1.6  
+
+16. (8分)
+
+(1) ____________  
+(2) ____________  
+(3) ____________  
+(4) ____________
+
+手写答案：  
+(1) AC  
+(2) 大于  
+(3) B  
+(4) ____________
+
+---
+
+### 三、计算题
+
+17. (8分)
+
+解：（1）由图像得，  
+T = t₀ - 0 = 4s  
+
+（2）由题：P、Q相距6m，则  
+λ/2 = 6m  
+解得：λ = 12m  
+
+由 v = λ/T 得  
+波速 v₀ = 3 m/s  
+
+（手写数字“4”）
+
+---
+
+18. (8分)
+
+解：（1）由题：将物体能通过C点  
+由机械能守恒：  
+Eₖ = mgR  
+
+（2）由（1）得：½mv₀² = mgR  
+解得：v₀ = √(2gR)  
+
+由 vₜ² - v₀² = 2aX 得  
+a = (vₜ² - v₀²)/(2L) = -5gR/(2L)  
+
+方向水平向左。  
+
+由 Fₜ = ma  
+即：(mg)/m = 5gR/(2L)  
+解得：t₁ = 5R/(2L)  
+
+（手写数字“2”）
+
+---
+
+19. (14分)
+
+解：（1）由动量守恒：  
+m₂·v₀ = (m₁ + m₂)·vₖ  
+解得：vₖ = 3 m/s  
+
+由能量守恒：  
+½m₂·v₀² = ½(m₁ + m₂)·vₖ² + ΔE  
+解得：ΔE = 9 J  
+
+（2）由动能定理：  
+½(m₁ + m₂)·vₖ² = (m₁ + m₂)·g·h  
+解得：h = 0.45 m  
+
+由动量定理：  
+I = Δp  
+则：对时间 I = (m₁ + m₂)·vₖ = 6 μS  
+
+（3）由 F̅ = m·(p/t)  
+F̅ = T̅·mg / (m₁ + m₂)g =  
+
+（手写数字“6”）
+
+---
+
+请在各题目的答题区域内作答，超出黑色矩形边框限定区域的答案无效。
+
+---
+
+右下角二维码及文字：  
+CS 扫描全能王  
+3亿人都在用的扫描App
+
+
+=== 第 56 页 ===
+
+沈轩宇 -1
+
+guess lantern riddles ✓
+in the range ✓
+Lantern Festival ✓
+keep one's figure ✓
+congratulate sb. on ✓
+lose one's figure ✓
+congratulate oneself on ✓
+on special occasions ✓
+congratulations to sb. on ✓
+on occasion ✓
+express one's congratulations to sb. on on no occasion ✓
+attend the ceremony ✓
+have a lot in common with ✓
+a letter of congratulation ✓
+represent as ✓
+hold a ceremony ✓
+diamond (golden) silver wedding ✓
+opening ceremony ✓
+a wedding feast ✓
+ending ceremony ✓
+in horror ✓
+wedding ceremony ✓
+to one's horror ✓
+gratulation ceremony ✓
+out of respect ✓
+after all ✓
+in respect of ✓
+all in all ✓
+play a role in ✓
+in all ✓
+not ... at all ✓✓
+above all ✓
+first of all ✓
+be pleased to do ✓
+be pleased with ✓
+to be frank ✓
+frankly speaking ✓
+expect for ✓
+expect ✓
+besides ✓
+a wide range of ✓
+range from ... to ✓
+out of the range ✓
+
+
+=== 第 57 页 ===
+
+学生姓名： 沈轩宇
+班级： 高一5
+日期:2026-06-26
+学生信息： 93969319
+
+若试题存在引导语或结束语，需要写在正文区域哦~
+
+Hello everyone!
+
+My name is Li Hua. When it comes to Confucianism, kindness has become a popular topic. With the aim of encouraging classmates to understand the Confucianism, I'd like to share some of my understanding of kindness.
+
+A few days ago, I had a deeper understanding of kindness through an special experience. We were having English class on that day and everyone had to take their exam paper. But several classmates forgot to bring the paper to school. So out of kindness, I shared extra papers with them and received their thanks. After that, I realized we should attach importance to kindness and spare no efforts to develop our virtue.
+
+How about taking actions to practice kindness. I wish kindness could make a better life.
+
+12.5
+
+扫描全能王
+3亿人都在用的扫描App
+
+
+=== 第 58 页 ===
+
+▶写作点评
+
+【内容】
+内容完整性：学生作答覆盖了演讲稿格式的开头和结尾，结合了具体的简单事件（分享试卷帮助同学），并表达了对“仁”的认识（重视善意、培养美德），内容要点无缺失，格式完整，能紧扣题目要求，完整呈现了演讲稿的基本结构，且核心内容要点均有涉及，体现了较好的内容完整性。对“仁”的认识部分可进一步结合儒家思想的具体内涵展开，使内容更深入。
+
+【篇章结构】
+篇章结构衔接性：学生写作中主体内容使用了"With the aim of..."引出分享目的，“Few days ago”引出具体经历，“After that”连接经历与感悟，“How about...”过渡到呼吁，整体结构从引入主题到分享经历再到感悟与呼吁，基本清晰，但部分衔接（如从“kindness has become a popular topic”到“share some of my understanding”的过渡）稍显生硬。能够通过时间顺序（“Few days ago”）和逻辑连接词（“After that”）组织内容，使演讲从引入主题到具体事例再到感悟的推进较为自然，符合演讲稿的基本结构要求。部分衔接词句的使用可以更流畅，例如在引出分享目的时，可增加更贴近听众的表达（如“Today, I'm here to...”），使主题引入更直接；在经历与感悟的衔接上，可补充更具体的情感过渡（如“This experience made me think...”），增强内容连贯性。
+
+【卷面】
+学生作答共计124字左右，卷面无明显涂改痕迹。整体来看，书写工整规范，卷面整洁美观，排版布局合理，展现出良好的书写习惯和书面意识。
+
+▶个性化润色
+个性诊断：你的应用文在规范基础上表达更丰富，段落逻辑清晰，但表达仍偏笼统，细节不够生动。根据最近发展区理念，下一阶段需精雕细琢，迈向生动：将笼统词汇替换为具体表达；优化复合句式；补充合理细节；使用连接词强化逻辑，从“规范”走向“生动”。为冲击满分蓄力。
+
+从词到句，从句到点 组织成文，实现清晰
+规范表达，迈向良好 精雕细琢，冲击满分 个性鲜明，创新突破
+
+内容与结构润色
+1.【原句】Few days ago, I had a deeper understanding of kindness with a special experience.
+【润色】A special experience last week deepened my understanding of "kindness", the core of Confucianism.
+丰富细节支撑 添加了"last week"明确了事件发生的时间，同时点明“kindness”是“the core of Confucianism”，紧扣演讲主题，让内容更贴合题目要求。
+深化内容逻辑 将原句中较为平淡的表述调整为更直接的因果逻辑，用“deepened”直接体现经历对理解“仁”的作用，强化了经历与主题认知的关联。
+
+2.【原句】After that, I realized we should attach importance to kindness and spare no efforts to develop our virtue.
+【润色】This small act made me realize that "kindness" is not grand talk but warm, practical care, which is the essence of Confucian virtue.
+深化内容逻辑 将原句空泛的感悟具体化，点明“kindness”是“warm, practical care”而非空泛谈论，同时明确其是儒家美德的核心，升华了对“仁”的认知，让主旨更深刻。
+丰富细节支撑 用“This small act”指代前文分享试卷的行为，让感悟的来源更清晰，补充“not grand talk but warm, practical care”这一细节，使对“仁”的理解更具体可感。
+
+语言与表达润色
+1.【原句】With the aim of encouraging classmates to understand the Confucianism, I'd like to share some of my understanding of kindness.
+【润色】To help you better grasp Confucianism, I'd like to share how a small act shaped my understanding of its core value—"kindness".
+优化词汇运用 将“With the aim of encouraging”简化为更简洁的“To help”，将普通动词“understand”替换为更精准的“grasp”，同时点明“kindness”是儒家的“core value”，用词更书面化、精准。
+优化句式结构 把简单的目的状语+陈述句，调整为“To help... I'd like to share how...”的句式，引入宾语从句，使句子结构更丰富，表达更有层次感。
+
+2.【原句】So out of kindness, I shared extra papers with them and received their thanks.
+【润色】Out of kindness, I lent them my spare papers, and their grateful smiles made my day.
+优化词汇运用 将拼写错误的“kindness”修正为“kindness”，将“extra papers”替换为更符合语境的“spare papers”，用“grateful smiles”替代笼统的“received their thanks”，用词更准确生动。
+优化句式结构 将前后并列的简单句调整为前后有呼应的句式，后半句“their grateful smiles made my day”补充了行为带来的积极感受，让句子更有情感温度，结构更饱满。
+
+-------------------------------------------------------------- 完整报告请登录智学网查看 --------------------------------------------------------------
+✦ 以上内容由AI生成 ✦
+
+CS 扫描全能王
+3亿人都在用的扫描App
+
+
+=== 第 59 页 ===
+
+《高中物理 2026 年 06 月 27 日 复习 4》参考答案
+
+| 题号 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|------|---|---|---|---|---|---|---|---|---|---|
+| 答案 | C | D | B | C | D | B | A | D | D | A |
+
+| 题号 | 11 | 12 | 13 | 14 |   |   |   |   |   |   |
+|------|----|----|----|----|---|---|---|---|---|---|
+| 答案 | BC | BD | BD | AD |   |   |   |   |   |   |
+
+1. C 【难度】0.85  
+【详解】AB．作出光在水晶中的光路图如图所示  
+
+单色光从 AB 的中点 E 平行 AC 入射，则入射角 $ i = 45^\circ $，连接 BC，则有 $ (EC)^2 = (BC)^2 + (BE)^2 $  
+
+解得 $ EC = \frac{\sqrt{10}}{2} R $。  
+
+在 △OEC 中根据正弦定理有 $ \frac{R}{\sin \angle OEC} = \frac{EC}{\sin 135^\circ} $  
+
+可得 $ \sin \angle OEC = \frac{\sqrt{5}}{5} $  
+
+解得 $ n = \frac{\sqrt{10}}{2} $，故 AB 错误；  
+
+CD．由对称性可知，单色光从 E 点射入到从 AD 边射出的时间为 $ t = \frac{2EC}{v} $  
+
+又光在水晶中的传播速度 $ v = \frac{c}{n} $  
+
+解得 $ t = \frac{5R}{c} $ 故 C 正确，D 错误。
+
+2. D 【难度】0.85  
+【详解】A．物体 B 从 P 向 O 运动的过程中，弹簧的压缩量逐渐减小，所以弹性势能逐渐变小，故 A 正确；  
+
+B．物体 B 处于 PO 之间某位置时开始计时，经 $ \frac{T}{2} $ 时间，由运动的对称性可知，物体 B 一定运动到 OQ 之间，故 B 正确；  
+
+C．物体 B 和 A 整体做简谐运动，根据对称性，当物体 B 的速度为 v 时开始计时，每经过 T 时间，物体 B 的速度仍为 v，故 C 正确；  
+
+D．根据牛顿第二定律，整体的加速度大小 $ a = \frac{kx}{M + m} $  
+
+对物体 A，根据牛顿第二定律 $ f = ma = \frac{mkx}{M + m} $，故 D 错误。本题选错误的，故选 D。
+
+3. B 【难度】0.65  
+【详解】AB．空间站中的物体处于完全失重状态，甲图中的小球所受的弹力不受失重的影响，则小球仍将在弹力的作用下来回振动，A 错误，B 正确；  
+
+CD．图乙中的小球在地面上由静止释放时，所受的回复力是重力的分量，而在空间站中处于完全失重时，回复力为零，则小球由静止释放时，小球仍静止不动，不会来回摆动；也不会做匀速圆周运动，若给小球一定的初速度，则小球在竖直面内做匀速圆周运动，C、D 错误。故选 B。
+
+4. C 【难度】0.72  
+
+答案第 1 页，共 10 页  
+
+CS 扫描全能王  
+3亿人都在用的扫描App
+
+
+=== 第 60 页 ===
+
+【详解】A、波的频率由波源决定，声波从空气传入水中时波源不变，因此频率不变，故A错误；  
+B、根据多普勒效应，当波源向观察者靠近时，观察者接收到的波的频率大于波源本身的频率，故B错误；  
+C、发生明显衍射的条件是障碍物尺寸与波长相近或小于波长。同一障碍物尺寸固定，波长越长越容易满足衍射条件，因此越容易发生明显衍射现象，故C正确；  
+D、光导纤维利用光的全反射原理，全反射的前提是光从光密介质向光疏介质，因此内芯为光密介质，外套为光疏介质，故D错误。故选C。
+
+5．D 【难度】0.65  
+【详解】A、碰撞瞬间C相对地面向左运动，选项A错误；  
+B、向右为正方向，则AB碰撞过程由动量守恒 $ m_{\mathrm{A}} - m_{\mathrm{B}} = 2m_{\mathrm{A}} $，解得 $ v = 1 \, \mathrm{m/s} $  
+方向向右；当三者共速时 $ 2m_{\mathrm{A}} - m_{\mathrm{C}} = 3m_{\mathrm{A}} $，可知 $ v = 0 $  
+即最终三者一起静止。可知经历的时间 $ t = \frac{v_{\mathrm{C}}}{\mu g} = \frac{2}{0.5 \times 10} = 0.4 \, \mathrm{s} $，选项B错误；  
+C、碰撞到三者相对静止摩擦产生的热量 $ Q = \frac{1}{2} \times 2m_{\mathrm{A}} v^2 + \frac{1}{2} m_{\mathrm{C}} v_{\mathrm{C}}^2 = 3J $，选项C错误；  
+D、碰撞到三者相对静止由能量关系可知 $ Q = \mu mgx_{\mathrm{相}} $，可得 $ x_{\mathrm{相}} = 0.6 \, \mathrm{m} $，选项D正确。故选D。
+
+6．B 【难度】0.65  
+【详解】根据图像可知 $ t = 4 \, \mathrm{s} $ 时M点开始向上振动，故此时一列波传播到M点，此后两列波按平衡位置都传到M点，第一列波使M点向下振动，之后振幅减小，则此时M点振动减弱，可知第二列波使M点向上振动。  
+A、$ S_1 $、$ S_2 $ 到M的距离之差为6m，由图可知两列波传到M点的时间差为3s，根据 $ v = \frac{\Delta s}{\Delta t} $ 可得波速为 $ v = \frac{6}{3} \, \mathrm{m/s} = 2 \, \mathrm{m/s} $  
+故波长为 $ \lambda = vT = 4 \, \mathrm{cm} $，故A错误；  
+B、根据前面分析可知两列波刚传到M点时均使M点向上振动，故两列波的起振方向均沿y正方向，故B正确；  
+C、两列波频率相等，在平面内能产生干涉现象，故C错误；  
+D、由 $ t = 4.5 \, \mathrm{s} $ 和 $ t = 7.5 \, \mathrm{s} $ 时的位移知第一列的振幅为3cm，第二列波的振幅为 $ A_2 = 3 \, \mathrm{cm} - 1 \, \mathrm{cm} = 2 \, \mathrm{cm} $，故D错误。故选B。
+
+7．A 【难度】0.65  
+【详解】A、由a图可知波长 $ \lambda = 8 \, \mathrm{m} $
+
+答案：21页，共10页
+
+扫描全能王
+3亿人都在用的扫描App
+
+
+=== 第 61 页 ===
+
+由 b 图可知周期 $T=8 \mathrm{~s}$
+
+则波速 $v=\frac{\lambda}{T}=\frac{8}{8} \mathrm{~m} / \mathrm{s}=1 \mathrm{~m} / \mathrm{s}$
+
+由 b 图可知 $t=0$ 时，P 点向 y 轴正方向振动，结合 a 图可知该波沿 x 轴正方向传播，故 A 正确；
+
+B. 由 $t_{1}=4 \mathrm{~s}=\frac{T}{2}$
+
+所以质点 P 经 4s 振动的路程为 $s=2 A=2 \times 0.5 \mathrm{~m}=1 \mathrm{~m}$，故 B 错误；
+
+C. 由于该波沿 x 轴正方向传播，所以此时刻质点 Q 的速度沿 y 轴负方向，故 C 错误；
+
+D. 由 $t_{2}=2 s=\frac{1}{4} T$
+
+质点 Q 在 $t=2 \mathrm{~s}$ 时，在 y 轴负向最大位移处，加速度最大。故 D 错误。故选 A。
+
+8. D 【难度】0.65
+
+【详解】AB. 物块在水平桌面上运动，受到重力、桌面的支持力、橡皮绳的弹力以及摩擦力的作用；而运动方向受橡皮绳的弹力和摩擦力作用，其合力不满足简谐运动的回复力特点 $(F=-k x)$，因摩擦力是恒力，不随位移按比例变化，所以物块不做简谐运动，故 AB 错误；
+
+C. 若 $\angle A O B=90^{\circ}$ 时每根橡皮绳的弹力为 $F$，两根橡皮绳弹力的合力 $F_{\text {弹 } \mathrm{h}}=\sqrt{F^{2}+F^{2}}=\sqrt{2} F$
+
+物块还受到摩擦力为 $f=\mu N=\mu m g$
+
+则物块所受合力为 $F_{\mathrm{g}}=\sqrt{2} F-\mu m g$，故 C 错误；
+
+D. 若物块第一次到达 C 点的速度为 $v_{0}$，物块从 O 点运动到 C 点，由动能定理可知 $W-\mu m g L=\frac{1}{2} m v_{0}^{2}-0$
+
+解得橡皮绳对物块做的功为 $W=\frac{1}{2} m v_{0}^{2}+\mu m g L$，故 D 正确。故选 D。
+
+9. D 【难度】0.4
+
+【详解】A. 滑块从 A 滑到 C 的过程中水平方向动量守恒，竖直方向上合力不为零，系统动量不守恒，故 A 错误；
+
+B. 滑块刚滑到 B 点时速度最大，取水平向右为正方向，由水平方向动量守恒定律和机械能守恒定律得
+
+$$
+0=m v_{\mathrm{m}}-M v_{\mathrm{M}}
+$$
+
+$$
+m g R=\frac{1}{2} m v_{\mathrm{m}}^{2}+\frac{1}{2} M v_{\mathrm{M}}^{2}
+$$
+
+解得 $v_{\mathrm{m}}=\sqrt{\frac{3 g R}{2}}, \quad v_{\mathrm{M}}=\sqrt{\frac{g R}{6}}$
+
+所以滑块滑到 B 点时的速度为 $\sqrt{\frac{3 g R}{2}}$，故 B 错误；
+
+C. 设全程小车相对地面的位移大小为 $s$，根据题意可知全程滑块水平方向相对小车的位移为 $R+L$，则滑块水平方向相对地面的位移为 $x^{\prime}=R+L-s$
+
+滑块与小车组成的系统在水平方向动量守恒，取水平向右为正方向，在水平方向，由动量守恒定律得
+
+答案第 3 页，共 10 页
+
+CS 扫描全能王
+3亿人都在用的扫描App
+
+
+=== 第 62 页 ===
+
+已知 $ M = 3m $，解得：$ s = \frac{1}{4}(R + L) $，$ x = \frac{3}{4}(R + L) $
+
+$$
+m(R + L - s) - Ms = 0
+$$
+
+滑块在竖直方向上相对地面的位移为 $ R $，故滑块的位移 $ s_0 = \sqrt{R^2 + x^2} = \frac{\sqrt{25R^2 + 9L^2 + 18RL}}{4} $，故 C 错误。
+
+D. 系统在水平方向动量守恒，以向右为正方向，对整个过程，由动量守恒定律得 $ 0 = (m + M)v' $，解得 $ v' = 0 $
+
+由能量守恒定律得 $ mgR = \frac{1}{2}mv_0^2 $
+
+解得 $ L = \frac{P}{\mu} $，故 D 正确。故选 D。
+
+【难度】0.4
+
+【详解】A. 物块 A 离开墙壁时 B 回到初始点具有向右的速度，根据能量守恒可知此时 B 的速度 $ v_B = -v_0 $
+
+对整体有 $ I_B = 2 \times 2mv_0 = 4mv_0 $
+
+此即墙壁对 A 的总冲量大小，A 正确；
+
+B. 墙壁对 A 作用过程中 A 没有位移，因此墙壁对 A 不做功，B 错误；
+
+C. 物块 A 离开墙壁后，A 达最大速度时弹簧恢复原长，AB 与弹簧系统动量守恒、能量守恒，有
+
+$$
+2mv_0 = mv_1 + 2mv_2, \quad \frac{1}{2} \times 2mv_0^2 = \frac{1}{2}mv_1^2 + \frac{1}{2} \times 2mv_2^2
+$$
+
+解得 $ v_1 = \frac{4}{3}v_0 $，$ v_2 = \frac{1}{3}v_0 $，C 错误；
+
+D. 物块 B 向左速度为 0 时，弹簧压缩最短弹性势能最大，有 $ E_{pm} = \frac{1}{2} \times 2mv_0^2 = mv_0^2 $，D 错误；
+
+故选 A。
+
+【难度】0.85
+
+【详解】A. 紫光的频率高，折射率大，故 A 错误；
+
+B. 玻璃对 b 光的折射率为 $ n = \frac{\sin \alpha}{\sin(90^\circ - \beta)} = \sqrt{2} $，故 B 正确；
+
+CD. 光在介质中的传播速度为 $ v = \frac{c}{n} $
+
+由于 a 光的折射率大，因此 a 光在玻璃中的传播速度比 b 光的小，故 C 正确，D 错误。故选 BC。
+
+12. BD 【难度】0.65
+
+【详解】A. 根据题图可知甲波的波长 $ \lambda_甲 = 4cm $
+
+根据 $ \lambda_甲 = vT_甲 $ 可得 $ T_甲 = 4s $，A 错误；
+
+B. 设 N 左边在平衡位置的质点与 N 质点平衡位置的距离为 $ x $，根据题图结合 $ 1cm = 2\sin \frac{\pi}{4}x \times \frac{\pi}{2} (cm) $
+
+$$
+X6m - 2m - 2x = \frac{\lambda}{2}
+$$
+
+可得 $ x = 0.5m $
+
+C. $ t = 6s $ 时即
+
+答案第 4 页，共 10 页
+
+CS 扫描全能王
+3亿人都在用的扫描App
+
+
+=== 第 63 页 ===
+
+可得 $x=0.5 \mathrm{~m}, \quad \lambda_{2}=6 \mathrm{~m}$, B 正确;
+
+C. $t=6 \mathrm{~s}$ 时即经过 $T_{\mathrm{m}}+\frac{T_{\mathrm{m}}}{2}$, 结合同侧法可知 $M$ 向 $y$ 轴负方向运动, C 错误;
+
+D. 同理根据 $\lambda_{\mathrm{c}}=v T_{\mathrm{c}}$, 可得 $T_{\mathrm{c}}=6 \mathrm{~s}$
+
+根据同侧法可知 $t=0$ 时 $N$ 向 $y$ 轴负方向运动, $t=6 \mathrm{~s}$ 时即经过时间 $T_{\mathrm{c}}, N$ 仍向 $y$ 轴负方向运动, D 正确。
+
+故选 BD。
+
+13. BD 【难度】0.65
+
+【详解】A. 根据牛顿第三定律结合题图可知 $t=0.15 \mathrm{~s}$ 时, 蹦床对运动员的弹力最大, 蹦床的形变量最大, 此时运动员处于最低点, 运动员的重力势能最小, 故 A 错误;
+
+BC. 根据题图可知运动员从 $t=0.30 \mathrm{~s}$ 离开蹦床到 $t=2.3 \mathrm{~s}$ 再次落到蹦床上经历的时间为 $2 \mathrm{~s}$, 根据竖直上抛运动的对称性可知, 运动员上升时间为 $1 \mathrm{~s}$, 则在 $t=1.3 \mathrm{~s}$ 时, 运动员恰好运动到最大高度处, $t=0.30 \mathrm{~s}$ 时运动员的速度大小 $v=10 \times 1 \mathrm{~m} / \mathrm{s}=10 \mathrm{~m} / \mathrm{s}$, 故 B 正确, C 错误;
+
+D. 同理可知运动员落到蹦床时的速度大小为 $10 \mathrm{~m} / \mathrm{s}$, 以竖直向上为正方向, 根据动量定理
+
+$$
+F \cdot \Delta t-m g \cdot \Delta t=m v-(-m v)
+$$
+
+其中 $\Delta t=0.3 \mathrm{~s}$
+
+代入数据可得 $F=4600 \mathrm{~N}$
+
+根据牛顿第三定律可知运动员每次与蹦床接触到离开过程中对蹦床的平均作用力大小为 $4600 \mathrm{~N}$, 故 D 正确。故选 BD。
+
+14. AD 【难度】0.4
+
+【详解】A. 子弹和木块相互作用过程系统动量守恒, 令子弹穿出木块后子弹和木块的速度的速度分别为 $v_{1}, v_{2}$, 则有 $m v_{0}=m v_{1}+M v_{2}$
+
+子弹和木块相互作用过程中合力都为 $f=k v_{0}$, 因此子弹和物块的加速度分别为 $a_{1}=\frac{f}{m}, a_{2}=\frac{f}{M}$
+
+由运动学公式可得子弹和木块的位移分别为 $2 a_{1} x_{1}=v_{0}^{2}-v_{1}^{2}, 2 a_{2} x_{2}=v_{2}^{2}$
+
+$$
+x_{1}-x_{2}=L
+$$
+
+联立上式可得
+
+$$
+v_{2}=\frac{m\left[v_{0}-\sqrt{v_{0}^{2}-2\left(\frac{k v_{0}}{m}+\frac{k v_{0}}{M}\right) L}\right]}{M+m}
+$$
+
+因此木块的速度最大即 $v_{0}-\sqrt{v_{0}^{2}-2\left(\frac{k v_{0}}{m}+\frac{k v_{0}}{M}\right) L}$ 取极值即可, 该函数在 $2\left(\frac{k}{m}+\frac{k}{M}\right) L$ 到无穷单调递减, 因此当
+
+$$
+v_{0}=2\left(\frac{k}{m}+\frac{k}{M}\right) L=2 \frac{k L(M+m)}{M m}
+$$
+
+木块的速度最大, A 正确;
+
+B. 则子弹穿过木块时木块的速度为 $v_{2}=\frac{m v_{0}}{M+m}$
+
+答案第 5 页，共 10 页
+
+
+=== 第 64 页 ===
+
+由运动学公式 $v_{2}=a_{2} t$
+
+可得 $t=\frac{m M}{k(m+M)}$，故 B 错误；
+
+C. 由能量守恒可得子弹和木块损失的能量转化为系统摩擦生热，即 $\Delta E=Q=f L=\frac{2 k^{2} L^{2}(m+M)}{m M}$
+
+故 C 错误；
+
+D. 木块加速过程运动的距离为 $x_{2}=\frac{0+v_{2}}{2} t=\frac{m L}{M+m}$，故 D 正确。故选 AD。
+
+15. (1)BC (2) $\sqrt{l}$ (3)CD (4) $0.4 \pi$ 0.05kg 【难度】0.65
+
+【详解】(1) A. 测出摆线长加上摆球的半径即为摆长，故 A 错误：
+
+B. 把单摆从平衡位置拉开一个很小的角度释放，使之做简谐运动，故 B 正确：
+
+C. 在摆球经过平衡位置时开始计时，此位置摆球的速度最大，特征明显，便于观察，故 C 正确：
+
+D. 把秒表记录摆球一次全振动的时间作为周期，误差较大，应用累积法测量周期，故 D 错误。
+
+故选 BC。
+
+(2) [1]由单摆周期公式 $T=2 \pi \sqrt{\frac{l}{g}}=\frac{2 \pi}{\sqrt{g}} \sqrt{l}$
+
+可知 $T \propto \sqrt{l}$，即描绘 $T-\sqrt{l}$ 图像：
+
+[2]根据上述分析可知，其斜率 $k=\frac{2 \pi}{\sqrt{g}}$
+
+解得 $g=\frac{4 \pi^{2}}{k^{2}}$
+
+(3) [1]A. 根据单摆周期公式 $T=2 \pi \sqrt{\frac{l}{g}}$，整理得 $g=\frac{4 \pi^{2} l}{T^{2}}$。可知振幅的大小对重力加速度的大小没有影响，故 A 错误：
+
+B. 开始计时时，过早按下秒表，周期偏大，则 g 偏小，B 错误：
+
+C. 测量周期时，误将摆球 n-1 次全振动的时间记为 n 次全振动的时间，则期偏小，则偏大，C 正确：
+
+D. 测量摆长时，以悬点到小球下端边缘的距离为摆长，导致摆长偏大，g 值偏大，故 D 正确。故选 CD。
+
+(4) [1]由于一个周期内摆球经过最低点两次，故单摆的周期为 $T=0.4 \pi s$
+
+[2]摆球在最高点时，细线的拉力最小，设此时摆线与竖直方向的夹角为 $\theta$，则有 $F_{\min }=m g \cos \theta$
+
+在最低点时，细线的拉力最低，设此时摆球的速度为 v，则有 $F_{\max }-m g=\frac{m v^{2}}{L}$
+
+摆球从最高点到最低点的过程中，由动能定理可得 $m g L(1-\cos \theta)=\frac{1}{2} m v^{2}$
+
+由图可知 $F_{\min }=0.495 N, F_{\max }=0.510 N$
+
+联立解得 $m=0.05 k g$
+
+答案第 6 页，共 10 页
+
+CS 扫描全能王
+3亿人都在用的扫描App
+
+
+=== 第 65 页 ===
+
+16. 乙 AD/DA $m_{1} \cdot OP = m_{1} \cdot OM + m_{2} \cdot ON$ C 【难度】0.65
+
+【详解】（1）[1] 若要求碰撞动能损失最大，则应该使碰后两滑块结合在一起，则应选下图中的乙。
+
+（2）[2] 若碰撞过程动量守恒，应有 $m_{1}v_{1} + m_{2}v_{2} = m_{1}v_{0}$ ， $v_{0}$ 是 $m_{1}$ 单独下落时离开轨道时的速度，$v_{1}$、$v_{2}$ 是两球碰后 $m_{1}$、$m_{2}$ 离开轨道时的速度，则有 $m_{1}\frac{OP}{t} = m_{1}\frac{OM}{t} + m_{2}\frac{ON}{t}$
+
+即 $m_{1} \cdot OP = m_{1} \cdot OM + m_{2} \cdot ON$
+
+因此要测量两个小球的质量 $m_{1}$ 和 $m_{2}$ 以及它们的水平射程 $OM$ 和 $ON$，没有必要测量小球 $m_{1}$ 开始释放的高度 $h$ 和抛出点距地面的高度 $H$。故选 AD。
+
+[3] 设落地时间为 $t$，则 $v_{0} = \frac{OP}{t}, \ldots, v_{1} = \frac{OM}{t}, \ldots, v_{2} = \frac{ON}{t}$
+
+而动量守恒的表达式是 $m_{1}v_{0} = m_{1}v_{1} + m_{2}v_{2}$
+
+所以若两球相碰前后的动量守恒，则 $m_{1} \cdot OP = m_{1} \cdot OM + m_{2} \cdot ON$
+
+[4] AB. 设 $O'$ 与斜槽末端距离 $L$，小球碰后做平抛运动，速度越快，下落高度越小，单独一个球下落时，落点为 $P'$，两球碰撞后，被碰球速度快，落点为 $N'$，入射球落点为 $M'$，根据动量守恒定律 $m_{1}v_{0} = m_{1}v_{1} + m_{2}v_{2}$
+
+而速度 $v = \frac{L}{t}$
+
+根据 $h = \frac{1}{2}gt^{2}$ 可得 $t = \sqrt{\frac{2h}{g}}$
+
+则可解得 $v_{0} = \sqrt{\frac{L}{2OP'} \cdot \frac{g}{g}}, \quad v_{1} = \sqrt{\frac{L}{2OM'} \cdot \frac{g}{g}}, \quad v_{2} = \sqrt{\frac{L}{2ON'} \cdot \frac{g}{g}}$
+
+代入动量守恒表达式，有 $\frac{m_{1}}{\sqrt{OP'}} = \frac{m_{1}}{\sqrt{OM'}} + \frac{m_{2}}{\sqrt{ON'}}$ ，故 AB 错误；
+
+CD. 根据机械能守恒 $\frac{1}{2}m_{1}v_{0}^{2} = \frac{1}{2}m_{1}v_{1}^{2} + \frac{1}{2}m_{2}v_{2}^{2}$
+
+代入速度表达式 $\frac{m_{1}}{OP'} = \frac{m_{1}}{OM'} + \frac{m_{2}}{ON'}$ ，故 C 正确，D 错误。故选 C。
+
+17. (1) 沿 $y$ 轴正方向，沿 $x$ 轴正方向或水平向右 （2）$4 \times 10^{3} \mathrm{~m/s}$ （3）122km 【难度】0.85
+
+【详解】（1）由振动图像和波动图像得，该地震简谐横波的传播方向沿 $x$ 轴正方向或水平向右。$t = 1.0 \mathrm{s}$ 时，质点 $P$ 沿 $y$ 轴正方向振动。
+
+（2）由振动图像和波动图像得波长 $\lambda = 4 \mathrm{km}$，周期 $T = 1.0 \mathrm{s}$，由 $v = \frac{\lambda}{T}$
+
+解得 $v = 4 \times 10^{3} \mathrm{~m/s}$
+
+（3）质点 $P$ 振动 $30 \mathrm{s}$ 后，波沿 $x$ 轴正方向传播的距离为 $\Delta x = vt$
+
+则 $d_{\max} = \Delta x + x_{0}$ 解得 $d_{\max} = 122 \mathrm{km}$
+
+18. (1) $4 \mathrm{m/s}$ （2）$0.9 \mathrm{J}$ （3）$0.2 \mathrm{m}$ （4）$3 \mathrm{N}$ 【难度】0.65
+
+答案第 7 页，共 10 页
+
+CS 扫描全能王
+3亿人都在用的扫描App
+
+
+=== 第 66 页 ===
+
+【详解】(1) 滑块从 P 点到 B 点由动能定理 $ mgL\sin30^\circ = \frac{1}{2}mv^2 $
+
+解得到达 B 点的速度 $ v = 4\, \text{m/s} $
+
+(2) 物块滑上传送带后做加速运动直到与传送带共速，摩擦力对其做的功 $ W_f = \frac{1}{2}mv_0^2 - \frac{1}{2}mv^2 = 0.9\, \text{J} $
+
+(3) 物块在传送带上加速运动的加速度为 $ a = \mu g = 2.5\, \text{m/s}^2 $
+
+加速到共速时用的时间 $ t = \frac{v - v_0}{a} = \frac{5 - 4}{2.5} = 0.4\, \text{s} $
+
+在传送带上滑动过程中产生的滑痕长度 $ \Delta x = v^2t - \frac{v_0 + v}{2}t = 0.2\, \text{m} $
+
+(4) 从滑块开始进入圆弧槽到到达圆弧槽最高点由水平方向动量守恒和能量关系可知 $ mv_0 = mv_1 + Mv_2 $,
+
+$ \frac{1}{2}mv_0^2 = \frac{1}{2}mv_1^2 + \frac{1}{2}Mv_2^2 + 2mgR $
+
+联立解得 $ v_1 = -2.2\, \text{m/s}, \quad v_2 = 0.8\, \text{m/s} $
+
+(另一组 $ v_1 = 3.2\, \text{m/s}, \quad v_2 = 0.2\, \text{m/s} $，因不合实际舍掉)
+
+对滑块在最高点时由牛顿第二定律 $ F + mg = m\frac{(v_1 - v_2)^2}{R} $
+
+解得 $ F = 3\, \text{N} $
+
+19. (1) $ 6\, \text{m/s} $，水平向左，$ \frac{3}{2}\, \text{m/s} $，水平向右 (2) $ \frac{3}{2}\, \text{m/s} $，水平向左，$ E_{\text{pm}} = \frac{2}{5}\, \text{J} $ 【难度】0.65
+
+【详解】(1) 根据题意可知，小球从下落到 P 处过程中，水平方向上动量守恒，则有 $ mv_1 = Mv_2 $
+
+由能量守恒定律有 $ mgh = \frac{1}{2}mv_1^2 + \frac{1}{2}Mv_2^2 $
+
+联立解得 $ v_1 = 6\, \text{m/s}, \quad v_2 = \frac{3}{2}\, \text{m/s} $
+
+即小球速度为 $ 6\, \text{m/s} $，方向水平向左，大物块速度为 $ \frac{3}{2}\, \text{m/s} $，方向水平向右。
+
+(2) 由于小球落在物块 a 正上方，并与其粘连，小球竖直方向速度变为 0，小球和物块 a 水平方向上动量守恒，
+
+但，必有 $ mv_1 = (m + m_a)v_3 $
+
+解得 $ v_3 = 2\, \text{m/s} $
+
+设当弹簧形变量为 $ x_1 $ 时物块 b 的固定解除，此时小球和物块 a 的速度为 $ v_4 $，根据胡克定律 $ F = kx_1 $
+
+系统机械能守恒 $ \frac{1}{2}(m + m_a)v_3^2 = \frac{1}{2}(m + m_a)v_4^2 + \frac{1}{2}kx_1^2 $
+
+联立解得 $ v_4 = 1\, \text{m/s}, \quad x_1 = 0.3\, \text{m} $
+
+固定解除之后，小球、物块 a 和物块 b 组成的系统动量守恒，当三者共速时，弹簧的弹性势能最大，由动量守恒定律得 $ (m + m_a)v_4 = (m + m_a + m_b)v_0 $
+
+解得 $ v_0 = \frac{3}{2}\, \text{m/s} $，方向水平向左。
+
+答案第 8 页，共 10 页
+
+扫描全能王
+3亿人都在用的扫描App
+
+
+=== 第 67 页 ===
+
+由能量守恒定律可得，最大弹性势能为 $ E_{\mathrm{P}} = \frac{1}{2}(m + m_0)v_1^2 + \frac{1}{2}v_3^2 - \frac{1}{2}(m + m_0 + m_1)v_3^2 = \frac{5}{2}J $
+
+20. (1) 40N; (2) 4m/s; (3) 0.15 【难度】0.65
+
+【详解】根据题意，设 AC 质量为 $ m = 2kg $, B 的质量为 $ M = 6kg $, 细绳 OP 长为 $ l = 1.6m $, 初始时细线与竖直方向夹角 $ \theta = 60^\circ $。
+
+(1) A 开始运动到最低点有 $ mg(l - \cos\theta) = \frac{1}{2}mv_0^2 - 0 $
+
+对最低点受力分析，根据牛顿第二定律得 $ F - mg = \frac{mv_0^2}{l} $
+
+解得 $ v_0 = 4m/s $, $ F = 40N $
+
+(2) A 与 C 相碰时，水平方向动量守恒，由于碰后 A 竖直下落可知 $ mv_0 = 0 + mv_C $
+
+故解得 $ v_C = v_0 = 4m/s $
+
+(3) A、C 碰后，C 相对 B 滑行 4m 后与 B 共速，则对 CB 分析，过程中根据动量守恒可得 $ mv_0 = (M + m)v $
+
+根据能量守恒得 $ \mu mgL_{\text{min}} = \frac{1}{2}mv_0^2 - \frac{1}{2}(m + M)v^2 $
+
+联立解得 $ \mu = 0.15 $
+
+21. 【答案】(1) (1) 10m/s; 31.2; (2) 0; (3) 0.2m
+
+【详解】(1) 滑块 a 从 D 到 F，由能量关系 $ mg \cdot 2R = \frac{1}{2}mv_F^2 - \frac{1}{2}mv_0^2 $
+
+在 F 点：$ F_N - mg = m \frac{v_F^2}{R} $
+
+解得 $ v_F = 10m/s $, $ F_N = 31.2N $
+
+(2) 滑块 a 返回 B 点时的速度 $ v_B = 1m/s $, 滑块 a 一直在传送带上减速，加速度大小为 $ a = \mu g = 5m/s^2 $
+
+根据 $ v_B^2 = v_C^2 - 2aL $
+
+可得在 C 点的速度 $ v_C = 3m/s $
+
+则滑块 a 从碰撞后到到达 C 点有 $ \frac{1}{2}mv_P^2 = \frac{1}{2}mv_C^2 + mg \cdot 2R $
+
+解得 $ v_1 = 5m/s $
+
+因 ab 碰撞动量守恒，则 $ mv_P = -mv_1 + 3mv_2 $
+
+解得碰后 b 的速度 $ v_2 = 5m/s $
+
+则碰撞损失的能量 $ \Delta E = \frac{1}{2}mv_P^2 - \frac{1}{2}mv_1^2 - \frac{1}{2} \cdot 3mv_2^2 = 0 $
+
+(3) 若滑块 a 碰到滑块 b 立即被粘住，则 ab 碰后的共同速度 $ mv_P = 4mv' $
+
+解得 $ v' = 2.5m/s $
+
+答案第 9 页，共 10 页
+
+CS 扫描全能王
+3亿人都在用的扫描App
+
+
+=== 第 68 页 ===
+
+当弹簧被压缩到最短或者伸长到最长时有共同速度 $4mv = 6mv'$
+
+则 $v' = \frac{5}{3} \, \text{m/s}$
+
+当弹簧被压缩到最短时压缩量为 $x_1$，由能量关系 $\frac{1}{2} \cdot 4mv^2 = \frac{1}{2} \cdot 6mv'^2 + \frac{1}{2}kx_1^2$
+
+解得 $x_1 = 0.1\, \text{m}$
+
+同理当弹簧被拉到最长时伸长量为 $x_2 = x_1$
+
+则弹簧最大长度与最小长度之差 $\Delta x = 2x_1 = 0.2\, \text{m}$
+
+答案第 10 页，共 10 页
+
+CS 扫描全能王
+3亿人都在用的扫描App

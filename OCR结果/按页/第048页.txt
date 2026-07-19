@@ -1,0 +1,134 @@
+=== 第 48 页 ===
+
+四、解答题
+
+14. △ABC 的内角 A, B, C 的对边分别为 a, b, c。已知 sinA + √3 cosA = 0，a = 2√7，b = 2。
+
+(1) 求角 A 和边 c；
+
+(2) 设 D 为 BC 边上一点，且 AD 为角 A 的平分线，试求三角形 ABD 的面积；
+
+(3) 在 (2) 的条件下，点 E 为线段 BD 的中点，若 $\overrightarrow{AE} = \lambda \overrightarrow{AB} + \mu \overrightarrow{AC}$，分别求 λ 和 μ 的值。
+
+解：(1)
+
+2sin(A + π/3) = 0  
+→ sin(A + π/3) = 0  
+
+∵ A ∈ (0, π)，  
+∴ A = 2π/3  
+
+由余弦定理：  
+cosA = (b² + c² - a²)/(2bc)  
+-1/2 = (4 + c² - 28)/(4c)  
+解得 c = 4  
+
+(2) ∵ AD 平分角 A，  
+∴ ∠BAD = ∠CAD = π/3  
+
+S△ABC = 1/2 bc·sinA = 2√3  
+S△ABD : S△ACD = AD·sin∠BAD : AD·sin∠CAD = √3:1  
+S△ACD = 1/2 b·AD·sin∠CAD = √3/4 AD  
+∴ 2√3/3 AD = 2√3  
+解得 AD = 4/3  
+∴ S△ABD = 4√3/3  
+
+(3) $\overrightarrow{CB} = \overrightarrow{AB} - \overrightarrow{AC}$  
+
+在 △ABD 中，由余弦定理：  
+cosπ/3 = (AB² + AD² - BD²)/(2·AB·AD)  
+1/2 = (4 + 16/9 - BD²)/(2·2·4/3)  
+BD² = 40/3  
+∴ DE = BE = √(40/3)/2 = √10/3  
+
+$\frac{CE}{CB} = \frac{2}{3}$  
+∴ $\overrightarrow{CE} = \frac{2}{3}\overrightarrow{CB} = \frac{2}{3}\overrightarrow{AB} - \frac{2}{3}\overrightarrow{AC}$  
+∴ $\overrightarrow{AE} = \overrightarrow{AC} + \overrightarrow{CE} = \frac{1}{3}\overrightarrow{AB} + \frac{1}{3}\overrightarrow{AC}$  
+∴ λ = 2/3，μ = 1/3  
+
+15. 已知 a，b，c 分别为 △ABC 三个内角 A，B，C 的对边，满足 asinB = √3 bcosA。
+
+(1) 求 A；
+
+(2) 若 a = 2，且 △ABC 的面积为 √3，求 △ABC 的周长；
+
+(3) 若 △ABC 是锐角三角形，且 a = 2，求 △ABC 面积 S 的取值范围。
+
+解：(1)
+
+sinA·sinB = √3 sinB·cosA  
+sinA = √3 cosA  
+tanA = √3  
+∵ A ∈ (0, π/2)，  
+∴ A = π/3  
+
+(2) S△ABC = 1/2 bc·sinA = √3/4 bc = √3  
+⇒ bc = 4  
+
+由余弦定理：  
+cosA = (b² + c² - a²)/(2bc)  
+= (b² + c² - 4)/8  
+又 b² + c² + 2bc = (b+c)² = 16  
+⇒ b+c = 4  
+∴ C△ABC = 4+2 = 6  
+
+(3) $\frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C} = \frac{4}{\sqrt{3}} = \frac{4\sqrt{3}}{3}$  
+⇒ b = 4√3/3 sinB，c = 4√3/3 sinC  
+∴ S = 1/2 b·c·sinA = 1/2 × 4√3/3 × 4√3/3 × sinB·sinC  
+= 4√3/3 sinB·sinC  
+= 4√3/3 sinB·sin(π/3 + B)  
+= 2√3/3 sin(B - π/3) + √3/3  
+
+∵ A = π/3，B < π/2，C < π/2  
+⇒ π/6 < B < π/2  
+⇒ π/6 < B < π/2 或 π/2 < B < 5π/6（舍）  
+⇒ B ∈ (π/6, π/2)  
+∴ S ∈ (√3/3, √3]  
+
+16. 已知 △ABC 中，角 A，B，C 所对的边分别为 a，b，c，且 2bsin(A + π/6) = a + c。
+
+(1) 求 B 的大小；
+
+(2) 若 a + c = 3，b = √3 a，求 △ABC 外接圆的半径；
+
+(3) 若点 M 在线段 AC 上，∠ABM = ∠CBM，BM = 4，求 2a + c 的最小值。
+
+解：(1)
+
+√3 sinA·sinB + sinB·cosA = sinA + sin(A+B)  
+√3 sinA·sinB + sinB·cosA = sinA + sinA·cosB + cosA·sinB  
+⇒ √3 sinB = 1 + cosB  
+⇒ √3 sinB - cosB = 1  
+⇒ 2sin(B - π/6) = 1  
+⇒ sin(B - π/6) = 1/2  
+⇒ B ∈ (0, π)，sinB ≠ 0  
+解得 B = π/3  
+
+(2) 由余弦定理：  
+cosB = (a² + c² - b²)/(2ac) = 1/2  
+⇒ a² + c² - b² = ac  
+又 a + c = 3，b = √3 a  
+⇒ a² + c² - 3a² = ac  
+⇒ c² - 2a² = ac  
+⇒ c² - ac - 2a² = 0  
+解得 c = 2a  
+⇒ a = 1，b = √3  
+由正弦定理：  
+$\frac{b}{\sin B} = 2R$  
+⇒ R = 1  
+
+(3) S△ABC = S△ABM + S△BCM  
+= 1/2 ac·sinB = 1/2 AB·a·sinπ/3 + 1/2 MB·c·sinπ/3  
+= √3/4 ac = a + c  
+
+⇒ 1/a + 1/c = √3/4  
+
+2a + c = (2a + c)(1/a + 1/c) · 4/√3  
+= (3 + c/a + 2a/c) · 4/√3  
+≥ (3 + 2√2) · 4/√3 = 4√3 + 8√6/3  
+
+当且仅当 √3 a = c 时等号成立  
+⇒ (2a + c)min = 8√6/3 + 4√3  
+
+CS 扫描全能王  
+3亿人都在用的扫描 App

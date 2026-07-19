@@ -1,0 +1,142 @@
+=== 第 40 页 ===
+
+16. 某中学高一年级举行了数学素养测试竞赛，竞赛分为初赛和决赛两个阶段。为了了解初赛情况，现从高一年级随机抽取了 200 名学生，记录他们初赛成绩，将数据按照 [50,60)，[60,70)，[70,80)，[80,90)，[90,100] 分成 5 组，绘成了频率分布直方图。如图。
+
+(1) 求频率分布直方图中 a 的值，并估计高一年级初赛的平均成绩。(同一组中的数据用该组区间的中点值代替)
+
+(2) 采用按比例分配的分层随机抽样的方式从 (40,70) 和 (70,80) 两组中随机选取了 5 名学生，现从已抽取的 5 名学生中随机抽取 2 名，求至少有 1 名学生初赛成绩在 [60,70) 的概率。
+
+(3) 已知本次竞赛最终由甲、乙、丙三人进行决赛，决赛规则如下：比赛前抽签决定首场比赛的两人，另一人轮空；每场比赛的胜者与轮空者进行下一场的比赛（比赛双方平均），先赢两场者获胜。比赛四局两胜制，已知每场比赛甲胜乙的概率为 $\frac{\sqrt{3}}{3}$，甲胜丙的概率为 $\frac{1}{2}$，乙胜丙的概率为 $\frac{1}{2}$，每场比赛相互独立。请通过计算说明哪两位选手进入决赛的可能性最大。
+
+第 10 题：已知 $ f(x)=\left\{\begin{array}{l}x^{2}-a x-1, x \leqslant 0 \\ x^{2}-a x+1, x>0\end{array}\right.$
+
+(1) 求函数 $ f(x) $ 的零点个数；
+
+(2) 若 $ 0<a<1 $，且 $ f(-2 x)-2 x-1<1 $，求 $ a $ 的取值范围。
+
+18. 已知 $ f(x)=\frac{2 x+4}{x^{2}+x+1} $，函数 $ y=\ln f(x) $ 的奇偶性是 _______。
+
+19. 如图 1 所示，矩形 $ ABCD $ 中，$ AD=\sqrt{2} $，$ AB=2\sqrt{2} $，$ M $ 是边 $ CD $ 的中点，将 $ \triangle ADM $ 沿 $ AM $ 折起至 $ \triangle PAM $，连接 $ PB $、$ PC $，得到图 2 的四棱锥 $ P-ABCD $，$ N $ 为 $ PB $ 中点。
+
+(1) 求证：$ NC// $ 平面 $ PAM $；
+
+(2) 若平面 $ PAM \perp $ 平面 $ ABC $，求直线 $ BC $ 与平面 $ PMB $ 所成角的大小；
+
+(3) 设 $ \theta=|AM-DB| $ 的大小为 $ \theta $，若 $ \theta \in\left(0,\frac{\pi}{2}\right] $，求平面 $ DAM $ 与平面 $ PBC $ 夹角余弦值的最小值。
+
+20. 将四边形 $ EFAD $ 沿 $ EF $ 翻折至四边形 $ EFD'F' $，$ A' $，使得到 $ EFD'A' $ 与面 $ EFCB $ 所成的二面角为 $ 60^\circ $
+
+(1) 证明：$ A'B// $ 平面 $ CDF' $，$ F' $；
+
+(2) 求平面 $ BDO' $ 与平面 $ CDF' $，$ A' $ 所成二面角的正弦值。
+
+(3) 证明：$ \angle ABF//CO $，$ AE//DF $，由题可知 $ L $ 为异面直线，$ A'E//D'F' $
+
+证明：
+
+$$
+\begin{aligned}
+& \because CF//AE \quad AE//DF \\
+& \therefore CF//DF \Rightarrow CF// \text{面 } DCF' \\
+& \because EF// \text{面 } CDF' \Rightarrow EF// \text{面 } CDF' \\
+& \therefore A'E// \text{面 } CDF' \\
+& \therefore A'E// \text{面 } CDF' \Rightarrow A'E \subset \text{面 } A'CE \\
+& \therefore \text{面 } A'BE// \text{面 } CDF' \\
+& \therefore \text{面 } A'BE// \text{面 } CDF'
+\end{aligned}
+$$
+
+(2) 问题：
+$$
+\begin{aligned}
+& \left\{\begin{array}{l}
+P_{\mathrm{A}}(b): 0.2 \\
+P_{\mathrm{B}}(b): 0.25 \\
+P_{\mathrm{C}}(b): 0.3
+\end{array}\right.
+\Rightarrow \left\{\begin{array}{l}
+P_{\mathrm{A}}(b)=0.2 \\
+P_{\mathrm{B}}(b)=0.25 \\
+P_{\mathrm{C}}(b)=0.3
+\end{array}\right.
+\Rightarrow \left\{\begin{array}{l}
+P_{\mathrm{A}}(b)=0.2 \\
+P_{\mathrm{B}}(b)=0.25 \\
+P_{\mathrm{C}}(b)=0.3
+\end{array}\right.
+\end{aligned}
+$$
+
+$$
+\Rightarrow \left\{\begin{array}{l}
+P_{\mathrm{A}}(b)=0.2 \\
+P_{\mathrm{B}}(b)=0.25 \\
+P_{\mathrm{C}}(b)=0.3
+\end{array}\right.
+\Rightarrow \left\{\begin{array}{l}
+P_{\mathrm{A}}(b)=0.2 \\
+P_{\mathrm{B}}(b)=0.25 \\
+P_{\mathrm{C}}(b)=0.3
+\end{array}\right.
+$$
+
+$$
+\Rightarrow \left\{\begin{array}{l}
+P_{\mathrm{A}}(b)=0.2 \\
+P_{\mathrm{B}}(b)=0.25 \\
+P_{\mathrm{C}}(b)=0.3
+\end{array}\right.
+\Rightarrow \left\{\begin{array}{l}
+P_{\mathrm{A}}(b)=0.2 \\
+P_{\mathrm{B}}(b)=0.25 \\
+P_{\mathrm{C}}(b)=0.3
+\end{array}\right.
+$$
+
+$$
+\Rightarrow \left\{\begin{array}{l}
+P_{\mathrm{A}}(b)=0.2 \\
+P_{\mathrm{B}}(b)=0.25 \\
+P_{\mathrm{C}}(b)=0.3
+\end{array}\right.
+\Rightarrow \left\{\begin{array}{l}
+P_{\mathrm{A}}(b)=0.2 \\
+P_{\mathrm{B}}(b)=0.25 \\
+P_{\mathrm{C}}(b)=0.3
+\end{array}\right.
+$$
+
+$$
+\Rightarrow \left\{\begin{array}{l}
+P_{\mathrm{A}}(b)=0.2 \\
+P_{\mathrm{B}}(b)=0.25 \\
+P_{\mathrm{C}}(b)=0.3
+\end{array}\right.
+\Rightarrow \left\{\begin{array}{l}
+P_{\mathrm{A}}(b)=0.2 \\
+P_{\mathrm{B}}(b)=0.25 \\
+P_{\mathrm{C}}(b)=0.3
+\end{array}\right.
+$$
+
+$$
+\Rightarrow \left\{\begin{array}{l}
+P_{\mathrm{A}}(b)=0.2 \\
+P_{\mathrm{B}}(b)=0.25 \\
+P_{\mathrm{C}}(b)=0.3
+\end{array}\right.
+\Rightarrow \left\{\begin{array}{l}
+P_{\mathrm{A}}(b)=0.2 \\
+P_{\mathrm{B}}(b)=0.25 \\
+P_{\mathrm{C}}(b)=0.3
+\end{array}\right.
+$$
+
+$$
+\Rightarrow \left\{\begin{array}{l}
+P_{\mathrm{A}}(b)=0.2 \\
+P_{\mathrm{B}}(b)=0.25 \\
+P_{\mathrm{C}}(b)=0.3
+\end{array}\right.
+\Rightarrow \left\{\begin{array}{l}
+P_{\mathrm

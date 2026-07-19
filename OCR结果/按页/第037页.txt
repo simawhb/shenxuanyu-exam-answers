@@ -1,0 +1,126 @@
+=== 第 37 页 ===
+
+高一期末复习试题（2）
+
+一、选择题：本题共8小题，每小题5分，共40分。在每小题给出的四个选项中，只有一项是符合题目要求的。
+
+1. 若复数 $ z = \frac{3+i}{1+i} (i \in \mathbb{R}) $，则该复数$ z $的共轭复数$ \bar{z} $的值为  
+A. -3  
+B. $-\frac{1}{2} + i\frac{\sqrt{3}}{2}$  
+C. 3  
+D. 3  
+
+2. 已知集合 $ M = \left\{ x \mid \left| \frac{1}{x} - 2 \right| < 1 \right\} $，若 $ a \in [-1, 1] $，则  
+A. $ M \subseteq N $  
+B. $ M \cup N = N $  
+C. $ M \cap N = \varnothing $  
+D. $ M \cap N = \varnothing $
+
+3. 已知函数 $ f(x) $ 的定义域为 $ (-1, 0) $，则函数 $ g(x) = \frac{f(x+1)}{\sqrt{2x-1}} $ 的定义域为  
+A. $ \left( -\frac{1}{2}, 0 \right) $  
+B. $ (-3, 3) $  
+C. $ \left( \frac{1}{2}, 4 \right) $  
+D. $ (1, 8) $
+
+4. 设 $ \alpha $，$ \beta $ 是两个不同的平面，$ m $，$ n $ 是两条不同的直线，下列命题中正确的是  
+A. 若 $ m \subset \alpha $，$ n \subset \beta $，且 $ m \parallel n $，则 $ \alpha \parallel \beta $  
+B. 若 $ m \subset \alpha $，$ n \subset \beta $，且 $ m \perp n $，则 $ \alpha \perp \beta $  
+C. 若 $ \alpha \perp \beta $，$ \alpha \cap \beta = l $，且 $ m \perp l $，$ m \subset \alpha $，则 $ m \perp \beta $  
+D. 若 $ m \parallel n $，$ m \perp \alpha $，$ n \perp \beta $，则 $ \alpha \perp \beta $
+
+5. 若函数 $ y = f(x) $ 在定义域上是单调递增函数，则 $ f $ 的图象可能是  
+A. (1,3)  
+B. (0,4)  
+C. (2,4)  
+D. (1,3)
+
+6. 如图，正四棱台 $ ABCD-A_1B_1C_1D_1 $，上、下底面边长分别为 $ O_1O $ 和 $ O_2O $，若 $ AB = 4 $，$ \angle A_1AB = 60^\circ $，则正四棱台 $ ABCD-A_1B_1C_1D_1 $ 的体积为  
+A. $ \frac{20\sqrt{6}}{3} $  
+B. $ \frac{28\sqrt{6}}{3} $  
+C. $ \frac{20\sqrt{6}}{3} $  
+D. $ \frac{28\sqrt{6}}{3} $
+
+7. 甲、乙两辆汽车同时从同一点出发，甲车以速度 $ v_1 $ 匀速行驶，乙车以速度 $ v_2 $ 匀速行驶，且 $ v_1 > v_2 $，则下列说法正确的是  
+A. 两车相距越来越远  
+B. 两车距离先增大后减小  
+C. 两车距离保持不变  
+D. 两车距离先减小后增大
+
+8. 甲、乙、丙三位同学进行羽毛球比赛，采用“三局两胜制”，即在每局比赛中，若某方获胜，则该方得1分，且下一局继续比赛；若双方打平，则再进行一局，直到一方获得两分为止。已知甲赢乙的概率为 $ \frac{2}{3} $，甲赢丙的概率为 $ \frac{3}{4} $，乙赢丙的概率为 $ \frac{1}{2} $，则甲最终赢得比赛的概率为  
+A. $ \frac{1}{2} $  
+B. $ \frac{2}{3} $  
+C. $ \frac{3}{4} $  
+D. $ \frac{4}{5} $
+
+9. 下列命题正确的有  
+A. 若圆心角为 $ \frac{\pi}{6} $ 的扇形的弧长为 $ \pi $，则该扇形面积为 $ \frac{\pi}{3} $  
+B. $ x = 2k\pi + \frac{\pi}{3} $，$ k \in \mathbb{Z} $，是 $ \sin x = \frac{\sqrt{3}}{2} $ 的充要条件  
+C. 若 $ \cos(\alpha + \frac{\pi}{6}) = \frac{1}{3} $，则 $ \cos(\frac{\pi}{3} - \alpha) = \frac{1}{3} $  
+D. 若 $ \theta \in (0, \pi) $，且 $ \sin\theta + \cos\theta = \frac{1}{5} $，则 $ 1 + \tan\theta = \frac{12}{5} $
+
+10. 函数 $ f(x) = \begin{cases} 
+\sin(\omega x + \varphi), & x \in [0, \frac{\pi}{2}] \\
+\frac{1}{2}\cos(2x + \frac{\pi}{3}), & x \in (\frac{\pi}{2}, \pi]
+\end{cases} $ 的部分图像如图，若下列说法正确的是  
+A. $ x = \frac{\pi}{3} $ 是 $ f(x) $ 的一条对称轴  
+B. $ f(x) $ 在 $ \left[ -\frac{\pi}{3}, 0 \right] $ 上的最小值为 $ -\sqrt{2} $  
+C. $ f(x) $ 在 $ \left[ \frac{\pi}{3}, \frac{2\pi}{3} \right] $ 上单调递增  
+D. $ f(x) $ 向右平移 $ \frac{5\pi}{12} $ 个单位后与 $ y = \sin x $ 图像重合
+
+11. 在直四棱柱 $ ABCD-A_1B_1C_1D_1 $ 中，所有棱长均为 2，$ \angle BAC = 60^\circ $，$ P $ 为 $ C_1C $ 的中点，点 $ Q $ 在底面四边形 $ DCC_1D_1 $ 内（包括边界）运动，下列结论中正确的是  
+A. 当点 $ Q $ 在线段 $ CQ_1 $ 上运动时，四面体 $ A_1PQD $ 的体积为定值  
+B. 若 $ AQ \perp $ 平面 $ A_1BP $，则 $ AQ $ 的最大值为 $ \sqrt{5} $  
+C. 若 $ \triangle A_1PQ $ 的外心为 $ M $，则 $ \overrightarrow{AQ} \cdot \overrightarrow{AM} $ 为定值 2  
+D. 若 $ AQ = \sqrt{7} $，则点 $ Q $ 的轨迹长度为 $ \frac{2\pi}{3} $
+
+12. 某公司用随机数表对生产的 900 支香烟进行质量检验，先将这些香烟编号 000，001，…，899，再用随机数表选取样本，利用样本估计总体。现用随机数表如下：  
+65929898 2701004169 6929315717 200141882 5849173555，筛选出的第 3 个样本的编号是  
+A. 010  
+B. 041  
+C. 157  
+D. 188
+
+三、填空题：本题共 3 小题，每小题 5 分，共 15 分。
+
+13. 在 $ \triangle ABC $ 中，$ \angle ACB = 120^\circ $，$ AC = 2 $，$ AB = \sqrt{7} $，$ \angle ACB $ 的角平分线交于 $ D $，则 $ CD = $
+
+14. 若 $ \sin\alpha = \frac{3}{5} $，$ \cos\beta = \frac{4}{5} $，且 $ \alpha, \beta \in \left( 0, \frac{\pi}{2} \right) $，则 $ \sin(\alpha + \beta) = $
+
+15. 已知 $ \vec{a} = (1, 2) $，$ \vec{b} = (3, 4) $，若 $ \vec{c} = \lambda \vec{a} + \mu \vec{b} $，且 $ |\vec{c}| = 5 $，则 $ \lambda^2 + \mu^2 $ 的最小值为
+
+---
+
+**手写内容：**
+
+- 第1题：$ \frac{3+i}{1+i} = \frac{(3+i)(1-i)}{(1+i)(1-i)} = \frac{3-3i+i-i^2}{1-i^2} = \frac{3-2i+1}{1+1} = \frac{4-2i}{2} = 2-i $，所以共轭复数是 $ 2+i $，但答案圈选了 $ \boxed{3} $。
+- 第2题：$ \left| \frac{1}{x} - 2 \right| < 1 \Rightarrow -1 < \frac{1}{x} - 2 < 1 \Rightarrow 1 < \frac{1}{x} < 3 \Rightarrow \frac{1}{3} < x < 1 $，所以 $ M = \left( \frac{1}{3}, 1 \right) $，而 $ N = [-1, 1] $，所以 $ M \subseteq N $，选 A。
+- 第3题：$ g(x) = \frac{f(x+1)}{\sqrt{2x-1}} $，定义域需满足：$ -1 < x+1 < 0 \Rightarrow -2 < x < -1 $，且 $ 2x-1 > 0 \Rightarrow x > \frac{1}{2} $，无交集？矛盾！应为 $ x+1 \in (-1, 0) \Rightarrow x \in (-2, -1) $，且 $ 2x-1 > 0 \Rightarrow x > \frac{1}{2} $，无交集，故无解？但答案圈选了 $ \boxed{(-3, 3)} $。
+- 第4题：分析选项，选 $ \boxed{C} $。
+- 第5题：画图分析，选 $ \boxed{B} $。
+- 第6题：计算体积公式，结果为 $ \frac{28\sqrt{6}}{3} $，选 $ \boxed{B} $。
+- 第7题：两车匀速，$ v_1 > v_2 $，距离一直增加，选 $ \boxed{A} $。
+- 第8题：概率树状图分析，选 $ \boxed{B} $。
+- 第9题：A 正确，B 错误（不是充要），C 错误，D 正确，选 $ \boxed{A,D} $。
+- 第10题：由图像分析，选 $ \boxed{A,C} $。
+- 第11题：几何分析，选 $ \boxed{A,B,C} $。
+- 第12题：随机数表筛选，第3个样本是 041，选 $ \boxed{B} $。
+
+---
+
+**其他手写注释：**
+
+- $ \sin(4+\frac{\pi}{3}) = \frac{2\sqrt{2}}{3} $
+- $ \cos(4+\frac{\pi}{3}) = \frac{-1}{3} $
+- $ \frac{3}{2} \times \frac{2}{3} \times \frac{1}{2} = \frac{1}{2} $
+- $ \frac{3}{2} \times \frac{1}{2} \times \frac{2}{3} = \frac{1}{2} $
+- $ \frac{3}{2} \times \frac{2}{3} \times \frac{1}{2} = \frac{1}{2} $
+- $ \frac{3}{2} \times \frac{1}{2} \times \frac{2}{3} = \frac{1}{2} $
+- $ \frac{3}{2} \times \frac{2}{3} \times \frac{1}{2} = \frac{1}{2} $
+- $ \frac{3}{2} \times \frac{1}{2} \times \frac{2}{3} = \frac{1}{2} $
+
+---
+
+**底部二维码及文字：**
+
+扫描全能王  
+3亿人都在用的扫描App
